@@ -18,6 +18,7 @@ import type {
   RoleType,
   SlotType,
   StudentRecord,
+  ThemeMode,
   TierConfig,
   TrafficLight,
   WeeklyFunnelRow,
@@ -26,6 +27,7 @@ import { getTodayKey } from '../lib/engine';
 
 export interface GameState {
   activeTab: ActiveTab;
+  themeMode: ThemeMode;
   displayName: string;
   mainDiscipline: string;
   subDisciplines: string[];
@@ -84,6 +86,7 @@ export interface GameState {
 
   // Actions
   setActiveTab: (tab: ActiveTab) => void;
+  toggleTheme: () => void;
   toggleSeclusion: () => void;
   toggleOtgBlock: (blockId: string) => void;
   logTeachingSession: (kind: '1on1' | 'group', delta: number, groupSize?: number) => void;
@@ -281,7 +284,8 @@ function buildInitialStudents(): StudentRecord[] {
 function createDefaultState() {
   const today = getTodayKey();
   return {
-    activeTab: 'command' as ActiveTab,
+    activeTab: 'today' as ActiveTab,
+    themeMode: 'light' as ThemeMode,
     displayName: presetRaw.starting_profile.display_name,
     mainDiscipline: presetRaw.starting_profile.main_discipline,
     subDisciplines: [...presetRaw.starting_profile.sub_disciplines],
@@ -432,6 +436,16 @@ export const useGameStore = create<GameState>()(
       ...createDefaultState(),
 
       setActiveTab: (tab) => set({ activeTab: tab }),
+
+      toggleTheme: () =>
+        set((state) => {
+          const next: ThemeMode = state.themeMode === 'light' ? 'dark' : 'light';
+          try {
+            localStorage.setItem('ascend_theme_mode', next);
+            document.documentElement.classList.toggle('dark-theme', next === 'dark');
+          } catch {}
+          return { themeMode: next };
+        }),
 
       toggleSeclusion: () =>
         set((state) => {

@@ -177,11 +177,5 @@ export interface CloudSyncConfig {
   lastSyncedAt?: string;
 }
 
-export type ActiveTab =
-  | 'command'
-  | 'ascension'
-  | 'loadout'
-  | 'diagnostics'
-  | 'playbooks'
-  | 'arena'
-  | 'config';
+export type ActiveTab = 'today' | 'system' | 'library' | 'progress';
+export type ThemeMode = 'light' | 'dark';
