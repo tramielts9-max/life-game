@@ -1,0 +1,289 @@
+{
+  "source_workspace": "C:\\Users\\ADMIN\\Downloads\\cotienlo-wiki",
+  "extracted_at": "2026-12-21",
+  "vertical_progression": {
+    "sub_stages": [
+      "Sơ giai (Early)",
+      "Trung giai (Mid)",
+      "Cao giai (High)",
+      "Đỉnh phong (Peak)"
+    ],
+    "xp_curve_by_tier": {
+      "tier_1": {
+        "name": "Nhất chuyển",
+        "steps": [
+          300,
+          450,
+          600,
+          750
+        ],
+        "total": 2100
+      },
+      "tier_2": {
+        "name": "Nhị chuyển",
+        "steps": [
+          11340,
+          13230,
+          15120,
+          17010
+        ],
+        "total": 56700,
+        "requires_insight_per_step": true
+      },
+      "tier_3": {
+        "name": "Tam chuyển",
+        "steps": [
+          16200,
+          18900,
+          21600,
+          24300
+        ],
+        "total": 81000,
+        "peak_requires_enlightenment": true
+      },
+      "tier_4": {
+        "name": "Tứ chuyển",
+        "steps": [
+          49000,
+          61000,
+          73000,
+          85000
+        ],
+        "total": 268000
+      },
+      "tier_5": {
+        "name": "Ngũ chuyển",
+        "steps": [
+          220000,
+          290000,
+          360000,
+          430000
+        ],
+        "total": 1300000
+      }
+    },
+    "breakthrough_rules": {
+      "requires_full_peak_xp": true,
+      "requires_prerequisite_materials": true,
+      "requires_skill_trial_not_rng": true,
+      "tier_2_insight_mechanism": "Cảm ngộ: nhận từ rương năng động mốc cao + mục tiêu tuần, không mua bán được."
+    }
+  },
+  "discipline_mastery_ranks": [
+    {
+      "rank": "Phổ thông (Novice)",
+      "xp": 0,
+      "min_tier": 1,
+      "bonus_pct": 0,
+      "applies_to": "main_and_sub"
+    },
+    {
+      "rank": "Chuẩn Đại Sư (Specialist)",
+      "xp": 5000,
+      "min_tier": 1,
+      "bonus_pct": 8,
+      "applies_to": "main_and_sub"
+    },
+    {
+      "rank": "Đại Sư (Master)",
+      "xp": 30000,
+      "min_tier": 3,
+      "bonus_pct": 16,
+      "applies_to": "main_only"
+    },
+    {
+      "rank": "Chuẩn Tông Sư (Principal)",
+      "xp": 100000,
+      "min_tier": 4,
+      "bonus_pct": 20,
+      "applies_to": "main_only"
+    },
+    {
+      "rank": "Tông Sư (Grandmaster)",
+      "xp": 200000,
+      "min_tier": 4,
+      "bonus_pct": 24,
+      "applies_to": "main_only"
+    }
+  ],
+  "discipline_rules": {
+    "switch_preserves_xp": true,
+    "daily_full_xp_cap": 1500,
+    "set_bonuses": {
+      "2_same_track": "Minor passive bonus",
+      "3_same_track": "Upgraded passive bonus (replaces 2-set)",
+      "4_main_track": "Main discipline trait +25%",
+      "4_sub_track": "Unlock sub-discipline trait at 25% power",
+      "5_same_track": "Energy/Focus cost -10%",
+      "6_same_track": "Combo/Playbook cooldown -15%"
+    }
+  },
+  "loadout_slots_by_tier": {
+    "1": {
+      "active": 4,
+      "passive": 1,
+      "support": 1,
+      "max_per_role_ratio": 0.5
+    },
+    "2": {
+      "active": 5,
+      "passive": 2,
+      "support": 2,
+      "max_per_role_ratio": 0.5
+    },
+    "3": {
+      "active": 6,
+      "passive": 3,
+      "support": 2,
+      "max_per_role_ratio": 0.5
+    },
+    "4": {
+      "active": 7,
+      "passive": 4,
+      "support": 3,
+      "max_per_role_ratio": 0.5
+    },
+    "5": {
+      "active": 8,
+      "passive": 5,
+      "support": 3,
+      "max_per_role_ratio": 0.5
+    }
+  },
+  "maintenance_decay_rules": {
+    "states": [
+      {
+        "state": "Thriving (No)",
+        "satiety_range": [
+          60,
+          100
+        ],
+        "efficiency": 1.0
+      },
+      {
+        "state": "Hungry (Đói)",
+        "satiety_range": [
+          20,
+          59
+        ],
+        "efficiency": 0.7,
+        "warning": true
+      },
+      {
+        "state": "Exhausted (Kiệt sức)",
+        "satiety_range": [
+          1,
+          19
+        ],
+        "efficiency": 0.3,
+        "warning": true
+      },
+      {
+        "state": "Dormant / Sealed (Tự phong)",
+        "satiety_range": [
+          0,
+          0
+        ],
+        "efficiency": 0.0,
+        "recoverable": true
+      }
+    ],
+    "core_pillar_sealed_penalty": "Aperture Severely Injured (Khiếu trọng thương): -30% global XP gain and breakthrough locked until Core Pillar is rescued.",
+    "combo_weakest_link_rule": "Combo/Signature Play effectiveness scales with the lowest-health component module."
+  },
+  "gear_equipment_system": {
+    "slots": [
+      "infrastructure_armor",
+      "production_gloves",
+      "operations_boots",
+      "brand_accessory"
+    ],
+    "rarities": [
+      "Common (Phàm)",
+      "Uncommon (Lục)",
+      "Rare (Lam)",
+      "Epic (Tím)",
+      "Legendary (Cam)",
+      "Mythic (Đỏ)"
+    ],
+    "durability_rules": {
+      "full_effect_min_pct": 50,
+      "zero_durability_penalty_pct": 30,
+      "never_destroys_item": true
+    },
+    "enhancement_pity_system": "Failed upgrades never downgrade or destroy gear; accumulate pity progress until guaranteed success.",
+    "four_symbols_sockets": {
+      "white_tiger": {
+        "modern_name": "Output Core (Bạch Hổ)",
+        "stat": "Revenue & Execution Output"
+      },
+      "vermilion_bird": {
+        "modern_name": "Conversion Core (Chu Tước)",
+        "stat": "Crit / Close Rate"
+      },
+      "black_tortoise": {
+        "modern_name": "Shield Core (Huyền Vũ)",
+        "stat": "Risk & Burnout Reduction"
+      },
+      "azure_dragon": {
+        "modern_name": "Capacity Core (Thanh Long)",
+        "stat": "Max Stamina & Scale Capacity"
+      },
+      "all_four_lv3_bonus": "Four Symbols Resonance: +2% Max Capacity, +1% Global Output"
+    }
+  },
+  "potential_attributes_diminishing_returns": {
+    "attributes": [
+      "Vitality (Căn cốt)",
+      "Execution (Lực)",
+      "Focus (Thần thức)",
+      "Agility (Thân pháp)"
+    ],
+    "curve": [
+      {
+        "points_range": [
+          1,
+          35
+        ],
+        "gain_per_point_pct": 1.5
+      },
+      {
+        "points_range": [
+          36,
+          75
+        ],
+        "gain_per_point_pct": 1.0
+      },
+      {
+        "points_range": [
+          76,
+          999
+        ],
+        "gain_per_point_pct": 0.6
+      }
+    ]
+  },
+  "daily_caps_and_seclusion": {
+    "optimal_daily_cap_rule": "Diminishing returns past daily optimal cap (anti-burnout Tải khiếu).",
+    "seclusion_mode": "Bế quan: controlled pause/rest mode (e.g. Sunday morning, exam week, illness) that freezes module decay and grants baseline passive recovery."
+  },
+  "competitive_and_seasons": {
+    "season_duration_days": 21,
+    "season_pass_levels": 40,
+    "arena_ranks": [
+      "Bronze (Thanh Đồng)",
+      "Iron (Xích Thiết)",
+      "Silver (Bạch Ngân)",
+      "Gold (Hoàng Kim)",
+      "Amethyst (Tử Tinh)"
+    ],
+    "shadow_arena_rule": "Async PvP against Ghost/Shadow of higher-ranked players or last week's self; winning swaps rank, losing causes zero injury.",
+    "daily_streak_milestones": [
+      3,
+      7,
+      14,
+      30,
+      100
+    ]
+  }
+}

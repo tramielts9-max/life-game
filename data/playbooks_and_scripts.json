@@ -1,0 +1,985 @@
+{
+  "meta": {
+    "source_doc": "https://docs.google.com/document/d/1qFITTpCeMfb5x1IaNCSt7u1xQoZZqK7qp93LAS7ZDuY/edit",
+    "standard_pricing_vnd": {
+      "vip_offline_1on1_anchor": {
+        "per_session_2h": 600000,
+        "cycle_4w_8s": 4800000,
+        "cycle_4w_12s": 7200000,
+        "pack_12w_24s": 14400000,
+        "max_slots": 2
+      },
+      "core_online_1on1": {
+        "per_session_2h": 300000,
+        "cycle_4w_8s": 2400000,
+        "cycle_4w_12s": 3600000,
+        "pack_12w_24s_discount": 6800000,
+        "pack_12w_24s_bonus2": 7200000,
+        "typical_66s_ltv": 19800000
+      },
+      "small_group_2to4": {
+        "per_session_2h": 250000,
+        "cycle_4w_8s": 2000000,
+        "cycle_4w_12s": 3000000,
+        "pack_12w_24s_discount": 5600000,
+        "pack_12w_24s_bonus2": 6000000
+      },
+      "hybrid_lms_downsell": {
+        "cycle_4w": 1190000,
+        "pack_12w": 2990000,
+        "includes": "Full Step-Lock LMS + Sunday 45m Q&A"
+      }
+    },
+    "case_studies_proof": [
+      {
+        "id": "cs_1",
+        "student": "Đinh Gia Phúc (G. Phúc)",
+        "profile": "Lớp 8 (sinh 2012), mất gốc -> 9 tháng",
+        "overall": 7.0,
+        "L": 6.5,
+        "R": 8.5,
+        "W": 7.0,
+        "S": 6.5,
+        "date": "2026-07-06",
+        "badge": "CASE STUDY VUA"
+      },
+      {
+        "id": "cs_2",
+        "student": "Nhật Huy (N. Huy)",
+        "profile": "Từ 6.5 lên 7.0 đạt aim, Reading vượt target 8.0",
+        "overall": 7.0,
+        "L": 7.0,
+        "R": 8.5,
+        "W": 6.5,
+        "S": 6.0,
+        "date": "2026-03-01",
+        "badge": "READING 8.5"
+      },
+      {
+        "id": "cs_3",
+        "student": "Phạm Nhật Anh",
+        "profile": "Thi lần đầu sau 1 tuần chốt chiến thuật, đề Writing khó vẫn 6.0",
+        "overall": 7.0,
+        "L": 8.0,
+        "R": 7.0,
+        "W": 6.0,
+        "S": 6.0,
+        "date": null,
+        "badge": "LISTENING 8.0"
+      },
+      {
+        "id": "cs_4",
+        "student": "Gia Huyền",
+        "profile": "Đạt 6.5 trong 1 tháng, 7.0 L & R",
+        "overall": 6.5,
+        "L": 7.0,
+        "R": 7.0,
+        "W": 6.0,
+        "S": 6.0,
+        "date": "2025-08-29",
+        "badge": "1 THÁNG 6.5"
+      },
+      {
+        "id": "cs_5",
+        "student": "Monika Trương (M. Thư)",
+        "profile": "Tăng đồng loạt +0.5 cả 3 kỹ năng (L/R/S) lên 6.5 chỉ sau 4 ngày/1 tuần cấp tốc",
+        "overall": 6.5,
+        "L": 7.0,
+        "R": 6.5,
+        "W": 6.0,
+        "S": 6.0,
+        "date": "2026-02-11",
+        "badge": "CẤP TỐC 1 TUẦN"
+      },
+      {
+        "id": "cs_6",
+        "student": "Nguyễn Hoàng Thái",
+        "profile": "Reading 7.0, Writing 6.0",
+        "overall": 6.0,
+        "L": 5.5,
+        "R": 7.0,
+        "W": 6.0,
+        "S": 5.0,
+        "date": "2026-03-01",
+        "badge": "READING 7.0"
+      },
+      {
+        "id": "cs_7",
+        "student": "Minh Trang",
+        "profile": "Feedback cực mạnh về phương pháp Đọc Trọn Mạch thay vì mò keyword",
+        "overall": 6.0,
+        "L": null,
+        "R": 6.5,
+        "W": null,
+        "S": null,
+        "date": "2026-02-13",
+        "badge": "METHOD PROOF"
+      },
+      {
+        "id": "cs_8",
+        "student": "Bạn nữ sinh 2008",
+        "profile": "Đạt aim Reading 7.0 sau đúng 2 tuần xem video hướng dẫn",
+        "overall": 5.5,
+        "L": 5.0,
+        "R": 7.0,
+        "W": 6.0,
+        "S": 4.5,
+        "date": "2026-02-07",
+        "badge": "2 TUẦN 7.0 READING"
+      },
+      {
+        "id": "cs_9",
+        "student": "Minh Châu",
+        "profile": "5.5 chuẩn bị One Skill Retake lên 6.0",
+        "overall": 5.5,
+        "L": null,
+        "R": null,
+        "W": null,
+        "S": null,
+        "date": null,
+        "badge": "OSR CASE"
+      },
+      {
+        "id": "cs_10",
+        "student": "Nguyễn Huyền My",
+        "profile": "Làm đúng 3/3 câu YES/NO/NOT GIVEN Passage 3 (Yawning)",
+        "overall": null,
+        "L": null,
+        "R": null,
+        "W": null,
+        "S": null,
+        "date": "2026-01-30",
+        "badge": "MICRO WIN"
+      }
+    ],
+    "zero_cogs_bonuses": [
+      {
+        "id": "bonus_1",
+        "name": "Bản Hồ Sơ Chẩn Đoán 4 Kỹ Năng & Bản Đồ Số Buổi Cá Nhân Hóa",
+        "kills_objection": "Sợ học lan man, không biết con hổng đâu và học bao lâu mới xong"
+      },
+      {
+        "id": "bonus_2",
+        "name": "Cẩm Nang 300 Từ Vựng & Cấu Trúc Ăn Điểm Writing Task 1 (9 Nhóm)",
+        "kills_objection": "Con viết Writing bí từ, mãi kẹt 5.0-5.5"
+      },
+      {
+        "id": "bonus_3",
+        "name": "Trọn Bộ Video Giải Mã Bẫy Reading & Phương Pháp Đọc Trọn Mạch",
+        "kills_objection": "Con đọc chậm, hay sai True/False/Not Given, học xong hay quên"
+      },
+      {
+        "id": "bonus_4",
+        "name": "Thư Viện Nguồn Nghe-Xem Tiếng Anh Tự Nhiên Theo Band (Immersion Map)",
+        "kills_objection": "Con lười luyện đề Cambridge khô khan"
+      },
+      {
+        "id": "bonus_5",
+        "name": "Checklist Rà Soát 7 Ngày Trước Thi & Phiên Cố Vấn One Skill Retake",
+        "kills_objection": "Sợ vào phòng thi run, mất điểm oan Section 1 hoặc thiếu 0.5 mất 4.66tr thi lại"
+      },
+      {
+        "id": "bonus_6",
+        "name": "Đặc Quyền Mở Rộng 90 Ngày Truy Cập Kho LMS Sau Khi Kết Thúc Lộ Trình",
+        "kills_objection": "Sợ học xong chưa kịp thi ngay bị quên kiến thức"
+      }
+    ]
+  },
+  "chapters_summary": [
+    {
+      "chapter": 1,
+      "title": "GIẢI MÃ THỊ TRƯỜNG IELTS VIỆT NAM, BÓC TÁCH ĐỐI THỦ & CHỐT NGÁCH \"ĐÁM ĐÔNG ĐÓI KHÁT\"",
+      "line_range": [
+        406,
+        628
+      ],
+      "checklist_count": 11,
+      "checklist": [
+        "**Chuẩn hóa kho \"Bằng chứng sạch\" (15 phút):**",
+        "Tạo 1 thư mục Google Drive tên `00_PROOF_TRAM_IELTS`, gom toàn bộ ảnh bảng điểm (TRF) + ảnh tin nhắn khoe điểm của 7 bạn có điểm chính thức (Gia Phúc 7.0/8.5R, Nhật Huy 7.0/8.5R, Nhật Anh 7.0, Gia Huyền 6.5, Monika Trương 6.5 sau 4 ngày, Nguyễn Hoàng 6.0/7.0R, Bạn nữ 2008 7.0R sau 2 tuần, Minh Trang 6.0 + feedback phương pháp đọc).",
+        "**Lưu ý bảo mật bắt buộc:** Che mờ `Candidate Number`, `TRF Number`, ảnh thẻ và tên họ đầy đủ (chỉ giữ tên gọi hoặc viết tắt, ví dụ G. Phúc — Lớp 8, N. Huy, M. Thư) trước khi dùng cho marketing công khai để bảo vệ học sinh và tạo cảm giác chuyên nghiệp với phụ huynh.",
+        "**Viết ngắn 3 dòng hồ sơ cho 5 Case Study đỉnh nhất (15 phút):**",
+        "Dùng đúng công thức 3 dòng cho mỗi bạn (bạn nào nhớ sơ bộ thời gian học thì ghi vào, không nhớ chính xác cứ ghi khoảng thực tế):",
+        "Điểm xuất phát & Vấn đề: (VD: Lớp 8, mất gốc tiếng Anh / Hoặc: Đang kẹt 6.0, còn đúng 1 tuần là tới hạn nộp bằng...)",
+        "Cách giải quyết tại Trạm IELTS: (VD: Học lộ trình cá nhân hóa trên LMS + đọc hiểu bản chất không học vẹt tips...)",
+        "Kết quả đạt được: (VD: Sau 9 tháng thi BC đạt 7.0 Overall — Reading 8.5, Writing 7.0...)",
+        "image\\_490e23.png",
+        "**Chốt tên & ranh giới thương hiệu (15 phút):**",
+        "Xác nhận dùng tên **Trạm IELTS** (và tên thầy xưng hô thống nhất khi lên video/nhắn phụ huynh — ví dụ **Thầy Phúc / Anh Phúc** tùy tệp phụ huynh hay sinh viên, hoặc dùng nhất quán **Phúc — Founder Trạm IELTS**). Khi tư vấn phụ huynh Cấp 2–3, xưng **Em – Chị/Anh** (lịch sự, tôn trọng phụ huynh, tránh bị cấn tuổi tác khi mày còn trẻ); khi nói chuyện với học sinh/sinh viên xưng **Anh – Em** (gần gũi, dễ tạo thiện cảm)."
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "THIẾT KẾ GRAND SLAM OFFER \"PHIÊN BẢN VIỆT\" — MINH BẠCH, ĐẲNG CẤP, KHÔNG LÀM MÀU",
+      "line_range": [
+        629,
+        962
+      ],
+      "checklist_count": 4,
+      "checklist": [
+        "**Chốt 1 tên Cơ chế độc quyền** (từ mục 2.5 ở trên, hoặc tự chỉnh 1–2 chữ cho thuận miệng mày nhất khi nói trước camera).",
+        "**Tạo \"Bảng Trình Bày Offer 1 Trang\"** (copy nguyên bảng ở mục 2.4 vào Canva hoặc Google Docs, gắn logo Trạm IELTS + số Zalo liên hệ ở chân trang, xuất ra 1 file ảnh PNG rõ nét và 1 file PDF để sẵn trong máy — từ mai hễ phụ huynh hỏi học phí là **tuyệt đối không nhắn cụt lủn \"350k/buổi\"**, mà gửi bảng này kèm giải thích lộ trình).",
+        "`4. Nhờ phụ huynh hỗ trợ: (VD: Không cần nhắc thêm / Nhắc con làm xong bài LMS trước 18h thứ Tư).`",
+        "**Chụp sẵn 3 ảnh màn hình \"đẹp nhất\" của Web LMS của mày** (1 ảnh giao diện lộ trình chia từng bước, 1 ảnh giao diện học sinh làm bài/video, 1 ảnh bảng theo dõi tiến độ) lưu vào thư mục `00_PROOF_TRAM_IELTS` — đây sẽ là ảnh minh họa cho giải pháp Tâm lý trong buổi tư vấn và trên trang đích ở Chương 5."
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "VŨ KHÍ TÂM LÝ NÂNG CẤP OFFER — KHAN HIẾM, KHẨN CẤP, QUÀ TẶNG, CAM KẾT 2 PHA & ĐẶT TÊN M-A-G-I-C",
+      "line_range": [
+        963,
+        1418
+      ],
+      "checklist_count": 14,
+      "checklist": [
+        "**Lập \"Bảng Theo Dõi Công Suất Giờ Vàng\" trên Google Sheet (15 phút):**",
+        "Kẻ bảng 7 ngày (T2–CN) × 6 ca/ngày. Tô màu vàng cho 2 ca tối (18h–20h, 20h–22h) T2–T6 và các ca T7–CN.",
+        "Điền toàn bộ 7–8 học sinh hiện tại vào đúng ô lịch. Tính ra con số thật: \"Hiện tại Khung Giờ Vàng của tao đang kín ...%, còn trống đúng ... slot.\" Đây là con số mày dùng làm **Khan hiếm trung thực** từ ngày mai.",
+        "**Đóng gói sẵn 3 Quà Tặng Số (Digital Bonuses) vào 1 thư mục Drive riêng tên** `01_BONUSES_TRAM_IELTS` **(30 phút):**",
+        "File 1: **Bộ Cẩm Nang 300 Từ Vựng & Cấu Trúc Writing Task 1 (9 Nhóm Dạng Bài)** (xuất PDF gắn logo/Zalo Trạm IELTS ở chân mỗi trang).",
+        "File 2: **Thư Viện Nguồn Nghe–Xem Tiếng Anh Tự Nhiên Theo Từng Band** (1 file Google Docs/PDF 2 trang liệt kê các kênh YouTube như Kurzgesagt, phim bộ luyện nghe như The Mentalist... chia theo 3 mức: 4.0–5.5, 5.5–6.5, 6.5–8.0 + cách nghe 20 phút/ngày không chán).",
+        "File 3: **Checklist 1 Trang \"Rà Soát 7 Ngày Trước Khi Vào Phòng Thi Máy Tính IELTS\"** (gồm 10 lỗi hay mất điểm oan: tập trung Section 1 Listening, chia thời gian Writing Task 1/2, tâm lý phòng thi, quy trình kiểm tra One Skill Retake).",
+        "**Chốt chính thức Chính sách Cam Kết Pha 1 (15 phút):**",
+        "Lưu 3 đoạn kịch bản Pha 1 ở mục **3.5** (Đóng theo tháng không trói hợp đồng, Trải nghiệm an toàn 4 buổi đầu, và Định vị Anti-Guarantee không bán cam kết ảo) vào mục Ghi chú trên điện thoại/máy tính để thuộc lòng ý trước mỗi cuộc gọi tư vấn phụ huynh.",
+        "Lưu sẵn mẫu Phiếu Cam Kết Song Phương Pha 2 vào thư mục riêng — đặt lịch nhắc bản thân: \"Ngày đạt mốc 15 học viên (40 triệu/tháng) → Kích hoạt Pha 2!\"",
+        "**Chọn 3 Tên Gói Học & Chiến Dịch M-A-G-I-C cho 30 ngày tới (15 phút):**",
+        "Chọn đúng 1 tên cho **Avatar \\#1 (Phụ huynh Cấp 2–3)**, 1 tên cho **Avatar \\#2 (Sinh viên/Cấp tốc)**, và 1 tên cho **Lead Magnet Chẩn đoán** từ danh sách 15 tên ở mục **3.6** (chỉnh đúng tháng hiện tại — ví dụ đợt cuối năm / khởi động năm mới).",
+        "**Lập danh sách 5 \"Đối tác không cạnh tranh\" đầu tiên (15 phút):**",
+        "Ghi ra tên 5 giáo viên dạy thêm môn khác (Toán/Lý/Hóa/Văn/ĐGNL) hoặc người làm tư vấn du học mà mày hoặc mẹ mày biết quanh khu vực (chưa cần nhắn ngay — mình sẽ dùng danh sách này kết hợp với kịch bản hợp tác chi tiết ở Chương 10)."
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "KIẾN TRÚC $100M MONEY MODEL CHO TRẠM IELTS — THU TIỀN NHANH TRONG 30 NGÀY, CỨU 100% KHÁCH TỪ CHỐI & GIỮ CHÂN DÀI HẠN",
+      "line_range": [
+        1419,
+        1950
+      ],
+      "checklist_count": 19,
+      "checklist": [
+        "**Chốt Bảng Giá Chuẩn Giai Đoạn 1 (15 phút):**",
+        "Cập nhật lại \"Bảng Trình Bày Offer 1 Trang\" từ Chương 2 thành **Bảng 3 Cột** gọn sạch (tạm chưa nhồi quá nhiều chữ):",
+        "Cột 1 — Gói VIP 1-1 Trực Tiếp (Anchor): 650.000đ/ca (Giới hạn 2 suất).",
+        "Cột 2 — Gói 1-1 Online Cá Nhân Hóa (Chủ lực): 350.000đ/ca | Chu kỳ 4 tuần (8b): 2.800.000đ | **Chặng 12 tuần (24b): 7.900.000đ** (hoặc 8.400.000đ tặng 2 buổi + miễn phí khởi tạo LMS).",
+        "Cột 3 — Gói Nhóm Siêu Nhỏ 2–4 Bạn: 250.000đ/ca | Chu kỳ 4 tuần (8b): 2.000.000đ | **Chặng 12 tuần (24b): 5.600.000đ**.",
+        "Ghi chú nhỏ 1 dòng ở chân bảng: \"Học phí tính minh bạch theo chu kỳ 4 tuần (8–12 buổi) — không phụ thu tài liệu hay tài khoản LMS.\"",
+        "**Viết sẵn 1 trang \"Cấu Trúc Gói Tối Thiểu Hybrid LMS\" để cất trong túi quần (15 phút):**",
+        "Ghi rõ: Học phí 1.190.000đ/4 tuần, quyền lợi (Full Step-Lock LMS + Video 24/7 + Phiên Q&A 45 phút tối Chủ nhật 20h00 + Báo cáo tuần), và quy tắc kỷ luật (hoàn thành ≥80% bài/tuần). **Chỉ rút ra khi khách đã từ chối cả gói 1-1 lẫn gói Nhóm.**",
+        "**Tập nói trơn tru 3 đoạn thoại cốt lõi (20 phút):**",
+        "Mở ghi âm điện thoại, tự nói to 3 lần cho quen miệng (đến khi nghe tự nhiên như nói chuyện với người thân, không bị vấp):",
+        "Đoạn 1: Unselling (gạch bỏ kỹ năng con đã giỏi để phụ huynh tin).",
+        "Đoạn 2: Anchor + Giải cứu (từ 650k offline xuống 350k online).",
+        "Đoạn 3: Downsell Chia 2 kỳ theo ngày lĩnh lương & Downsell sang Nhóm 250k.",
+        "**Lập bảng tính quản lý dòng tiền thu trước (Cash Management — 15 phút):**",
+        "Nhớ lời cảnh báo của Hormozi ở chương Buy X Get Y Free: **Tuyệt đối không tiêu hết cục tiền phụ huynh đóng trước cho 3 tháng vào tháng đầu tiên!**",
+        "Tạo 1 sheet ghi rõ cột `Tiền đã thu`, `Số buổi đã dạy`, và `Doanh thu thực nhận tháng này` (chỉ tính phần buổi đã dạy xong là tiền được phép tiêu; phần còn lại giữ nguyên trong 1 tài khoản/sổ tiết kiệm ngắn hạn riêng để luôn an toàn tài chính 100%).",
+        "100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx",
+        "**Chuẩn bị mẫu \"Phiếu Xác Nhận Học Phí & Lịch Học\" 5 dòng gửi Zalo (10 phút):**",
+        "Chốt rõ: Tên học viên – Gói đăng ký (số buổi & chu kỳ) – Khung giờ cố định – Ngày bắt đầu (Thứ Hai gần nhất) – Số tài khoản/QR nhận học phí. Cứ chốt miệng xong trên Meet là gửi cái phiếu này qua Zalo trong vòng 60 giây!"
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "THIẾT KẾ LEAD MAGNET \"CHẨN ĐOÁN LỘ TRÌNH\" (HÚT PHỤ HUYNH, LỌC SẠCH TỆP RÁC, BẢO VỆ AI) & ĐẬP ĐI XÂY LẠI LANDING PAGE TRẠM IELTS",
+      "line_range": [
+        1951,
+        2462
+      ],
+      "checklist_count": 12,
+      "checklist": [
+        "**Giờ thứ 1 — Dựng Lead Magnet \\#2 (Bài Test Reading 10 Phút — 0 AI):**",
+        "Chọn đúng 1 bài Reading Passage ngắn (10–13 câu, có dạng True/False/Not Given — ví dụ đúng dạng bài Yawning hay 1 đoạn Cambridge dễ lộ bẫy keyword).",
+        "Đẩy lên Web LMS ở chế độ **chấm tự động không gọi AI**, cuối màn hình hiện điểm + nhúng sẵn 1 video 5 phút mày giải thích cách đọc trọn mạch + nút \"Đăng ký Chẩn đoán đủ 4 kỹ năng\".",
+        "**Giờ thứ 2 — Chuẩn bị Template \"Hồ Sơ Chẩn Đoán 1 Trang\" & Form Lọc 8 Câu:**",
+        "Copy mẫu Hồ Sơ Chẩn Đoán ở mục **5.2 (Bước 6)** vào Google Docs hoặc Canva, chèn logo Trạm IELTS, làm thử 1 bản mẫu (dùng dữ liệu ẩn danh của Nhật Huy hoặc Gia Phúc) rồi chụp ảnh màn hình làm hình minh họa cho Block 5 của Landing Page.",
+        "Tạo xong **Form Lọc 8 Câu** (dùng Tally.so hoặc Google Form hoặc form code thẳng trên web) kết nối về 1 file Google Sheet có sẵn cột `Phân loại (Xanh / Vàng / Đỏ)`.",
+        "**Giờ thứ 3 & 4 — Đập Đi Xây Lại Landing Page Trạm IELTS (Đủ 8 Block):**",
+        "Dùng chính bộ câu chữ đã viết sẵn ở mục **5.3**, lắp 6 ảnh bằng chứng đã che thông tin nhạy cảm (từ Checklist Chương 1) và 3 ảnh chụp Web LMS (từ Checklist Chương 2).",
+        "Deploy lên Vercel (trỏ tên miền riêng như `tramielts.vn` nếu mua luôn, hoặc dùng link gọn đẹp như `tramielts.vercel.app` trước). **Bắt buộc tự mở bằng điện thoại của mình** kiểm tra xem chữ có to rõ không, ảnh bảng điểm có nét không, form có gửi mượt không.",
+        "**Giờ thứ 5 — Chạy Test Tiêu Đề 0 Đồng & Lưu 4 Mẫu Tin Nhắn Zalo:**",
+        "Đăng ngay 1 bài Poll 1 vs 2 trong **Group Zalo 389 người** và **Threads 2.000 người** để test 2 tiêu đề ở Bước 4.",
+        "Lưu sẵn 4 mẫu tin nhắn Zalo ở mục **5.4** vào mục \"Tin nhắn nhanh\" trên Zalo PC/điện thoại (gõ `/xanh`, `/vang`, `/do`, `/nhaclich` là bắn ra trong 3 giây)."
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "PHỄU KÉP (PHỤ HUYNH RÚT VÍ – HỌC SINH CHỊU HỌC) & KỊCH BẢN TƯ VẤN CHỐT ĐƠN 1-1 (WORD-FOR-WORD)",
+      "line_range": [
+        2463,
+        2887
+      ],
+      "checklist_count": 9,
+      "checklist": [
+        "**Cập nhật lại \"Bảng Giá 3 Cột\" theo đúng mốc 300.000đ/ca (15 phút):**",
+        "Sửa lại toàn bộ số liệu từ Chương 4 & Block 8 Landing Page Chương 5 sang đúng mốc **300.000đ/ca (1-1 Online)**, **250.000đ/ca (Nhóm 2–4)**, **600.000đ/ca (VIP Offline Anchor)** và **1.190.000đ/4 tuần (Hybrid LMS)**.",
+        "**In / Ghim \"Phiếu Nhắc Bài 1 Trang\" (Cheat Sheet) bên cạnh màn hình máy tính (15 phút):**",
+        "Tóm gọn đúng 6 chặng của cuộc gọi 30 phút (Phút 0–3: Agenda → Phút 3–10: 3 câu hỏi + Hồ sơ chẩn đoán → Phút 10–15: Mini-demo 1 câu Reading cho con → Phút 15–20: Demo Web LMS + Báo cáo Zalo + 2 bảng điểm → Phút 20–27: Decoy + Unselling + Anchor 600k + Core 300k + A/B Choice → Phút 27–30: Gửi QR / BAMFAM) vào 1 tờ giấy A4 dán ngay dưới màn hình để khi bật Meet liếc mắt 1 giây là không bao giờ quên bài.",
+        "**Quay sẵn 1 Video 90 Giây \"Gửi Quý Phụ Huynh\" (15 phút):**",
+        "Dùng điện thoại hoặc OBS quay đúng 1 video gọn gàng dài 90 giây (mặc áo sơ mi/polo lịch sự): giới thiệu nhanh Trạm IELTS (IELTS 8.0) + show nhanh 10 giây Web Step-Lock LMS + ảnh bảng điểm Gia Phúc 7.0 (8.5R) + khẳng định thu học phí theo chu kỳ ngắn minh bạch",
+        "image\\_490e23.png",
+        "**Cài 5 mẫu tin nhắn Follow-Up Zalo + Tin nhắn 9 chữ vào mục \"Tin nhắn nhanh\" (15 phút):**",
+        "Đặt phím tắt `/fu0` (sau Meet), `/fu2` (Ngày 2), `/fu4` (Ngày 4 tặng tài liệu), `/fu6` (Ngày 6 khan hiếm), `/fu7` (Ngày 7 downsell), và `/9chu` (Tin nhắn 9 chữ hồi sinh tệp cũ)."
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "CỖ MÁY KHAI THÁC TỆP ẤM (WARM OUTREACH) & HỆ THỐNG NHÂN BẢN GIỚI THIỆU (REFERRAL ENGINE)",
+      "line_range": [
+        2888,
+        3389
+      ],
+      "checklist_count": 0,
+      "checklist": []
+    },
+    {
+      "chapter": 8,
+      "title": "CHIẾN LƯỢC CONTENT ĐA KÊNH 0 ĐỒNG (FACEBOOK – ZALO – TIKTOK/REELS – YOUTUBE – THREADS) & MA TRẬN 40 Ý TƯỞNG SẴN DÙNG",
+      "line_range": [
+        3390,
+        3902
+      ],
+      "checklist_count": 15,
+      "checklist": [
+        "**Dựng sạch Hệ Sinh Thái 5 Kênh Độc Lập (30 phút — KHÔNG đụng FB cá nhân):**",
+        "Tạo xong **Fanpage** `Trạm IELTS` (ảnh đại diện logo + ảnh bìa chứa câu định vị + gắn link Landing Page + nút nhắn tin Zalo/Inbox).",
+        "Tạo **1 Tài khoản FB Chuyên Môn** tách biệt hoàn toàn (chỉ để quản trị Page và tham gia nhóm phụ huynh ở Chương 10).",
+        "Tối ưu lại phần Bio trên **TikTok** `@tramielts`, **YouTube** `Trạm IELTS` và **Threads** theo đúng câu định vị Chương 1 + gắn 1 đường link duy nhất trỏ về Landing Page / Bài Test Reading 10 phút.",
+        "**Lập Bảng Kế Hoạch Nội Dung 30 Ngày Đầu (15 phút):**",
+        "Tạo 1 tab mới tên `CONTENT_90_NGAY` trong file Google Sheet quản lý của mày; copy **12 ý tưởng đầu tiên** (3 ý mỗi Trụ cột từ Ma trận 40 ý ở mục 8.5) gắn chính xác vào các ngày Thứ 2–4–6–7 của 4 tuần tới.",
+        "**Bấm Đăng Ngay Bài Đầu Tiên Hôm Nay — Phá Băng Nỗi Sợ (20 phút):**",
+        "Copy **Mẫu 1** (Bài dài Case Gia Phúc Lớp 8 → 7.0) ở mục **8.6**, đính kèm 2 ảnh thật (bảng điểm đã che mã + ảnh Web Step-Lock LMS), tự tay bấm nút **Đăng lên Fanpage Trạm IELTS** (dán link Landing Page ở bình luận đầu tiên) và chia sẻ rút gọn lên **Nhật ký Zalo**.",
+        "Nhớ lời Hormozi: \"Đừng sợ người khác nghĩ gì — ai không phát biểu trong đám tang của bạn thì đừng quan tâm đến phán xét của họ lúc bạn còn sống!\"",
+        "100M-Leads-by-Alex-Hormozi\\_20231222143136.docx",
+        "**Tạo File \"Kho Greatest Hits\" & File \"Ghi Chú Ý Tưởng Nhanh\" (15 phút):**",
+        "Ghim 1 ghi chú trên điện thoại tên `Y_TUONG_TRAM_IELTS` để hễ dạy xong ca nào có câu chuyện hay của học sinh là gõ liền 2 dòng vào đó.",
+        "Tạo 1 Google Doc tên `GREATEST_HITS_TRAM_IELTS` để dần lưu lại link 5 bài/video xuất sắc nhất gửi cho phụ huynh chốt đơn.",
+        "**Chốt lịch quay 3 video đầu tiên + Video YouTube 10 phút (10 phút):**",
+        "Khóa cứng **1 khung giờ trống 2 tiếng vào cuối tuần này** để bắt tay vào thực hành ngay dây chuyền quay–dựng siêu gọn cho người ngại camera ở Chương 9!"
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "CẨM NANG VƯỢT QUA \"NGẠI CAMERA\" & DÂY CHUYỀN QUAY – DỰNG VIDEO TINH GỌN (2 TIẾNG/TUẦN RA 5–7 VIDEO)",
+      "line_range": [
+        3903,
+        4214
+      ],
+      "checklist_count": 11,
+      "checklist": [
+        "**Setup cố định góc quay tại bàn làm việc (20 phút — làm 1 lần dùng cả năm):**",
+        "Dọn sạch góc tường sau lưng, kê điện thoại ngang tầm mắt, chỉnh đèn 45 độ (tránh lóa kính), test 1 clip 5 giây kiểm tra âm thanh và ánh sáng. Đánh dấu bằng 1 miếng băng keo nhỏ vị trí đặt chân tripod trên bàn để tuần sau đặt lại trong 5 giây!",
+        "**Mở Notepad viết 3 Phiếu Kịch Bản 4 Ô (15 phút):**",
+        "Lấy nguyên 3 kịch bản **Video \\#1, \\#2, \\#3** ở mục **9.7**, chỉnh lại vài chữ nối cho thuận miệng nói ngoài đời của mày nhất.",
+        "**Bấm máy quay gom cả 3 Video bằng kỹ thuật Quay Cắt Khúc Từng Câu (35 phút):**",
+        "Quay theo đúng thứ tự: **Video \\#1 (Split-Screen dễ nhất)** → **Video \\#2 (Q&A)** → thay áo → **Video \\#3 (Kể chuyện Gia Phúc)**. Tự nhủ: \"Vấp thì dừng 1 giây nói lại, không tắt máy, không xóa clip!\"",
+        "**Dựng Video \\#1 trên CapCut PC & Lưu thành** `_MASTER_TEMPLATE_TRAM_IELTS` **(35 phút):**",
+        "Làm đúng 6 bước ở mục **9.6** (Cắt khoảng lặng → Giảm ồn & chuẩn hóa âm lượng → Chèn ảnh bảng điểm/LMS + Zoom 108% → Auto Captions vào đúng vùng an toàn & soát lỗi chính tả từ tiếng Anh → Lưu Master Template).",
+        "**Nhân bản Master Template dựng nốt Video \\#2 và \\#3 (35 phút) & Bấm Đăng Video \\#1 Ngay Tối Nay (10 phút):**",
+        "Dựng xong xuất 3 file `.mp4` (1080p, 30fps), xóa sạch file quay thô `Raw` và Cache CapCut để giữ trống ổ cứng PC.",
+        "**Tối nay lúc 19h30:** Tự tay bấm đăng **Video \\#1** đồng thời lên **TikTok** `@tramielts`, **Facebook Reels (**`Trạm IELTS`**)** và **YouTube Shorts** + ghim ngay bình luận link Test Reading 10 phút! Hai video còn lại đăng vào 19h30 Thứ Năm và Thứ Bảy."
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "TIẾP CẬN LẠNH TINH TẾ KHÔNG SPAM (COLD OUTREACH) & XÂY ĐỘI QUÂN ĐỐI TÁC GIỚI THIỆU 0 ĐỒNG (AFFILIATES & PARTNERS)",
+      "line_range": [
+        4215,
+        4640
+      ],
+      "checklist_count": 18,
+      "checklist": [
+        "**Ngày 1–2: Setup Chiến Trường Cold Outreach (45 phút):**",
+        "Dùng Tài khoản Facebook Chuyên Môn (`Phúc Đinh — Trạm IELTS`) tham gia đủ **15 nhóm chất lượng** (7 nhóm Phụ huynh Cấp 2–3/Cư dân TP.HCM + 4 nhóm Review IELTS/OSR + 4 nhóm Sinh viên trường ĐH lớn).",
+        "Tạo file Google Sheet `03_COLD_OUTREACH_TRAM_IELTS` và lưu sẵn **3 Mẫu Bình Luận 3 Lớp + 3 Mẫu DM** vào mục Ghi chú để tùy biến nhanh.",
+        "**Ngày 3–14: Chạy Nhịp \"Sniper 30 Phút/Ngày\" (Mỗi ngày làm đúng 1 block 30 phút buổi trưa hoặc tối):**",
+        "Tìm **5 bài đăng mới nhất** có phụ huynh/SV hỏi về IELTS → Viết **5 Bình luận 3 Lớp có tâm** (tuyệt đối không spam).",
+        "Nhắn **8–10 tin nhắn DM cá nhân hóa** (dùng Kịch bản DM \\#1, \\#2, \\#3) + thực hiện Follow-up Nhịp 2 & Nhịp 3 cho các tin nhắn 3 ngày trước.",
+        "KPI sau 12 ngày: 60 bình luận có tâm + 100 tin nhắn DM bắn tỉa → kéo về **6–10 lịch Test đầu vào miễn phí**.",
+        "**Ngày 4–5: Lập \"Hit List 30 Đối Tác Đầu Tiên\" (45 phút):**",
+        "Tạo 1 tab `AFFILIATES_HITLIST` trong Sheet quản lý, điền đủ **30 cái tên cụ thể**:",
+        "12 Giáo viên dạy thêm Toán/Lý/Hóa/Văn/ĐGNL cấp 2–3 (hỏi luôn 7–8 học sinh hiện tại của mày xem tụi nó đang học thêm Toán/Văn thầy cô nào dạy tốt nhất — đó là cách tiếp cận ấm nhất!).",
+        "8 Chuyên viên / Văn phòng Tư vấn Du học (tìm trên Facebook/TikTok/Google Maps TP.HCM — ưu tiên các bạn tư vấn viên trẻ, năng động hoặc công ty quy mô vừa dễ nói chuyện thẳng với quản lý).",
+        "5 CLB Tiếng Anh / Admin Group trường ĐH lớn.",
+        "5 Chủ cơ sở kỹ năng / Quán café học bài quanh khu vực trường học.",
+        "**Ngày 6–10: Bắn Kịch Bản Mời Hợp Tác (5 Đối Tác/Ngày — Mất 15 Phút/Ngày):**",
+        "Mỗi ngày gửi tin nhắn/gọi mời hợp tác cho **5 người trong Hit List** (dùng đúng Kịch bản Mời \\#1, \\#2, \\#3 ở mục **10.4**, cá nhân hóa đúng tên và môn dạy/dịch vụ của họ).",
+        "Mục tiêu khiêm tốn nhưng siêu chất lượng trong 14 ngày đầu: **Chốt gặp/Meet 15 phút với 5–6 đối tác** → Ký Thỏa thuận 1 Trang và **kích hoạt thành công 2–3 đối tác đầu tiên**.",
+        "**Ngày 11–14: Kích Hoạt Đợt Launch Đầu Tiên Với 2–3 Đối Tác Vừa Ký (45 phút):**",
+        "Làm sẵn trên Canva **Thẻ Đặc Quyền 600k có in tên từng đối tác** + gửi sẵn **Bộ 3 Tin Nhắn Whisper – Tease – Shout** (Mục 10.3 — Bước 5) để họ bắn vào nhóm phụ huynh/học sinh của họ ngay tuần tiếp theo!"
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "BẢN KẾ HOẠCH 1 TRANG, LỘ TRÌNH THỰC THI 100 NGÀY (RULE OF 100) & QUY TRÌNH \"48 GIỜ VÀNG\" GIỮ CHÂN HỌC VIÊN",
+      "line_range": [
+        4641,
+        4983
+      ],
+      "checklist_count": 14,
+      "checklist": [
+        "**In hoặc Chép Tay \"Bản Kế Hoạch 1 Trang\" (10 phút):**",
+        "Copy khung **Kế Hoạch 1 Trang** ở mục **11.2**, điền rõ ngày bắt đầu (Ngày 1 — ví dụ Thứ Hai tới) và ngày kết thúc (Ngày 100), in ra giấy A4 dán thẳng trước bàn làm việc (hoặc đặt làm hình nền desktop PC).",
+        "**Tô Màu 3 Vùng Lịch Trên Google Calendar (15 phút):**",
+        "Mở Google Calendar, tạo sự kiện lặp lại hàng tuần từ T2–T7:",
+        "**09:00 – 10:30 (Màu Đỏ):** `OPEN TO GOAL MARKETING (CẤM XẾP LỊCH DẠY!)`.",
+        "**12:00 – 13:00 & 17:15 – 17:45 (Màu Cam):** `KHUNG MEET TƯ VẤN PHỤ HUYNH`.",
+        "**Chủ Nhật 14:00 – 16:00 (Màu Xanh Lá):** `QUAY + DỰNG VIDEO TUẦN MỚI`.",
+        "**Chủ Nhật 19:30 – 20:30 (Màu Xanh Lá):** `GỬI BÁO CÁO ZALO 100% PHỤ HUYNH`.",
+        "**Cài Bộ Mẫu \"48 Giờ Vàng\" & \"Cờ Xanh–Vàng–Đỏ\" Vào Tin Nhắn Nhanh Zalo (15 phút):**",
+        "Lưu sẵn 5 phím tắt Zalo PC/điện thoại: `/welcome` (Tin nhắn Chào mừng Giờ 0), `/buoi1` (Tin nhắn Fast Win sau buổi đầu), `/xanh` (Báo cáo Cờ Xanh), `/vang` (Báo cáo Cờ Vàng), `/do` (Cảnh báo Cờ Đỏ).",
+        "**Áp Dụng Thử Ngay \"Báo Cáo Đèn Giao Thông\" Cho 7–8 Học Viên Hiện Tại Tối Chủ Nhật Này (10 phút):**",
+        "Không cần đợi có học sinh mới — lập tức nâng cấp trải nghiệm cho chính 7–8 phụ huynh đang học của mày ngay Chủ nhật tuần này để đo phản ứng (mày sẽ bất ngờ khi thấy phụ huynh nhắn cảm ơn rối rít!).",
+        "**Tạo 1 Bảng Đánh Dấu \"100 Ô Xúc Xắc\" (10 phút):**",
+        "Vẽ (hoặc kẻ trên Google Sheet) đúng **100 ô vuông nhỏ từ 1 đến 100**. Mỗi ngày làm xong Khối 90 phút Open To Goal (đủ 100 điểm hành động), mày **tô màu Xanh lá vào ô ngày hôm đó**. Luật duy nhất: **Không bao giờ để 2 ngày liên tiếp bị trống màu!**"
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "BẢNG DASHBOARD SỐ LIỆU GOOGLE SHEET, CÂY CHẨN ĐOÁN LỖI (MORE – BETTER – NEW) & BẢN ĐỒ BỨT PHÁ SAU MỐC 60 TRIỆU/THÁNG (PAID ADS – NHÂN SỰ 3D – AGENCY)",
+      "line_range": [
+        4984,
+        5316
+      ],
+      "checklist_count": 10,
+      "checklist": [
+        "**Tạo File** `TRAM_IELTS_MASTER_DASHBOARD` **Trên Google Sheet (25 phút):**",
+        "Dựng đủ **4 Tab** (`FUNNEL_TUAN`, `TAI_CHINH_30NGAY`, `GIU_CHAN_VA_GIOI_THIEU`, `NHAT_KY_TEST`) đúng các cột và công thức ở Mục **12.1**.",
+        "Nhập sẵn **Dòng xuất phát (Tuần 0 / Tháng 0):** 7–8 học viên hiện tại, doanh thu \\~20.000.000đ, đơn giá chuẩn **300.000đ/ca (1-1)** & **250.000đ/ca (nhóm 2–4)**.",
+        "**Tạo Tài Khoản Ngân Hàng / Ví Dự Trữ Riêng Cho \"Quỹ Học Phí Chưa Dạy\" (5 phút):**",
+        "Mở sẵn 1 tài khoản phụ / sổ tiết kiệm online riêng ngay trên app ngân hàng của mày. Từ nay hễ phụ huynh đóng gọn **Chặng 12 tuần (6,8tr / 5,6tr)**, chuyển ngay phần tiền của Tháng 2 & Tháng 3 vào tài khoản dự trữ này — chỉ rút ra đúng phần đã dạy xong trong tháng.",
+        "**Cài Lịch Nhắc Cố Định \"15 Phút Soi Bệnh Sáng Thứ Hai\" (5 phút):**",
+        "Khóa cứng **08:45 – 09:00 sáng Thứ Hai hàng tuần** trên Google Calendar: Mở Tab 1–3 nhập số tuần trước → Soi vào **Bảng 6 Điểm Nghẽn (Mục 12.2)** → Chốt đúng **1 biến số duy nhất** cần A/B test trong tuần này và ghi vào Tab 4 `NHAT_KY_TEST`.",
+        "**Đặt 2 Cột Mốc \"Mở Khóa Giai Đoạn 2\" Ngay Đầu Bảng Dashboard (10 phút):**",
+        "**Cột mốc A (Khi chạm 45–50 triệu/tháng + tỷ lệ chốt Meet ≥ 35%):** Mở khóa **Mục 12.4 — Tuyển Nhân sự \\#1 (Trợ lý Part-time 3–4tr/tháng)** để giải phóng 20 giờ/tuần.",
+        "**Cột mốc B (Khi chạm 55–60 triệu/tháng + đã có 3 Video Organic thắng đậm):** Mở khóa **Mục 12.3 — Chạy Facebook Ads Test 150k–200k/ngày** nhắm Phụ huynh TP.HCM tiến thẳng lên mốc **100 triệu+/tháng**!"
+      ]
+    }
+  ],
+  "content_matrix_40": [
+    {
+      "id": 1,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "**Phụ huynh có con Lớp 8–11:** 3 lý do khiến con học trung tâm IELTS 2 năm tốn 40 triệu nhưng thi thử vẫn kẹt 5.0–5.5.",
+      "channel_format": "FB Bài dài + Reels 75s",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 2,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Vì sao con đạt 8–9 điểm tiếng Anh trên trường nhưng làm đề IELTS Reading lại không kịp giờ? (Góc nhìn chuyên môn, không chê con)",
+      "channel_format": "FB Bài dài + YT 10p",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 3,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "**Sai lầm đắt giá của phụ huynh khi cho con học IELTS Online:** Tưởng ngồi trước Zoom 2 tiếng là học, hóa ra con mở tab khác 60% thời gian.",
+      "channel_format": "FB Bài dài + Zalo",
+      "cta": "Demo Web Step-Lock + Test 0đ",
+      "status": "todo"
+    },
+    {
+      "id": 4,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Đừng ép con đóng tiền cục 35 triệu cho 4 khóa nền trước khi biết chính xác con cần **bao nhiêu buổi** để lên 7.0.",
+      "channel_format": "FB Bài ngắn + Reels 60s",
+      "cta": "Đo Chính Xác Số Buổi (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 5,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "**Lớp 8, Lớp 9 hay Lớp 11 mới nên bắt đầu học IELTS?** Phép tính thời gian thực tế giúp con lớp 12 thảnh thơi ôn thi Đại học.",
+      "channel_format": "FB Bài dài + YT 10p",
+      "cta": "Hồ Sơ Định Hướng IELTS (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 6,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Phép tính \"cái giá của gia sư giá rẻ 150k\": Tiết kiệm vài triệu học phí nhưng tốn 4,66 triệu thi lại + mất 1 năm vàng của con.",
+      "channel_format": "FB Bài dài",
+      "cta": "Bảng Minh Bạch Lộ Trình",
+      "status": "todo"
+    },
+    {
+      "id": 7,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Bố mẹ bận làm ăn, không giỏi tiếng Anh thì làm cách nào kiểm soát việc con học IELTS ở nhà trong đúng **30 giây mỗi tuần**?",
+      "channel_format": "FB Bài dài (kèm ảnh Báo cáo CN) + Reels",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 8,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Đọc kỹ 3 điều này trước khi tin vào tờ giấy **\"Cam kết đầu ra 7.0 bằng văn bản\"** ở các trung tâm thương mại.",
+      "channel_format": "FB Bài dài + Threads",
+      "cta": "Quan điểm minh bạch / Test 0đ",
+      "status": "todo"
+    },
+    {
+      "id": 9,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "Con bị lệch kỹ năng (Nghe 7.5 nhưng Viết–Nói 5.5): Cách gỡ điểm tiết kiệm 50% học phí thay vì học lại từ đầu.",
+      "channel_format": "FB Bài ngắn + Reels 60s",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 10,
+      "pillar": "TRỤ CỘT 1: Bóc Lỗi Sai Hệ Thống & Tiết Kiệm Tiền Oan (10 Ý — Đánh Thẳng AVATAR \\#1: Phụ Huynh Cấp 2–3)",
+      "hook_title": "**Nhắc nhẹ phụ huynh sắp vào mùa thi HK / Hè:** Lịch học IELTS thế nào để con vừa lên band vừa giữ nguyên điểm Toán–Lý–Hóa trên trường?",
+      "channel_format": "FB Bài dài + Zalo",
+      "cta": "Giữ khung giờ tối / Test 0đ",
+      "status": "todo"
+    },
+    {
+      "id": 11,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "**Học sinh Lớp 8 mất gốc hoàn toàn lấy 7.0 IELTS (8.5 Reading, 7.0 Writing) sau 9 tháng:** Cách mình chia nhỏ lộ trình để con không bị ngộp . image\\_490e23.png",
+      "channel_format": "FB Bài dài + Reels + YT 12p",
+      "cta": "Đo số buổi cho con (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 12,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "**96 giờ xoay chuyển cục diện:** Cách mình giúp một bạn đang 6.0 tăng đồng loạt +0.5 cả 3 kỹ năng lên 6.5 kịp hạn nộp bằng sau 4 ngày cấp tốc . image\\_490e23.png",
+      "channel_format": "TikTok/Reels 75s + FB",
+      "cta": "Gói Cấp Tốc / Test 0đ",
+      "status": "todo"
+    },
+    {
+      "id": 13,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "Từ **6.5 lên 7.0 IELTS với điểm Reading 8.5 cháy máy:** Nhật ký 1 ngày trước khi thi bạn Nhật Huy nhắn tin lo sai vặt Writing và cách tụi mình gỡ tâm lý . image\\_490e23.png",
+      "channel_format": "FB Bài dài + Zalo",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 14,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "**2 tuần chạm mốc 7.0 Reading (HS sinh năm 2008):** Bạn ấy không học thêm 1.000 từ vựng mới, chỉ đổi đúng 1 thói quen đọc bài . image\\_490e23.png",
+      "channel_format": "TikTok/Reels 60s + Threads",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 15,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "Thi IELTS lần đầu đạt ngay **7.0 (Listening 8.0, Writing đề khó vẫn giữ chắc 6.0)** sau 1 tuần chốt chiến thuật: Bí mật nằm ở khâu phòng thi . image\\_490e23.png",
+      "channel_format": "FB Bài ngắn + Reels 60s",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 16,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "\"Hồi trước em toàn nhìn câu hỏi rồi mò keyword...\" — Phản hồi thật của một học sinh khi đổi sang **Đọc Trọn Mạch** và bất ngờ vì thừa giờ làm bài . image\\_490e23.png",
+      "channel_format": "FB Ảnh Feedback + TikTok",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 17,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "Câu chuyện **thiếu đúng 0.5 điểm** và bài toán **One Skill Retake (OSR):** Khi nào nên thi lại 1 kỹ năng (như Nhật Huy/Minh Châu), khi nào nên thi full lại cả 4 (như Monika)? image\\_490e23.png",
+      "channel_format": "FB Bài dài + TikTok 75s",
+      "cta": "Tư vấn chiến lược OSR / Test 0đ",
+      "status": "todo"
+    },
+    {
+      "id": 18,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "Học viên có nền đạt **6.5 IELTS (7.0L, 7.0R) chỉ trong 1 tháng:** Đừng học lại những thứ bạn đã giỏi . image\\_490e23.png",
+      "channel_format": "FB Bài ngắn + Threads",
+      "cta": "Đo chính xác số buổi (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 19,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "**Bài học 2 câu Section 1 Listening đáng giá nửa band:** Câu chuyện học sinh Reading 8.5 nhưng mất tập trung 10 giây đầu phòng thi mất cơ hội lên 7.5 . image\\_490e23.png",
+      "channel_format": "TikTok/Reels 60s + FB",
+      "cta": "Checklist 7 ngày trước thi",
+      "status": "todo"
+    },
+    {
+      "id": 20,
+      "pillar": "TRỤ CỘT 2: Case Study Thật (\"How I...\") & Bằng Chứng Bảng Điểm (10 Ý — Đánh Cả 2 Avatar)",
+      "hook_title": "Giải mã bài đọc Yawning (dạng YES/NO/NOT GIVEN Passage 3): Cách giúp học sinh hay mất tập trung làm đúng **3/3 câu** không cần đoán bừa . image\\_490e23.png",
+      "channel_format": "TikTok/Reels (Màn hình) + YT",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 21,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "**Tại sao mình CẤM học sinh dùng mẹo \"scan & skim mò keyword\"?** So sánh trực tiếp trên 1 câu đề thi thật thấy ngay bẫy paraphrase.",
+      "channel_format": "TikTok/Reels 75s + YT 10p",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 22,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Cách phân biệt **FALSE và NOT GIVEN** trong 15 giây bằng tư duy logic (không học thuộc mẹo vớ vẩn).",
+      "channel_format": "TikTok/Reels 60s + Threads",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 23,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Tại sao học sinh Việt cứ đụng **Passage 3 Reading** là tụt tinh thần và mất 30 phút không xong? Cách chia nhịp đọc trọn mạch giữ tỉnh táo.",
+      "channel_format": "TikTok/Reels 60s + FB",
+      "cta": "Link Test Reading 10 Phút (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 24,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "**Writing Task 1 cứ kẹt 5.5 mãi:** 3 lỗi diễn đạt số liệu kiểu \"dịch từ tiếng Việt sang tiếng Anh\" khiến giám khảo trừ điểm thẳng tay.",
+      "channel_format": "TikTok/Reels 75s + FB",
+      "cta": "Test 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 25,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Cách mình hệ thống toàn bộ **Writing Task 1 vào đúng 9 nhóm từ vựng/cấu trúc** thay vì bắt học sinh học thuộc lòng 50 bài mẫu.",
+      "channel_format": "FB Bài dài + Reels 60s",
+      "cta": "Test 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 26,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "**Bí ý khi viết Writing Task 2 / Speaking Part 3?** Phương pháp tư duy Socratic tự đặt 3 câu hỏi móc ý trong 60 giây.",
+      "channel_format": "TikTok/Reels 60s + YT 10p",
+      "cta": "Test 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 27,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Speaking Part 2 cứ nói tới **giây thứ 45 là đơ cứng họng?** Công thức kéo mạch nói tự nhiên đủ 2 phút không cần học vẹt bài mẫu.",
+      "channel_format": "TikTok/Reels 60s + Threads",
+      "cta": "Test 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 28,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Nghe đề Cambridge buồn ngủ muốn xỉu? Cách mình dùng phim bộ (The Mentalist) và YouTube (Kurzgesagt) để học sinh **ngấm Listening 7.0–8.0 tự nhiên**.",
+      "channel_format": "TikTok/Reels 60s + FB",
+      "cta": "Group Zalo / Test 10 Phút",
+      "status": "todo"
+    },
+    {
+      "id": 29,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "**Cảnh báo thi IELTS trên máy tính (Computer-based):** 4 thao tác kỹ thuật nhỏ trên màn hình giúp tiết kiệm hẳn 8 phút làm bài mà ít người chỉ.",
+      "channel_format": "TikTok/Reels 60s + Zalo",
+      "cta": "Test Chẩn Đoán chuẩn máy (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 30,
+      "pillar": "TRỤ CỘT 3: Chuyên Môn Thực Chiến — Đọc Trọn Mạch, Writing & Gỡ Kẹt (10 Ý — Đánh AVATAR \\#2 → Phễu Kép Về Phụ Huynh)",
+      "hook_title": "Mất gốc hoàn toàn nên học **Ngữ pháp** trước hay nhảy thẳng vào **Giải đề IELTS**? Sai thứ tự là mất oan 6 tháng cuộc đời.",
+      "channel_format": "FB Bài dài + Reels 75s",
+      "cta": "Đo lộ trình cho người mất gốc",
+      "status": "todo"
+    },
+    {
+      "id": 31,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Bên trong hệ thống Web Khóa Bước (Step-Lock LMS) mình tự xây cho Trạm IELTS:** Vì sao học sinh không thể \"học đối phó\" hay bỏ bài tập được?",
+      "channel_format": "Reels (Quay màn hình) + YT 10p",
+      "cta": "Trải nghiệm Test trên Web (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 32,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "Tại sao mình **từ bỏ toàn bộ giáo trình IELTS thương mại in sẵn** để tự code hệ thống thích ứng theo từng học sinh?",
+      "channel_format": "FB Bài dài + Threads",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 33,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Trả lời thẳng câu hỏi khó của phụ huynh:** \"Thầy dùng AI hỗ trợ chấm bài có bị máy móc không?\" — Giải thích cơ chế Chấm 2 Lớp (AI sơ khảo + Thầy 8.0 hiệu đính).",
+      "channel_format": "FB Bài dài + Reels 60s",
+      "cta": "Test Chẩn Đoán 4 Kỹ Năng (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 34,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Minh bạch quy trình 1 buổi Test đầu vào 0đ tại Trạm IELTS:** Mình làm gì trong 40 phút để tính ra chính xác con cần 66 buổi (chứ không đoán mò)?",
+      "channel_format": "FB Bài dài (kèm ảnh Hồ sơ mẫu)",
+      "cta": "Đăng ký Suất Chẩn Đoán (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 35,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Cập nhật xét tuyển Đại học 2027:** Bộ siết xét tuyển thẳng IELTS — Vậy phụ huynh nên dừng hay tiếp tục đầu tư cho con? (Phân tích 3 sự thật thực tế)",
+      "channel_format": "FB Bài dài + YT 10p + Reels",
+      "cta": "Hồ Sơ Định Hướng IELTS (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 36,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Một ngày dạy học & nâng cấp hệ thống của giáo viên IELTS 8.0:** Cách mình giữ mức học phí chỉ 150k/giờ (300k/ca 2 tiếng 1-1) bằng đòn bẩy công nghệ.",
+      "channel_format": "Reels Vlog 60s + FB",
+      "cta": "Xem chi tiết lộ trình 300k/250k",
+      "status": "todo"
+    },
+    {
+      "id": 37,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Trả lời thẳng:** \"Sao học 1-1 online mà mình không ngồi đọc bài giảng liên tục suốt 2 tiếng?\" — Giải thích bản chất Active Coaching giúp não học sinh nhớ gấp 3 lần.",
+      "channel_format": "FB Bài dài + Reels 60s",
+      "cta": "Đăng ký Suất Chẩn Đoán (0đ)",
+      "status": "todo"
+    },
+    {
+      "id": 38,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**Tự học IELTS tại nhà bằng web/YouTube được không?** Sự thật sau khi mình từng mở gói tự học và lý do 90% người bỏ cuộc sau ngày thứ 5.",
+      "channel_format": "TikTok/Reels 60s + Threads",
+      "cta": "Gói Hybrid / Test 10 Phút",
+      "status": "todo"
+    },
+    {
+      "id": 39,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**\\[BÀI ASK — Tỷ lệ 10:1\\]** Thông báo mở **5 Suất Chẩn Đoán 4 Kỹ Năng & Đo Số Buổi Miễn Phí** cho đợt khai giảng Thứ Hai tuần tới (công khai khung giờ tối còn trống).",
+      "channel_format": "FB Fanpage + Zalo",
+      "cta": "Form 8 câu (Landing Page)",
+      "status": "todo"
+    },
+    {
+      "id": 40,
+      "pillar": "TRỤ CỘT 4: Hậu Trường Web Step-Lock LMS, Phản Biện & Cập Nhật Tuyển Sinh (10 Ý — Xây Vị Thế \"Category of One\")",
+      "hook_title": "**\\[BÀI SOLD OUT — Khan Hiếm Thật\\]** Cập nhật lịch tuần này: Trạm IELTS đã nhận đủ 2 học viên mới & tạm kín ca tối T2–4–6 — Mở danh sách đăng ký Test cho đợt tuần sau!",
+      "channel_format": "FB Fanpage + Zalo Nhật ký",
+      "cta": "Form đặt lịch đợt kế tiếp",
+      "status": "todo"
+    }
+  ],
+  "objections_10": [
+    {
+      "id": 1,
+      "objection": "\"Để chị về bàn lại với anh nhà / hỏi lại con đã nhé em.\"",
+      "script_markdown": "(90% trường hợp đây là lời từ chối lịch sự vì họ vẫn còn 1 điểm lăn tăn chưa dám nói thẳng: sợ đắt, sợ học online không hiệu quả, hoặc chưa tin thầy).\n\n**Mày đáp:**\n\n`\"Dạ hoàn toàn nên bàn với anh nhà cho đồng thuận chị ạ! Em chỉ hỏi nhỏ chị một câu để tiện gửi thêm thông tin cho anh nhà xem cho đầy đủ: giữa 3 yếu tố là` **(1) Phương pháp dạy & web LMS**`,` **(2) Sự sắp xếp lịch học của con**`, và` **(3) Mức học phí**`, thì lúc nãy nghe xong chị thấy có điểm nào mình vẫn còn hơi lăn tăn muốn em làm rõ thêm trước khi chị nói chuyện với anh không ạ?\"`\n\n- (Họ sẽ buộc phải nói ra nỗi lo thật — ví dụ \"Chị hơi ngại khoản học online\" hoặc \"Tháng này hơi kẹt tiền\" → Mày nhảy thẳng xuống kịch bản tương ứng bên dưới để gỡ dứt điểm! Nếu họ bảo \"Không, mọi thứ ok hết, chỉ cần hỏi ý anh thôi\", thì dùng ngay BAMFAM hẹn 19h30 tối mai gọi lại 3 phút + gửi kèm Video 90 giây tóm tắt để chị mở cho chồng xem)."
+    },
+    {
+      "id": 2,
+      "objection": "\"Học online chị sợ con ngồi trước máy tính lại mở tab chơi game / lướt TikTok, không tập trung bằng học trực tiếp.\"",
+      "script_markdown": "**Mày đáp:**\n\n`\"Chị lo điều này là quá chính xác luôn, em gặp rất nhiều phụ huynh từng mất tiền oan vì cho con học Zoom lớp 15 người, thầy giảng 1 đằng con lướt Facebook 1 nẻo. Nhưng ở Trạm IELTS có` **3 lớp khóa chống xao nhãng** `khác hẳn lớp online bình thường chị ạ:`\n\n`— Thứ nhất là` **không gian tương tác 1-1** `(hoặc nhóm tối đa 4 bạn), không thể trốn sau màn hình tắt mic tắt cam được.`\n\n`— Thứ hai là` **Web Step-Lock LMS ghi nhận toàn bộ dấu vết thao tác**`: con dừng ở câu nào lâu bất thường hoặc chưa làm xong bước 1 thì không mở được bước 2, em nhìn thấy ngay trên màn hình quản lý.`\n\n`— Thứ ba là` **Chính sách trải nghiệm an toàn 4 buổi đầu**`: chị cứ cho con học thử trước 2 tuần đầu tiên (4 buổi); nếu chị thấy con không tập trung hoặc báo cáo Chủ nhật không rõ ràng, em hoàn lại 100% học phí các buổi chưa học ngay lập tức. Như vậy nhà mình được kiểm chứng tận mắt mà chẳng mất rủi ro gì cả!\"`"
+    },
+    {
+      "id": 3,
+      "objection": "\"300k/buổi 2 tiếng nghe hơi cao, bên ngoài chị thấy gia sư sinh viên chỉ lấy 150k–200k, hoặc trung tâm gần nhà tính ra có hơn 100k/buổi.\"",
+      "script_markdown": "(Tuyệt đối không hạ giá! Dùng kỹ thuật Neo Giá Chi Phí Cơ Hội + So sánh đơn giá giờ).\n\n**Mày đáp:**\n\n```\n\"Em hiểu cảm giác của chị khi mới nhìn con số 300k/buổi. Nhưng chị thử tính nhẹ cùng em bài toán thực tế thế này nhé:\n```\n`— Một buổi bên em là` **trọn vẹn 2 tiếng đồng hồ**`, tính ra đơn giá chỉ` **150.000đ/giờ** `với giáo viên` **IELTS 8.0**`, đã bao gồm miễn phí toàn bộ Web Step-Lock LMS, kho video 24/7, đề thi máy tính và báo cáo tuần. Nếu chị ra trung tâm lớn có nền tảng công nghệ tương đương, lớp 1-1 hiện đang thu` **500k–900k/giờ** `(tức 1 triệu đến 1,8 triệu/ca 2 tiếng).`\n\n`— Còn với gia sư 150k dạy chay hoặc lớp trung tâm 20 người giá 120k: rủi ro lớn nhất không phải là học phí rẻ, mà là` **con học 1 năm vẫn thiếu 0.5 điểm** `→ lúc đó gia đình vừa tốn thêm` **4.664.000đ lệ phí thi lại**`, vừa tốn tiền đóng học thêm khóa nữa, vừa mất đi 1 năm thời gian ôn thi Đại học của con.`\n\n`— Tuy nhiên nếu gia đình muốn tối ưu ngân sách xuống thấp hơn mà vẫn giữ nguyên hệ thống Step-Lock và chính em dạy, mình hoàn toàn có thể chuyển sang` **Gói Nhóm Siêu Nhỏ (2–4 bạn) chỉ 250k/ca (2 triệu/4 tuần)**`, hoặc` **Gói Hybrid LMS 1,19 triệu/4 tuần**`. Chị thấy phương án nào vừa vặn với kế hoạch tài chính nhà mình hơn ạ?\"` **\\[Feature Downsell\\]**\n\n\n*100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx*"
+    },
+    {
+      "id": 4,
+      "objection": "\"Thầy nhìn còn trẻ quá, không biết có đủ kinh nghiệm dạy học sinh cấp 2–3 / trị mấy đứa lười học không?\"",
+      "script_markdown": "(Không bao giờ tỏ ra tự ái hay biện minh dài dòng! Xoay ngược \"trẻ\" thành lợi thế chí mạng về công nghệ, tâm lý học sinh & kết quả thực tế).\n\n**Mày đáp:**\n\n`\"Dạ em cảm ơn chị đã hỏi rất thẳng thắn — thực ra mấy phụ huynh cũ lúc mới gặp em lần đầu cũng hay hỏi đúng câu này luôn chị ạ! Nhưng sau khi cho con học 1 tháng thì chính các chị ấy lại khen tuổi trẻ là` **3 lợi thế lớn nhất** `giúp con tiến bộ nhanh:`\n\n`—` **Thứ nhất về khoảng cách thế hệ:** `Học sinh cấp 2–3 hay có tâm lý sợ hoặc đối phó với thầy cô lớn tuổi nghiêm khắc. Em trẻ nên nói chuyện cùng tần số với tụi nhỏ, các bạn chịu mở lòng hỏi bài và không bị áp lực mỗi khi tới giờ học.`\n\n`—` **Thứ hai về công nghệ & cập nhật đề thi mới nhất:** `Em trực tiếp xây dựng Web Step-Lock LMS và thi thực chiến điểm 8.0 sát với xu hướng đề thi máy tính BC/IDP hiện tại nhất, chứ không dạy lại giáo trình cũ cách đây 10 năm.`\n\n*`—`* **Thứ ba, kinh nghiệm sư phạm được chứng minh bằng kết quả thật:** *`Như bảng điểm chính thức em vừa chiếu, bạn`* **Gia Phúc mới lớp 8** *`mất gốc hoàn toàn theo lộ trình của em 9 tháng đã đạt`* **7.0 IELTS (8.5 Reading, 7.0 Writing)***`, cùng rất nhiều anh chị lớp 11–12 đạt 6.5–7.0 ngay lần thi đầu`*\n\n*`. Và chị hoàn toàn không phải tin lời em nói — chị chỉ cần kiểm chứng qua`* **4 buổi đầu tiên** *`xem con có thích học và vào nếp không là rõ ngay ạ!\"`*  \n\n*image\\_490e23.png*"
+    },
+    {
+      "id": 5,
+      "objection": "\"Ủa sao em bảo dạy 1-1 mà anh/chị nghe nói/thấy trên máy thầy có kèm song song bạn khác nữa?\"",
+      "script_markdown": "(Xử lý cực kỳ minh bạch và chuyên nghiệp — biến thứ mày hơi ngại thành điểm cộng khoa học!)\n\n**Mày đáp:**\n\n`\"Dạ câu hỏi này rất hay để em giải thích rõ bản chất mô hình` **Học Chủ Động (Active Coaching 1-1)** `bên em ạ. Nếu dạy theo kiểu cũ, thầy ngồi nói liên tục 2 tiếng thì học sinh chỉ nghe thụ động rồi về nhà quên sạch; ngược lại, nếu để học sinh ngồi đọc bài Reading 20 phút hay viết đoạn văn 30 phút mà thầy chỉ ngồi im nhìn màn hình thì cực kỳ lãng phí thời gian. Nhờ có hệ thống` **Web Step-Lock LMS**`, trong mỗi ca 2 tiếng, khi con đang trong nhịp tự tư duy làm bài trên web, hệ thống vẫn theo dõi từng thao tác của con; và` **bất cứ giây nào con làm xong 1 cụm câu, bị kẹt 1 ý hay cần sửa Writing/Speaking, em vào tương tác 1-1 gỡ trực tiếp ngay lập tức** `— giáo trình, tốc độ và khung giờ 100% thiết kế riêng cho duy nhất con, không chung bài với bất kỳ ai. Nhờ tối ưu công nghệ như vậy nên Trạm IELTS mới giữ được mức phí cực kỳ dễ chịu là` **300k/ca 2 tiếng** `(thay vì phải thu 600k–700k như gói ngồi canh trực tiếp 1-1 hoàn toàn). Chị thấy cách tổ chức này rất hợp lý và hiệu quả cho não bộ của con đúng không ạ?\"`"
+    },
+    {
+      "id": 6,
+      "objection": "\"Con chị bận lịch học chính khóa với học thêm Toán–Lý–Hóa kín mít cả tuần, sợ không theo nổi bài tập LMS.\"",
+      "script_markdown": "**Mày đáp:**\n\n`\"Đây là tình trạng chung của 80% học sinh cấp 3 đang học bên em đó chị! Chính vì biết lịch trường rất nặng nên lộ trình Step-Lock bên em thiết kế theo nguyên tắc` **học ít nhưng trúng đích — chỉ cần 20–30 phút/ngày** `(con có thể tranh thủ làm trên điện thoại/iPad hoặc nghe nguồn tiếng Anh tự nhiên lúc nghỉ giải lao), tuyệt đối không giao cả núi bài tập giấy. Ngoài ra ở gói 1-1, cứ đến` **tuần thi giữa kỳ hoặc cuối kỳ trên trường**`, nhà mình báo trước em bật ngay` **chế độ giảm tải tuần thi trường** `(giảm bài tập web, linh hoạt đổi giờ học) để con tập trung giữ điểm trên lớp, thi xong mình quay lại nhịp bình thường. Nhờ vậy con học IELTS mà điểm Toán–Lý–Hóa vẫn không hề bị ảnh hưởng ạ.\"`"
+    },
+    {
+      "id": 7,
+      "objection": "\"Trung tâm X bên kia họ ký hợp đồng cam kết đầu ra 6.5–7.0 bằng văn bản, bên em có cam kết không?\"",
+      "script_markdown": "(Dùng đúng bài Anti-Guarantee Pha 1 từ Chương 3\n\n— vừa chân thật, vừa hạ uy tín cam kết ảo của đối thủ).  \n\npdfcoffee.com\\_alex-hormozi-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-2021-pdf-free.docx\n\n**Mày đáp:**\n\n`\"Chị hỏi đúng trọng tâm luôn ạ. Em xin chia sẻ thẳng thắn: hiện tại Trạm IELTS` **không treo biển 'cam kết văn bản' kiểu thương mại** `để dụ phụ huynh đóng cục 35–40 triệu ngay từ đầu. Thực tế nhiều phụ huynh từng kể với em: bên kia ghi cam kết nhưng kèm hàng chục điều khoản bắt học sinh không được nghỉ quá 1 buổi, rồi tới lúc thi thiếu điểm họ chỉ cho học lại ké vào lớp đại trà 25 người rất mất thời gian. Thay vào đó, ở Trạm IELTS em` **trao quyền kiểm soát rủi ro tuyệt đối cho chị**`: chị không phải đóng tiền cục cả năm mà chỉ đóng theo chu kỳ ngắn, mỗi Chủ nhật đều có báo cáo LMS minh bạch từng bước, và nếu trong` **4 buổi đầu** `chị thấy con không hợp là em hoàn 100% số buổi còn lại ngay. Em tự tin làm như vậy vì hệ thống Step-Lock bám sát từng nấc — con đi đúng bước là chắc chắn lên điểm thật!\"`"
+    },
+    {
+      "id": 8,
+      "objection": "\"Đợt này cuối tháng nhà chị / em (SV) hơi kẹt chưa xoay kịp 6,8 triệu (hoặc 2,4 triệu) đóng một lần.\"",
+      "script_markdown": "(Kích hoạt ngay Thang Payment Plan Downsell từ Chương 4\n\n).  \n\n100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx\n\n**Mày đáp:**\n\n```\n\"Dạ không sao hết anh/chị (hoặc bạn) ơi, chuyện xoay dòng tiền cuối tháng là rất bình thường mà! Miễn là mình đã thấy phương pháp này thực sự hợp với con rồi thì em hỗ trợ tháo gỡ phần đóng phí ngay:\n```\n`— Nếu nhà mình muốn giữ ưu đãi` **Chặng 24 buổi (6,8 triệu)**`, thường anh/chị nhận lương/chốt sổ vào ngày mấy trong tháng ạ? (VD: mùng 5). Vậy hôm nay nhà mình chỉ cần đóng trước một nửa (`**3.400.000đ**`) để khóa khung giờ đẹp và mở LMS cho con học ngay thứ Hai, nửa còn lại mùng 5 tháng sau mình hoàn tất nốt!`\n\n`— Còn nếu muốn nhẹ nhàng nhất trong tháng đầu để con làm quen trước, nhà mình cứ đóng` **Chu kỳ 4 tuần (8 buổi = 2.400.000đ)** `— hoặc thậm chí` **Gói Khởi Động 4 Buổi (1.200.000đ)** `cho 2 tuần đầu tiên thôi, thấy con tiến bộ rõ rồi mình đóng tiếp 4 buổi sau. Phương án này nhẹ đầu hoàn toàn rồi đúng không ạ?\"`"
+    },
+    {
+      "id": 9,
+      "objection": "\"Chị đọc báo thấy Bộ Giáo dục bỏ / siết xét tuyển thẳng bằng IELTS rồi, giờ đầu tư học IELTS có sợ bị phí tiền không em?\"",
+      "script_markdown": "(Cập nhật bối cảnh thực tế Việt Nam — dập tan hoang mang bằng 3 sự thật không thể chối cãi).\n\n**Mày đáp:**\n\n```\n\"Câu hỏi này 10 phụ huynh thì 8 phụ huynh hỏi em đợt này luôn chị ạ! Em phân tích nhanh 3 thực tế đang diễn ra ngay tại các trường Đại học năm nay để chị yên tâm:\n```\n`1. Dù quy chế bỏ xét tuyển thẳng độc lập chỉ bằng 1 tấm bằng IELTS, nhưng hầu hết các trường Đại học top hiện nay` **vẫn cộng điểm ưu tiên hoặc xét tuyển kết hợp (ĐGNL / Điểm thi THPT / Học bạ + IELTS 6.0–7.0)** `— có IELTS vẫn là lợi thế cực lớn để vượt mặt đối thủ đồng điểm.`\n\n`2.` **Vào tới cổng Đại học rồi thì 100% trường đều yêu cầu Chuẩn Đầu Ra ngoại ngữ mới được cấp bằng tốt nghiệp** `— có sẵn IELTS 6.5+ từ cấp 3 giúp con` **miễn toàn bộ học phần tiếng Anh Đại học** `(tiết kiệm luôn 10–20 triệu tiền học phí tín chỉ tiếng Anh ở trường ĐH và rảnh nguyên 2 năm đầu đi làm thêm/săn học bổng).`\n\n`3. Học ở Trạm IELTS là học` **Đọc–Viết hiểu bản chất**`, nên kể cả không tính chuyện xét tuyển, con vẫn có năng lực đọc tài liệu chuyên ngành tiếng Anh và làm việc môi trường quốc tế sau này. Nên đầu tư lấy gọn bằng sớm từ bây giờ càng sớm càng lợi chị ạ!\"`"
+    },
+    {
+      "id": 10,
+      "objection": "\"Thôi để con thi xong giữa kỳ / để sang tháng sau rồi bắt đầu học nhé em.\"",
+      "script_markdown": "(Đánh nhẹ bằng phép tính hao mòn thời gian + tặng giải pháp \"Khởi động nhẹ\").\n\n**Mày đáp:**\n\n`\"Dạ em hiểu tâm lý sợ con trùng lịch thi trên trường. Tuy nhiên chị tính thử xem: nếu đợi 1 tháng nữa mới bắt đầu, quỹ thời gian trước kỳ thi IELTS bị rút ngắn mất 4 tuần — lúc đó thay vì học thong thả 2 buổi/tuần, con lại phải dồn lên 3–4 buổi/tuần rơi trúng vào kỳ thi học kỳ sau còn mệt hơn nhiều. Hay mình làm thế này cho vẹn cả đôi đường chị nhé: trong 2 tuần con đang thi trên trường, nhà mình cứ chốt giữ khung giờ tối đẹp trước và` **học nhẹ đúng 1 buổi/tuần (cuối tuần)** `+ xem 2 video ngắn trên web cho quen nhịp; thi trên trường xong xuôi là con tăng tốc lên 2–3 buổi/tuần ngay mà không bị mất đà cũng không mất khung giờ tối đẹp. Chị thấy cách này hợp lý không ạ?\"`"
+    }
+  ],
+  "video_hooks_12_md": "#### **4. Kho 12 Câu Hook 3 Giây Mở Miệng Là Quay Được Ngay (6 Cho Phụ Huynh, 6 Cho Học Sinh/SV)**\n\n**6 Hook gọi thẳng AVATAR \\#1 (Phụ huynh Cấp 2–3):**\n\n- \"Phụ huynh có con lớp 8 đến 11 nghe kỹ điều này trước khi đóng cục 30–40 triệu vào trung tâm IELTS...\"\n- \"Vì sao một bạn học sinh lớp 8 mất gốc hoàn toàn lại lấy được 7.0 IELTS (8.5 Reading) chỉ sau 9 tháng học Online tại nhà?\"\n-  \n- image\\_490e23.png\n- \"Nỗi sợ lớn nhất của phụ huynh khi cho con học IELTS Online là con mở tab chơi game — đây là cách hệ thống Web của mình khóa chặt tình trạng đó!\"\n- \"Đừng để con học gia sư 150k dạy chay rồi cuối cùng vẫn mất 4,66 triệu lệ phí thi lại IELTS...\"\n- \"Con học tiếng Anh trên trường toàn 8–9 điểm nhưng đụng đề IELTS chỉ được 4.5? Không phải do con yếu, mà do 1 khác biệt cực lớn này!\"\n- \"Nhiều phụ huynh hỏi mình: 'Bộ siết xét tuyển thẳng IELTS rồi thì có nên cho con dừng học không?' — Đây là 3 con số thực tế tại các trường Đại học hiện nay!\"\n\n**6 Hook gọi thẳng AVATAR \\#2 (Học sinh Cấp 3 & Sinh viên → Kéo về Phễu Kép):**\n\n7. \"Đây là lý do mình CẤM học sinh dùng mẹo 'scan & skim mò keyword' khi làm IELTS Reading!\"\n\n8. \"Còn đúng 4 ngày là phải nộp bằng 6.5 mà lần trước mới được 6.0 — đây là cách mình giúp một bạn kéo đồng loạt +0.5 cả 3 kỹ năng trong đúng 1 tuần!\"\n\n\n9. \"Nếu bạn cứ đụng dạng True/False/Not Given ở Passage 3 là sai tùm lum, dừng lại 45 giây sửa đúng 1 thói quen này!\"\n\n10. \"2 tuần kéo Reading lên thẳng 7.0 mà không học thêm 500 từ vựng mới — bạn học sinh sinh năm 2008 này đã làm gì?\"\n\n\n11. \"Đạt 8.5 Reading nhưng mất oan cơ hội lên 7.5 Overall chỉ vì 10 giây mất tập trung ở Section 1 Listening — bài học xương máu cho ai sắp thi máy!\"\n\n\n12. \"Tự học IELTS bằng YouTube và web miễn phí có lên được 7.0 không? Sự thật sau khi mình từng mở gói tự học và lý do 90% người bỏ cuộc sau ngày thứ 5!\"  \n\nimage\\_490e23.png",
+  "signature_playbooks": [
+    {
+      "id": "sc_48h_golden",
+      "name": "48 Giờ Vàng Onboarding",
+      "category": "Retention / Core",
+      "source_chapter": 11,
+      "required_modules": [
+        "mod_core_steplock",
+        "mod_calendar_shield"
+      ],
+      "cooldown_type": "Per New Student",
+      "content_markdown": "#### **Quy Trình Onboarding Cầm Tay Chỉ Việc (Giờ 0 → Ngày 7 — Copy–Paste Toàn Bộ)**\n\n##### **Mốc 1 — Giờ 0 (Ngay trong vòng 5 PHÚT sau khi tài khoản ting-ting!)**\n\n- **Hành động:** Lập tức lập **Nhóm Chat Zalo Gia Đình (3 người: Phụ huynh + Học sinh + Mày)** tên `[Trạm IELTS] Lộ trình của [Tên con] — Aim [X.X]` (nếu là SV tự học thì dùng thẳng khung chat riêng).\n\n**Gửi ngay Tin Nhắn Chào Mừng + Mở Khóa Quà Tặng (Tạo cảm giác chuyên nghiệp hơn cả trung tâm 50 triệu):**\u000b`\"Em chào anh/chị [Tên PH] và chào [Tên con] chính thức gia nhập Trạm IELTS ạ! 🎉`\n\n`Em xác nhận đã nhận đủ học phí [Gói học: VD Chặng 24 buổi 1-1 = 6.800.000đ / Chu kỳ 4 tuần 8 buổi = 2.400.000đ]. Để gia đình hoàn toàn an tâm theo dõi, em tổng hợp ngắn gọn` **4 thông tin khóa lịch** `của con ngay tại đây (em ghim lên đầu nhóm cho dễ tìm nhé ạ):`\n\n`1.` **Lịch học chính thức:** `[VD: 20h00–22h00 Thứ 2–4–6], khai giảng buổi đầu tiên vào` **\\[Thứ Hai ngày ...\\]** `tại đường link phòng Google Meet cố định này: [Link Meet].`\n\n`2.` **Tài khoản Web Step-Lock LMS của con:** `Link đăng nhập [Link Web] | Tài khoản: [...] | Mật khẩu: [...].`\n\n`3.` **Bộ Quà Tặng đi kèm đã mở sẵn:** `Cẩm nang 300 Từ vựng Writing Task 1 + Thư viện Nguồn Nghe–Xem Tự Nhiên theo band [Đính kèm link Drive/LMS].`\n\n`4.` **Nhịp đồng hành:** `Cứ` **20h00 tối Chủ nhật hàng tuần**`, em sẽ gửi bảng Báo cáo tiến độ 4 dòng trực tiếp vào nhóm này để anh/chị nắm trọn tình hình của con trong 30 giây.`\n\n- `👉` **Nhiệm vụ nhỏ khởi động trước buổi đầu (10 phút):** `Tối nay [Tên con] đăng nhập vào Web Step-Lock LMS, xem trước` **Video Chào Mừng & Hướng Dẫn Sử Dụng (3 phút)** `và bấm làm thử 3 câu Reading khởi động, xong chụp màn hình gửi vào nhóm này để anh xác nhận máy mình chạy mượt hết nha!\"`\n\n##### **Mốc 2 — Giờ thứ 12–24 (Kiểm Tra Kích Hoạt — Bắt Buộc Tạo Fast Win \\#1!)**\n\n- **Hành động:** Kiểm tra log trên Web LMS xem con đã đăng nhập và xem video hướng dẫn chưa.\n    - Nếu con đã làm: Nhảy vào nhóm Zalo khen ngay trong 30 giây! (\"Hoan hô \\[Tên con\\] đã kích hoạt xong tài khoản và làm đúng 3/3 câu khởi động siêu nhanh! Hẹn gặp em tối Thứ Hai nhé!\" → **Fast Win \\#1**: Phụ huynh nhìn thấy con hào hứng vào web học ngay từ trước buổi 1, cảm giác hối hận biến mất sạch!).\n    - Nếu sau 24 giờ con chưa đăng nhập: Nhắn riêng nhắc nhẹ học sinh cực thân thiện (\"\\[Tên con\\] ơi, em thử đăng nhập link LMS chưa? Có bị kẹt lỗi máy tính hay quên mật khẩu chỗ nào không nhắn anh mở lại cho kịp buổi Thứ Hai nha!\"). Tuyệt đối không chờ tới sát giờ học mới cuống cuồng sửa lỗi đăng nhập!\n\n##### **Mốc 3 — Buổi Học Đầu Tiên (Giờ thứ 24–48 — Tạo Fast Win \\#2 Cho Học Sinh!)**\n\n- **Kỹ thuật dạy Buổi 1 (Khác biệt sống còn): Tuyệt đối không dành buổi đầu để giảng ngữ pháp khô khan hay chê con yếu!** Thiết kế Buổi 1 để con **phải tự tay làm đúng được ít nhất 1 cụm bài Reading khó (như True/False/Not Given) bằng Đọc Trọn Mạch** hoặc viết hoàn chỉnh 1 đoạn Mở bài + Tổng quan (Overview) Writing Task 1 cực mượt.\n- **Ngay sau khi tắt Google Meet Buổi 1 (trong vòng 30 phút — KHÔNG đợi Chủ nhật!):** Gửi 1 tin nhắn ngắn 3 dòng vào Nhóm Zalo Gia Đình:\u000b`\"Em báo tin vui nhỏ sau Buổi học đầu tiên hôm nay ạ: [Tên con] bắt nhịp với hệ thống Step-Lock rất nhanh! Hôm nay con đã tự áp dụng Đọc Trọn Mạch làm đúng [VD: 5/6 câu dạng khó] mà không cần đoán mò keyword, tinh thần học rất tập trung. Bài tập nhẹ cho 2 ngày tới (khoảng 25 phút/ngày) đã tự mở khóa sẵn trên Web rồi, anh/chị yên tâm nhé ạ!\"`\n    - (Hiệu ứng: Đây là **Fast Win \\#2** đúng trong 48 Giờ Vàng — 95% phụ huynh nhận tin nhắn này lúc 22h15 tối đều cảm thấy cực kỳ xúc động và tin chắc mình đã chọn đúng thầy!)\n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n##### **Mốc 4 — Ngày thứ 7 (Tối Chủ Nhật Tuần 1 — Fast Win \\#3 & Khóa Nếp Báo Cáo)**\n\n- Gửi đúng **Báo Cáo Tiến Độ Tuần 1** (theo mẫu Cờ Xanh/Vàng/Đỏ bên dưới) đúng khung **20h00 tối Chủ nhật** (không trễ 1 phút!). Khi mày nói \"20h00 Chủ nhật em gửi báo cáo\" và đúng 20h00 Chủ nhật tin nhắn ting-ting thật → sự giữ lời hứa lặp lại này xây dựng **niềm tin tuyệt đối (Trust Compounding)**\n- .\n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx"
+    },
+    {
+      "id": "sc_sunday_traffic_light",
+      "name": "Báo Cáo Chủ Nhật Đèn Giao Thông (Xanh/Vàng/Đỏ)",
+      "category": "Retention / Referral",
+      "source_chapter": 11,
+      "required_modules": [
+        "mod_core_steplock",
+        "mod_warm_followup"
+      ],
+      "cooldown_type": "Weekly (Sunday 19:30)",
+      "content_markdown": "#### **Hệ Thống Báo Cáo Chủ Nhật \"Đèn Giao Thông\" (Mất Đúng 2 Phút/Học Viên — Chống Nghỉ Ngang & Tự Động Kích Hoạt Giới Thiệu)**\n\nThay vì viết văn dài dòng tốn thời gian, mày dùng đúng **3 Mẫu Báo Cáo Chuẩn Hóa** dựa trên log % hoàn thành bài trên Web Step-Lock LMS của tuần đó:\n\n##### **🟢 MẪU CỜ XANH (Hoàn thành ≥85% bài LMS, chuyên cần tốt — Mỏ vàng xin Giới thiệu!)**\n\n**🟢 \\[TRẠM IELTS — BÁO CÁO TUẦN X CỦA CON: (TÊN)\\]**\n\n*`•`* **Chuyên cần & Web Step-Lock:** *`Tham gia đủ buổi | Hoàn thành`* **95%** *`bài khóa bước trên web (Rất tốt!).`*\n\n*`•`* **Điểm sáng tuần này:** *`Con đã xử lý mượt dạng [VD: Matching Headings / Overview Task 1], tốc độ đọc tăng rõ so với tuần trước.`*\n\n*`•`* **Trọng tâm tuần tới:** *`Bắt đầu chuyển sang [VD: Luyện tốc độ Passage 2 + Viết Body Task 1].`*\n\n*`•`* **Phối hợp gia đình:** *`Không cần nhắc thêm — anh/chị nhớ khen khích lệ tinh thần tự giác của con tuần này nhé ạ!`*\n\n```\n(Riêng tuần thứ 2 và tuần thứ 4 Cờ Xanh, chèn thêm 1 dòng P.S xin giới thiệu từ Chương 7!)\n```\n##### **🟡 MẪU CỜ VÀNG (Hoàn thành 50–80% bài LMS hoặc có dấu hiệu uể oải / bận thi trường)**\n\n**🟡 \\[TRẠM IELTS — BÁO CÁO TUẦN X CỦA CON: (TÊN)\\]**\n\n*`•`* **Chuyên cần & Web Step-Lock:** *`Tham gia đủ buổi | Hoàn thành`* **65%** *`bài khóa bước (còn trễ 2 bài Reading ngắn trên web).`*\n\n*`•`* **Nhận xét:** *`Trong giờ Meet con hiểu bài rất nhanh, tuy nhiên do tuần này bài trên trường nhiều nên con làm bài về nhà hơi gấp sát giờ học, dễ làm chậm nhịp lên điểm.`*\n\n*`•`* **Giải pháp tuần tới:** *`Em sẽ giảm nhẹ tải bài tập xuống đúng 20 phút/ngày trong tuần này để con đỡ ngộp và tập trung gỡ kỹ 2 bài còn thiếu.`*\n\n*`•`* **Nhờ phụ huynh phối hợp:** *`Anh/chị hỏi thăm nhẹ xem tuần tới lịch thi trên trường của con có căng không, và nhắc con hoàn thành bài LMS trước 18h tối Thứ Ba giúp em nhé ạ!`*\n\n##### **🔴 MẪU CỜ ĐỎ (Hoàn thành <50% bài LMS hoặc nghỉ/trễ không lý do — Can Thiệp Chặn Đứt Nguy Cơ Rớt Điểm & Nghỉ Học!)**\n\n**🔴 \\[TRẠM IELTS — CẢNH BÁO TIẾN ĐỘ TUẦN X CỦA CON: (TÊN)\\]**\n\n*`•`* **Tình trạng trên Web Step-Lock:** *`Tuần này con chỉ hoàn thành`* **30%** *`bài khóa bước và chưa nộp bài Writing định kỳ.`*\n\n*`•`* **Chia sẻ thẳng thắn từ em:** *`Như đã thống nhất từ ngày đầu, mục tiêu của Trạm IELTS là giúp con đạt điểm thật chứ không dạy cho có. Nếu tình trạng bỏ bài kéo dài thêm 1 tuần, con sẽ bị hổng mắt xích và không kịp tiến độ [66] buổi để đạt aim [7.0].`*\n\n*`•`* **Hướng xử lý ngay:** *`Tối mai (hoặc trưa mai) chị cho em xin`* **5 phút gọi điện trực tiếp** *`với chị (và trò chuyện riêng với con) để xem con đang bị vướng tâm lý, quá tải lịch trường hay gặp khó ở phần nào để hai bên tháo gỡ ngay lập tức nhé chị!`*\n\n(Tại sao Mẫu Cờ Đỏ lại khiến phụ huynh NỂ mày hơn thay vì giận mày? Vì ở trung tâm lớn, con bỏ bài 3 tháng cũng chẳng ai nói một câu cho đến khi thi rớt. Khi mày chủ động gửi Cờ Đỏ sớm ngay tuần đầu con lơ là, phụ huynh thấy mày **quá có tâm và trách nhiệm** → họ lập tức quay sang chấn chỉnh con học nghiêm túc lại!)"
+    },
+    {
+      "id": "sc_meet_30m_script",
+      "name": "Phễu Kép & Kịch Bản Chốt Google Meet 30 Phút (6 Chặng)",
+      "category": "Sales / Closing",
+      "source_chapter": 6,
+      "required_modules": [
+        "mod_meet_closing",
+        "mod_core_steplock"
+      ],
+      "cooldown_type": "Per Lead Meet",
+      "content_markdown": "### **6.3. Kịch Bản Cuộc Gọi Tư Vấn 30 Phút — Chi Tiết Từng Phút, Từng Câu Chữ (Word-For-Word)**\n\nBám sát đúng khung 6 chặng dưới đây. Khi chưa quen, mày có thể để bản tóm tắt 6 chặng này ngay ở nửa màn hình phụ để nhìn theo.\n\n#### **CHẶNG 1 (Phút 00 – 03): Phá Băng, Tạo Thiện Cảm & Nắm Quyền Điều Phối (Frame Control)**\n\nMục tiêu: Giữ quyền chủ động cuộc gọi ngay từ giây đầu tiên để phụ huynh không nhảy vào hỏi cụp lủn \"Học phí bao nhiêu em?\" trước khi họ hiểu giá trị.\n\n**Mày nói:**\n\n```\n\"Dạ em chào anh/chị [Tên phụ huynh], chào [Tên con] nhé! Hôm nay anh/chị có nghe rõ tiếng em và thấy rõ hình không ạ? ... Dạ tốt quá.\n```\n`Trước hết em cảm ơn anh/chị và con đã dành thời gian làm bài kiểm tra đầu vào rất nghiêm túc. Để tiết kiệm thời gian cho gia đình mình, buổi trao đổi hôm nay gói gọn trong khoảng` **25–30 phút** `với đúng 3 phần rõ ràng nhé chị:`\n\n`—` **Phần 1 (khoảng 10 phút):** `Em trả chi tiết kết quả 4 kỹ năng của con, chỉ ra điểm con đang làm tốt và đúng 2–3 nút thắt khiến điểm con chưa bứt lên được.`\n\n`—` **Phần 2 (khoảng 5 phút):** `Em sẽ ngồi trực tiếp với [Tên con] thử xử lý luôn 1 câu Reading con vừa bị sai để con tự cảm nhận cách học hiểu bản chất bên em xem con có thấy dễ tiếp thu không.`\n\n`—` **Phần 3 (khoảng 10 phút cuối):** `Em gửi gia đình mình Bản Đồ Số Buổi dự kiến và giải đáp mọi câu hỏi về lộ trình cũng như học phí. Nếu cuối buổi anh/chị thấy phù hợp thì mình xếp lịch, còn nếu chưa phù hợp thì gia đình cứ giữ bản lộ trình đó về tham khảo thoải mái, không áp lực gì hết ạ. Mình bắt đầu luôn anh/chị nhé?\"`\n\n(Tác dụng của câu cuối: Khi mày nói **\"không áp lực gì hết, chưa phù hợp cứ giữ bản lộ trình về tham khảo\"**, toàn bộ hàng rào phòng thủ \"sợ bị chốt sale\" trong đầu phụ huynh lập tức sập xuống 100%!)\n\n#### **CHẶNG 2 (Phút 03 – 10): Khám Bệnh & Đọc Vị Nỗi Đau (\"The Pain Is The Pitch\")**\n\nMục tiêu: Hỏi 3 câu chẩn đoán bối cảnh (What–Who–When)\n\nrồi chiếu Tab 1 (Hồ Sơ Chẩn Đoán) để phụ huynh cảm thấy được thấu hiểu tuyệt đối\n\n.  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx+ 1\n\n**Bước 2A — 3 Câu Hỏi Khơi Nỗi Đau & Mục Tiêu (Mất 3 phút — Để phụ huynh tự nói ra lý do họ CẦN mày):**\n\n**Mày hỏi:**\n\n                    - `\"Trước khi em chiếu bảng điểm chi tiết, chị chia sẻ giúp em một chút: mục tiêu đợt này nhà mình đặt cho con là` **\\[Aim, VD: 7.0\\]** `vào khoảng` **\\[Thời điểm, VD: tháng 5 năm sau\\]** `để phục vụ xét tuyển ĐH / chuẩn đầu ra đúng không ạ?\"`\n                    - `\"Trước đây con đã từng học IELTS ở trung tâm hay gia sư nào chưa chị? Hồi đó chị thấy con gặp khó khăn nhất ở điểm nào khiến gia đình muốn tìm hướng đi mới?\" (Chăm chú lắng nghe, gật đầu, ghi lại đúng 2 từ khóa phụ huynh phàn nàn — VD: \"lớp đông\", \"học mãi không lên Reading\", \"về nhà không chịu làm bài\" — để chút nữa dùng lại chính từ đó!)`\n                    - `(Quay sang hỏi học sinh bằng giọng thân thiện, đồng cảm): \"[Tên con] ơi, lúc làm bài test vừa rồi em thấy phần nào làm em 'ngán' nhất — đọc không kịp giờ, bị lú mấy câu True/False/Not Given, hay tới phần Writing không biết viết gì?\"`\n\n**Bước 2B — Chiếu Tab 1 (Hồ Sơ Chẩn Đoán 1 Trang) & Khen Trước – Chẩn Bệnh Sau (Mất 4 phút):**\n\n- **Quy tắc khen trước để học sinh thích mày:** Tuyệt đối KHÔNG mở miệng ra là chê con dốt! Luôn chỉ ra ít nhất 1 điểm sáng thật trước mặt bố mẹ:\u000b`\"Đây là Hồ Sơ Chẩn Đoán 4 kỹ năng của [Tên con]. Đầu tiên em muốn khen con một điểm rất sáng: [VD: phần phát âm / phần nghe chi tiết Section 1–2 / vốn từ vựng nền] của con thực ra không hề yếu như con nghĩ đâu chị, bằng chứng là [chỉ vào số câu đúng]. Cho nên phần này con không cần tốn tiền học lại từ đầu.\"` **(Cài sẵn cú Unselling đầu tiên!)**\n-  \n- *100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx*\n\n**Chỉ ra đúng \"Căn Bệnh Hệ Thống\" (Đổ lỗi cho PHƯƠNG PHÁP CŨ, KHÔNG đổ lỗi cho năng lực của con):**\u000b`\"Lý do duy nhất khiến điểm tổng của con hiện đang dừng ở mức` **\\[VD: 5.5\\]** `không phải do con kém thông minh hay lười đâu chị, mà do con đang bị` **mắc kẹt bởi 2 thói quen cũ rất phổ biến**`:`\n\n`—` **Thứ nhất ở Reading:** `Con đang làm đúng kiểu học mẹo trên mạng là đọc câu hỏi rồi lướt mắt đi mò từ khóa (keyword). Cách này gặp bài dễ thì ăn may, nhưng cứ sang Passage 2–3 và dạng True/False/Not Given là 100% dính bẫy diễn đạt lại (paraphrase), vừa tốn thời gian đọc đi đọc lại, vừa sai oan.`\n\n- `—` **Thứ hai ở Writing & Speaking:** `Con có ý trong đầu nhưng chưa có khung tư duy triển khai bài học thuật, viết theo kiểu dịch từ tiếng Việt sang tiếng Anh nên bị sai vặt ngữ pháp và tụt điểm tiêu chí Coherence.\"`\n- **Đánh nhẹ vào \"Nỗi sợ tương lai\" (When — Future Nightmare)**\n- :  \n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n- `\"Thực ra nếu cứ giữ thói quen cũ này tự cày thêm 20 quyển đề nữa thì điểm của con vẫn sẽ đứng im ở 5.5 thôi chị — đó là lý do nhiều bạn ôn cả năm ở trung tâm đông người mà đi thi vẫn hụt 0.5–1.0 band, rất phí thời gian vàng của lớp [X].\"`\n\n#### **CHẶNG 3 (Phút 10 – 15): Màn \"Chiến Thắng Nhanh 5 Phút\" Cho Học Sinh (Mini-Demo Đọc Trọn Mạch)**\n\nĐây là \"vũ khí hạt nhân\" giúp Trạm IELTS khác biệt hoàn toàn với 99% sale trung tâm (vì sale trung tâm không biết dạy, chỉ biết nói suông!). Mày chiếu **Tab 2** (đúng 1 đoạn Reading + 1 câu True/False/Not Given bạn học sinh vừa làm sai).\n\n**Mày nói trực tiếp với Học sinh (phụ huynh ngồi bên cạnh tự khắc quan sát và cực kỳ ấn tượng):**\n\n```\n\"[Tên con] nhìn lên màn hình cùng anh đúng 3 phút câu số [X] hồi nãy em chọn sai nha. Hồi nãy lúc làm câu này, có phải em thấy chữ '[Từ khóa A]' trong câu hỏi, xong em chạy lên đoạn văn tìm chữ giống giống rồi khoanh đại [False/Not Given] đúng không?\"\n(Học sinh gật đầu ngay: \"Dạ đúng rồi anh!\")\n```\n`\"Đó, y chang bẫy của người ra đề luôn! Giờ em quên hết mấy mẹo tìm từ khóa đi, làm thử theo cách` **Đọc Trọn Mạch** `bên anh: đừng nhảy cóc, em đọc chậm từ đầu câu đến cuối câu đúng 2 câu này và dịch nôm na thành 1 ý tiếng Việt bình thường cho anh nghe xem tác giả đang muốn kể chuyện gì.\"`\n\n```\n(Dẫn dắt con đọc và hiểu nghĩa câu trong 60–90 giây bằng câu hỏi gợi mở Socratic — không mớm đáp án ngay để con TỰ tìm ra đáp án đúng).\n```\n`\"Đấy! Em thấy chưa? Khi em hiểu trọn mạch câu này nói A chứ không hề nhắc tới B, thì đáp án câu này 100% phải là` **\\[Đáp án đúng\\]** `đúng không? Mất có 30 giây mà không cần đoán mò tí nào luôn! Em thấy cách đọc hiểu bản chất này so với cách mò keyword hồi trước thì sao?\"`\n\n- **Khoảnh khắc vàng:** Đứa nhỏ sáng mắt lên trả lời \"Dạ dễ hiểu hơn hẳn anh ơi, hồi trước em toàn đọc loạn hết cả lên!\".\n- **Mày quay ngay sang nói với Phụ huynh:**\u000b*`\"Chị thấy không ạ? Bạn nhà mình tiếp thu rất nhanh! Chỉ cần đổi đúng phương pháp từ 'mò mẹo' sang`* **Đọc Trọn Mạch** *`là con bắt được ngay. Trước đây em có bạn học sinh nữ sinh năm 2008 áp dụng đúng phương pháp này trong 2 tuần lên thẳng 7.0 Reading, hay bạn Nhật Huy và bạn Gia Phúc mới lớp 8 thi BC đạt hẳn`* **8.5 Reading** *`luôn đó chị`*\n- *`.\"`*  \n- *image\\_490e23.png*\n\n#### **CHẶNG 4 (Phút 15 – 20): Trình Diễn Web Step-Lock LMS & Dập Tan Nỗi Lo Học Online Của Phụ Huynh**\n\nMục tiêu: Giờ học sinh đã mê mày rồi, đến lượt mày **khóa chặt niềm tin của Phụ huynh** bằng bằng chứng trực quan (Tab 3 & Tab 4).\n\n**Mày chia sẻ Tab 3 (Màn hình Web Step-Lock LMS) và nói:**\n\n`\"Phương pháp tốt chỉ là 50% thôi chị. 50% còn lại khiến nhiều gia đình ngại học Online là:` **'Nhỡ thầy dạy xong con về không chịu làm bài, hoặc trong giờ con lơ là thì bố mẹ đi làm bận bịu làm sao biết được?'**`.`\n\n`Chính vì hiểu nỗi lo đó nên em tự xây dựng riêng nền tảng` **Web Khóa Bước (Step-Lock LMS)** `này cho học viên Trạm IELTS — chị nhìn trực tiếp trên màn hình em demo luôn nhé:`\n\n`1.` **Khóa từng bước tự động:** `Toàn bộ lộ trình của con được chia thành từng nấc nhỏ trên web, kèm video giảng bản chất quay sẵn xem lại 24/7. Con` **phải hiểu và hoàn thành đạt chuẩn bước trước thì hệ thống mới mở khóa bước sau** `— không có chuyện làm đối phó hay bỏ bài.`\n\n`2.` **Học Chủ Động 2 Lớp:** `Trong ca Google Meet 2 tiếng, em không ngồi đọc slide cho con chép thụ động. Con trực tiếp thực hành trên hệ thống, vướng chỗ nào em nhảy vào gỡ 1-1 ngay tại trận; ngoài giờ học nếu con làm Writing/Speaking buổi tối, hệ thống AI sơ khảo giúp bắt lỗi vặt ngữ pháp ngay lập tức, sau đó vào ca học` **chính em (IELTS 8.0) trực tiếp hiệu đính tư duy và chấm chữa sâu**`.`\n\n`3.` **Báo cáo Chủ nhật gửi Zalo chị (chiếu ảnh mẫu báo cáo 4 dòng):** `Mỗi tối Chủ nhật chị chỉ tốn đúng` **30 giây đọc tin nhắn Zalo** `là biết sạch tuần này con hoàn thành bao nhiêu % bài LMS, tiến bộ ở đâu và có cần gia đình nhắc gì không. Bố mẹ hoàn toàn nhàn đầu không phải ngồi kè kè kèm con mỗi tối.\"`\n\n**Mày lướt nhanh sang Tab 4 (Chiếu 1–2 Bảng Điểm BC/IDP rõ nét khớp nhất với con họ):**\n\n*`\"Đây là kết quả thực tế của học viên bên em áp dụng đúng mô hình này: như bạn`* **Gia Phúc mới lớp 8** *`bắt đầu từ mất gốc hoàn toàn, đi theo đúng Step-Lock LMS 9 tháng thi Hội đồng Anh đạt`* **7.0 Overall (Reading 8.5, Writing 7.0)***`; hay bạn`* **Nhật Huy** *`từ 6.5 lên`* **7.0 (8.5 Reading)** *`đạt đúng aim`*\n\n```\n. Tất cả đều là năng lực thật chứ không học tủ.\"  \n```\n*image\\_490e23.png*\n\n#### **CHẶNG 5 (Phút 20 – 27): Kê Đơn Lộ Trình & Chốt Đơn Theo Đúng Chuỗi Money Model (Mốc 300k/ca)**\n\nĐây là 7 phút quyết định tiền có về tài khoản hay không. Đi đúng thứ tự 5 bước không bỏ bước nào: **Trình bày Bản Đồ Số Buổi → Decoy Contrast → Unselling + Anchor 600k → Core Offer 300k & 250k → Chốt trước, Bonus sau (hoặc đi thang Downsell)**\n\n.  \n\npdfcoffee.com\\_alex-hormozi-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-2021-pdf-free.docx+ 1\n\n**Bước 5.1 — Trình bày Lộ Trình & Phép Tính Thời Gian (Exploding Opportunity):**\n\n\npdfcoffee.com\\_alex-hormozi-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-2021-pdf-free.docx\n\n`\"Quay lại bài toán của [Tên con]: từ mức hiện tại` **\\[5.5\\]** `lên chắc chắn` **\\[7.0\\]** `theo đúng chuẩn năng lực thật, hệ thống đo chính xác lộ trình của con là` **\\[66 buổi x 2 giờ\\]** `(chia làm 4 chặng rõ ràng trên Hồ sơ). Nếu con học đều` **3 buổi/tuần** `thì mất khoảng` **5,5 tháng** `— bắt đầu ngay thứ Hai tuần tới thì con sẽ dư hẳn 3 tuần trước đợt nộp hồ sơ để thi thử và dự phòng, không bị dồn lịch vào đợt thi học kỳ trên trường.\"`\n\n**Bước 5.2 — Câu Hỏi Decoy Tương Phản (Xin phép bán hàng tự nhiên):**\n\n\n100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx\n\n`\"Toàn bộ Bản Hồ Sơ và Bản Đồ 66 buổi này lát em gửi PDF qua Zalo tặng gia đình. Thực ra nhà mình hoàn toàn có thể cầm bản đồ này cho con tự tìm tài liệu tự học miễn phí ở nhà cũng được. Em chỉ hỏi thật chị một câu để tư vấn sát nhất: đợt này gia đình muốn để con` **tự mày mò thử sức**`, hay mình muốn` **đồng hành trực tiếp trên hệ thống Step-Lock cùng em** `để chốt gọn tấm bằng 7.0 đúng hạn ạ?\"`\n\n```\n(Phụ huynh gật đầu: \"Chị muốn cho con học với em chứ nó tự học sao nổi! Học phí bên em thế nào?\")\n```\n**Bước 5.3 — Chiếu Bảng Giá 3 Cột: Unselling + Anchor 600k → Giải Cứu Xuống 300k (1-1) & 250k (Nhóm):**\n\n\n100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx\n\n```\n\"Dạ em trình bày minh bạch toàn bộ các hình thức tại Trạm IELTS để gia đình chọn phương án tối ưu nhất nhé chị:\n```\n`—` **Hình thức cao nhất là Gói VIP 1-1 Trực Tiếp Offline (600.000đ/ca 2 giờ — Chặng 24 buổi là 14.400.000đ)**`, hiện em chỉ giữ đúng 2 suất toàn hệ thống. Tuy nhiên như em nói thẳng lúc nãy, nhà mình không cần thiết phải tốn tiền gấp đôi và mất công đưa đón kẹt xe làm gì cả` **\\[Unselling + Anchor\\]***`.`*\n\n`— Chị chỉ cần chọn` **Gói 1-1 Online Cá Nhân Hóa** `— giữ nguyên 100% chất lượng chuyên môn, vẫn chính em (8.0) trực tiếp kèm 1-1, trọn bộ tài khoản Web Step-Lock LMS, kho video 24/7, chấm chữa 2 lớp và báo cáo Zalo Chủ nhật,` **cam kết 0 đồng phụ thu giáo trình hay tài khoản** `— mà học phí chỉ còn đúng một nửa:` **300.000đ/ca 2 giờ** `(tính ra chỉ` **150.000đ/giờ**`, rẻ hơn nhiều so với 1-1 trung tâm đang thu 500k–900k/giờ mà con lại được kèm sát từng bước).`\n\n`— Ngoài ra bên em còn có` **Gói Nhóm Siêu Nhỏ (2–4 bạn cùng trình độ)** `mức` **250.000đ/ca** `(chỉ rẻ hơn 1-1 đúng 50k/buổi). Tuy nhiên với các bạn cần bứt tốc hoặc lệch kỹ năng như con, phần lớn phụ huynh chọn thẳng` **1-1 Online 300k** `vì thêm có 50k/buổi mà được` **chủ động 100% khung giờ theo lịch học trên trường** `và sửa sâu bài riêng của con.\"`\n\n**Bước 5.4 — Đưa Ra Cơ Chế Thu Tiền & A/B Choice (Áp dụng Chu kỳ 4 tuần + Waived Fee + Buy X Get Y):**\n\n\n100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx\n\n`\"Đặc biệt tại Trạm IELTS, em` **không bao giờ ép phụ huynh đóng cục 20–30 triệu cả năm** `ngay từ đầu đâu ạ. Để gia đình an tâm kiểm chứng tiến bộ của con, nhà mình có 2 cách đóng cực kỳ linh hoạt:`\n\n`—` **Phương án 1 (Được nhiều phụ huynh chọn nhất — Đóng gọn Chặng 12 tuần / 24 buổi):** `Học phí gốc là` **7.200.000đ**`, nhưng nhà mình được` **MIỄN PHÍ 100% Phí khởi tạo hệ thống & dựng lộ trình LMS (1.000.000đ)** `VÀ được chọn 1 trong 2 ưu đãi:` **đóng gọn 6.800.000đ** `(tiết kiệm 400k), hoặc đóng nguyên 7.200.000đ được` **tặng thêm miễn phí 2 buổi huấn luyện trực tiếp** `(tổng 26 buổi).`\n\n`—` **Phương án 2 (Đóng linh hoạt từng Chu kỳ 4 tuần):** `Với lịch 2 buổi/tuần (8 buổi) là` **2.400.000đ** `(hoặc 3 buổi/tuần — 12 buổi là` **3.600.000đ**`). Đặc biệt trong` **4 buổi đầu tiên (2 tuần đầu)**`, nếu gia đình hoặc con thấy phương pháp không phù hợp, em cam kết hoàn lại 100% học phí các buổi chưa học trong vòng 24 giờ, không có bất kỳ rủi ro nào.`\n\n`Về lịch học tối cho các bạn Cấp 2–3 thì tuần này em chỉ còn đúng` **1 suất nhận mới** `và 2 khung giờ tối đẹp là` **18h00 (Thứ 3–5–7)** `hoặc` **20h00 (Thứ 2–4–6)**`. [Tên con] và chị thấy khung` **18h** `hay` **20h** `vừa với giờ ăn cơm và học thêm trên trường của con hơn ạ?\"` **\\[A/B Choice — Không hỏi \"Chị có đăng ký không?\"\\]**\n\n\n*100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx*\n\n**Bước 5.5 — Xử Lý 2 Nhánh Sau Câu Hỏi A/B (Chốt Trước – Tung Bonus Sau):**\n\n\npdfcoffee.com\\_alex-hormozi-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-2021-pdf-free.docx\n\n- **Nếu phụ huynh chọn khung giờ & phương án đóng (Gật đầu ngay!):**\n    - **Lập tức tung hiệu ứng WOW (Surprise & Delight):** \"Dạ tuyệt vời quá! Em chốt cứng khung 20h T2–4–6 để con bắt đầu nhịp **Thứ Hai tuần tới** luôn nhé chị. Ngoài lộ trình chính, vì nhà mình chốt gọn trong đợt này nên em tặng kèm thêm miễn phí cho \\[Tên con\\] trọn bộ 3 quà tặng hỗ trợ của Trạm IELTS: (1) **Bộ Cẩm Nang 300 Từ Vựng & Cấu Trúc Writing Task 1** (9 nhóm dạng bài chuẩn học thuật), (2) **Thư Viện Nguồn Nghe–Xem Tiếng Anh Tự Nhiên Theo Band** để con luyện nghe đỡ chán, và (3) **Phiên Cố Vấn Chiến Thuật 7 Ngày Trước Thi & Tư Vấn One Skill Retake**. Cả 3 phần này em mở sẵn trên tài khoản web cho con tối nay luôn ạ!\"\n- **Nếu phụ huynh bắt đầu lưỡng lự / nêu lời từ chối:** Chuyển ngay sang **Bộ Kịch Bản Xử Lý 10 Lời Từ Chối** ở mục **6.5** (chỉ rút từng Bonus hoặc đi xuống đúng 1 bậc Downsell khớp với nỗi lo của họ).\n\n#### **CHẶNG 6 (Phút 27 – 30): Chốt Thanh Toán Không Ma Sát & Quy Tắc BAMFAM**\n\n- **Nếu phụ huynh đồng ý đăng ký:** Không kết thúc cuộc gọi rồi \"để lát em nhắn sau\" (để nguội cảm xúc là dễ đổi ý!). Mày thao tác ngay trong 2 phút cuối khi vẫn đang bật Meet:\u000b`\"Dạ em vừa gửi qua Zalo chị` **Phiếu Xác Nhận Lộ Trình & Lịch Học (khung 20h T2–4–6, bắt đầu Thứ Hai ngày ...)** `kèm` **Mã QR tài khoản** `rồi ạ. Chị kiểm tra giúp em xem đúng tên con và lịch học chưa nhé? Nếu tiện chị chuyển khoản ngay bây giờ (hoặc trước 20h tối nay) để em khóa cứng khung giờ này không nhận bạn khác và mở luôn tài khoản Web Step-Lock LMS gửi con tối nay vào xem trước 3 video nền tảng khởi động sớm luôn chị nhé!\"`\n- **Nếu phụ huynh xin về bàn lại / chưa chuyển khoản ngay:** Bắt buộc kích hoạt **BAMFAM (Book-A-Meeting-From-A-Meeting)**\n- :  \n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx+ 1\n- `\"Dạ hoàn toàn thoải mái ạ, quyết định cho con học thì cứ trao đổi kỹ với anh nhà cho đồng thuận. Tuy nhiên vì khung giờ tối 20h T2–4–6 em chỉ còn đúng 1 slot và đợt khai giảng mới bắt đầu vào Thứ Hai, nên em xin phép` **tạm giữ khung giờ này cho \\[Tên con\\] trong 24 giờ** `(đến 20h tối mai).` **Đúng 19h30 tối mai** `em nhắn/gọi lại chị đúng 3 phút để xác nhận giữ suất hay nhường cho phụ huynh khác nhé chị?\"`"
+    },
+    {
+      "id": "sc_followup_7d_and_9word",
+      "name": "Chuỗi Follow-Up Zalo 7 Ngày & Tin Nhắn 9 Chữ",
+      "category": "Sales / Recovery",
+      "source_chapter": 6,
+      "required_modules": [
+        "mod_warm_followup",
+        "mod_meet_closing"
+      ],
+      "cooldown_type": "Daily / Pipeline Clean",
+      "content_markdown": "### **6.6. Chuỗi Tin Nhắn Follow-Up Zalo 7 Ngày (Hốt Trọn 40% Đơn Hàng Từ Người Chưa Chốt Ngay)**\n\nTrong $100M Leads, Alex Hormozi chỉ ra sự thật đau lòng: **80% giao dịch giá trị cao không chốt ở lần nói chuyện đầu tiên, nhưng 90% người làm kinh doanh lại bỏ cuộc ngay sau khi khách bảo \"để suy nghĩ thêm\"**\n\n. Người ta không trả lời không có nghĩa là họ ghét mày — có thể họ đang bận việc công ty, quên mất, hoặc đang chờ tới ngày lĩnh lương\n\n.  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\nDưới đây là **Chuỗi 5 Tin Nhắn Follow-Up Trong 7 Ngày** dành cho những phụ huynh đã làm bài test & nghe tư vấn xong nhưng chưa chuyển khoản (lưu sẵn thành mẫu, mất đúng 1 phút/ngày để gửi — **tuyệt đối không nhắn kiểu đòi nợ \"Chị ơi chị suy nghĩ xong chưa ạ?\"** mà mỗi lần nhắn đều trao thêm 1 giá trị mới!):\n\n| Thời điểm | Mục tiêu tâm lý | Mẫu tin nhắn Zalo (Copy–Paste & Thay tên) |\n| :---: | :---: | :---: |\n| **Ngay sau buổi Meet (Trong 30 phút)** | Giao hàng xịn + Tạo ấn tượng chuyên nghiệp tuyệt đối | \"Em chào chị \\[Tên\\], em gửi lại chị bản PDF **Hồ Sơ Chẩn Đoán & Bản Đồ \\[66\\] Buổi** của con \\[Tên con\\] và bảng tổng hợp hình thức học như vừa trao đổi ạ \\[Đính kèm 2 file\\]. Hôm nay em thấy con phản xạ phần Đọc Trọn Mạch rất nhanh, chị cứ trao đổi thêm với anh nhà nhé. Em vẫn tạm giữ khung giờ \\[20h T2-4-6\\] cho con đến tối mai 20h00 ạ!\" |\n| **Ngày 2 (Đúng giờ BAMFAM đã hẹn)** | Nhắc hẹn nhẹ nhàng, tôn trọng cam kết | \"Em chào chị \\[Tên\\], đúng hẹn tối nay em nhắn hỏi thăm xem hôm qua hai anh chị trao đổi về lộ trình IELTS cho \\[Tên con\\] thế nào rồi ạ? Có điểm nào anh nhà cần em giải thích thêm về hệ thống Web Step-Lock LMS hay lịch học không để em gửi thông tin chi tiết nhé chị!\" |\n| **Ngày 4** (Nếu Ngày 2 họ chưa trả lời hoặc vẫn bảo \"để xem thêm\") | **Trao giá trị + Bằng chứng xã hội (Không nhắc chữ \"mua\"!)** | \"Chị \\[Tên\\] ơi, em vừa soạn xong 1 trang ngắn tổng hợp **5 lỗi sai bẫy True/False/Not Given** y hệt dạng hôm trước con làm nhầm trong bài test, em gửi tặng chị chuyển cho \\[Tên con\\] đọc thử ở nhà cho đỡ bị mất điểm oan ở trường nha \\[Gửi ảnh/PDF 1 trang\\]. Tuần vừa rồi bên em cũng vừa có thêm 1 bạn học sinh \\[lớp X / có nền giống con\\] tăng lên 7.0 Reading nhờ đổi đúng lỗi này đấy chị \\[Gửi 1 ảnh bảng điểm thật đã che mã\\]!\" |\n| **Ngày 6** (Nhịp Khan Hiếm / Khẩn Cấp trước khi đóng đợt Thứ Hai) | Nudge nhẹ bằng hạn chót đợt khai giảng thật | \"Em chào chị \\[Tên\\], cuối tuần này em đang chốt danh sách khai giảng đợt **Thứ Hai tuần tới** (hiện khung giờ tối 20h T2-4-6 cũng có 1 phụ huynh khác vừa hỏi lịch). Em nhắn báo chị trước 1 tiếng xem nhà mình có dự định cho \\[Tên con\\] bắt nhịp luôn thứ Hai này không để em ưu tiên giữ slot cho con trước ạ?\" |\n| **Ngày 7** (Chốt hạ nhẹ nhàng — Mở lối Downsell / Giữ quan hệ lâu dài) | Gỡ áp lực & Tung phao **Gói Khởi Động / Hybrid** | \"Dạ nếu đợt này lịch nhà mình hoặc tài chính chưa tiện sắp xếp cho gói 1-1 chính thức, chị cũng đừng ngại nhé ạ! Nếu chị muốn cho con trải nghiệm trước nhẹ nhàng, bên em vẫn có **Gói Khởi Động 4 Buổi (1,2 triệu)** hoặc **Gói Tự Học Có Kiểm Soát Hybrid LMS (1,19 triệu/4 tuần)** để con giữ đà tiếng Anh không bị quên kiến thức. Còn nếu chưa cần ngay lúc này thì em xin phép nhường khung giờ tối cho bạn khác, khi nào nhà mình sẵn sàng cứ nhắn em hỗ trợ bất cứ lúc nào ạ!\" |\n\n#### **Vũ Khí \"Tin Nhắn 9 Chữ\" (Dean Jackson's 9-Word Message — Hồi Sinh Toàn Bộ Danh Sách Phụ Huynh Cũ)**\n\nVới toàn bộ những phụ huynh đã dừng ở Ngày 7 (hoặc từng hỏi mày từ 1–6 tháng trước mà im lặng), **cứ sau mỗi 45–60 ngày**, gửi đúng **1 câu ngắn gọn không hình ảnh, không link, không rườm rà** theo đúng công thức của $100M Leads\n\n:  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n**\"Chị ơi, đợt này nhà mình vẫn đang tìm chỗ luyện IELTS 7.0 cho \\[Tên con\\] chứ ạ?\"**\n\n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n(Lý do câu này thần thánh: Vì trông nó giống hệt tin nhắn của người quen hỏi thăm bình thường chứ không giống tin nhắn spam bán hàng → Tỷ lệ đọc là 95% và tỷ lệ phụ huynh trả lời lại lên tới 30–40%! Ai trả lời \"Ừ chị đang định tháng này cho nó học lại đây\" lập tức trở thành Engaged Lead nóng hổi nhất!)\n\n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx"
+    },
+    {
+      "id": "sc_warm_aca_and_referral_7",
+      "name": "Warm Outreach A-C-A & 7 Kịch Bản Xin Giới Thiệu (Nhóm 3 Người + Thẻ 600k)",
+      "category": "Acquisition / Referral",
+      "source_chapter": 7,
+      "required_modules": [
+        "mod_warm_followup",
+        "mod_core_steplock"
+      ],
+      "cooldown_type": "Weekly / Campaign",
+      "content_markdown": "#### **Quy Tắc Vàng Bắt Buộc: \"Nhóm Chat Zalo 3 Người\" (3-Way Introduction)**\n\nHormozi nhấn mạnh 1 chi tiết sống còn quyết định tỷ lệ thành công của Referral: **Đừng bao giờ chỉ xin \"chị cho em xin số điện thoại bạn chị nhé\"** (vì khi mày gọi/nhắn cho người lạ kia, họ vẫn cảnh giác với số lạ như Cold Outreach!). Thay vào đó, **luôn nhờ phụ huynh lập 1 nhóm chat Zalo 3 người** (Phụ huynh cũ + Bạn của họ + Mày) và nhắn đúng 1 câu giới thiệu\n\n:  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n```\n\"Chị Lan ơi đây là thầy Phúc dạy IELTS cho bé nhà em (học có web theo dõi bài tập từng tuần rất yên tâm). Em tạo nhóm để chị với thầy trao đổi xếp lịch test đầu vào miễn phí cho bé nhà chị nhé!\"\n```\nChỉ 1 tin nhắn mở nhóm 3 người đó **chuyển giao 100% uy tín** từ phụ huynh cũ sang mày → Tỷ lệ làm bài test và chốt đơn **lên tới 70–85%**!\n\n#### **BỘ 7 KỊCH BẢN XIN GIỚI THIỆU CẦM TAY CHỈ VIỆC (ÁP DỤNG MỐC 300K / 250K)**\n\n##### **KỊCH BẢN \\#1: Ưu Đãi 2 Chiều \"Cùng Có Lợi\" (Two-Sided Referral — Kiểu Dropbox / PayPal)**\n\nTại sao cực hợp ở Việt Nam: Phụ huynh giàu đôi khi ngại nhận tiền mặt kiểu \"cò mồi\" (sợ mang tiếng ăn hoa hồng trên bạn bè). Nhưng nếu đổi thành **tặng buổi học miễn phí cho CẢ HAI CON** (trừ thẳng vào học phí chu kỳ sau), phụ huynh vừa vui vì con mình được lợi, vừa thấy cực kỳ quang minh chính đại vì bạn mình cũng được quà tương đương\n\n!  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n- **Cơ chế toán học siêu lời cho mày:**\n    - Phụ huynh giới thiệu: **Tặng 1 buổi 1-1 miễn phí (trị giá 300.000đ)** trừ thẳng vào chu kỳ tiếp theo (hoặc 250.000đ nếu học nhóm).\n    - Bạn mới được giới thiệu: **Tặng 1 buổi đầu tiên miễn phí (300.000đ)** + **Miễn 100% Phí khởi tạo LMS** khi đăng ký chu kỳ đầu tiên.\n    - Chi phí thực của mày (CAC): Tổng cộng **600.000đ** (thực chất là 2 buổi dạy biên chi phí = 0đ) để mang về **1 học viên mới có LTGP từ 15.000.000đ đến 19.800.000đ** → Tỷ lệ sinh lời **LTGP : CAC đạt 25:1 đến 33:1** (điên rồ so với chuẩn 3:1 của Hormozi!)\n    -  \n    - 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n- **Mẫu tin nhắn gửi phụ huynh ngay sau 1 tuần con đạt thành tích tốt:**\u000b`\"Chị [Tên] ơi, báo tin vui tuần này [Tên con] hoàn thành 100% bài trên LMS và tốc độ làm Reading tăng rõ rệt luôn ạ! Tiện em gửi lời cảm ơn chị đã tin tưởng Trạm IELTS thời gian qua: hiện em đang có` **Chính sách Đồng Hành Phụ Huynh** `— nếu chị có bạn bè hoặc đồng nghiệp có con lớp 8–12 đang tìm chỗ học IELTS tử tế, mỗi gia đình chị giới thiệu qua đăng ký học em xin phép` **tặng ngay 1 buổi học miễn phí (300k) cho cả \\[Tên con\\] nhà mình VÀ bé nhà bạn chị** `(kèm suất Chẩn đoán 4 kỹ năng miễn phí trước khi học). Nếu chị nhớ ra nhà nào đang tìm thì chị tạo giúp em cái nhóm Zalo 3 người để em hỗ trợ bé làm bài test đầu vào trước nhé ạ!\"`\n\n##### **KỊCH BẢN \\#2: Ưu Đãi 1 Chiều \"Tặng Hết Cho Bạn\" (One-Sided — Dành Cho Phụ Huynh Rất Giàu, Trọng Sĩ Diện)**\n\n- Dành cho nhóm phụ huynh thu nhập rất cao không màng 300k tiền trừ học phí — cái họ cần là **cảm giác hào phóng, oai với bạn bè** (Status)\n- .  \n- pdfcoffee.com\\_alex-hormozi-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-2021-pdf-free.docx+ 1\n- **Cơ chế:** Toàn bộ **600.000đ ưu đãi** (2 buổi học miễn phí) được dồn hết thành **suất quà tặng đặc biệt mang tên phụ huynh đó tặng cho người bạn của họ** (hoặc áp dụng cho chính em trai/em gái trong cùng gia đình — Hormozi đặc biệt khuyên **luôn hỏi về anh/chị/em ruột trong nhà** bằng Ưu đãi Gia Đình!)\n- .  \n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n- **Mẫu nói:** \"Chị ơi, em thấy nhà mình còn bé thứ hai năm nay lên lớp 7/8 đúng không ạ? Nếu sang kỳ tới nhà mình cho bé thứ hai làm quen luôn thì Trạm IELTS luôn có Chính sách Gia Đình giảm ngay 10% (hoặc tặng 2 buổi đầu) cho anh chị em ruột nhé chị!\"\n\n##### **KỊCH BẢN \\#3: Xin Giới Thiệu NGAY LÚC CHỐT ĐƠN — Chiến Lược \"Rủ Bạn Lập Nhóm 2–4 Người\" (Ask Right When They Buy)**\n\nHormozi kể câu chuyện anh nhân viên sales mới lập kỷ lục doanh số toàn công ty chỉ bằng 1 câu hỏi ngay lúc khách vừa ký hợp đồng: \"Ai là người bạn muốn làm chuyện này cùng nhất?\" — 50% doanh số của anh ta đến từ đúng câu đó\n\n.  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n**Áp dụng CỰC ĐỈNH cho mô hình của mày (Tăng doanh thu/ca từ 300k lên 500k–1.000k/ca!):**\n\n- Ngay khoảnh khắc phụ huynh (hoặc sinh viên) vừa đồng ý đăng ký gói 1-1 (**300k/ca**) hoặc Nhóm (**250k/ca**), mày hỏi ngay câu này:\u000b`\"Chị ơi, theo thống kê thực tế bên em dạy thì các bạn cấp 2–3 hoặc sinh viên` **có thêm 1–2 người bạn thân cùng trình độ học chung nhóm siêu nhỏ** `thường có động lực thi đua và đạt kết quả tốt hơn hẳn — mà lại còn` **giảm ngay học phí từ 300k xuống còn 250k/ca** `cho cả hai bạn luôn! Không biết trên lớp [Tên con] có bạn thân nào trình độ ngang ngang con cũng đang muốn luyện IELTS để học chung 1 nhóm 2–3 bạn cho vui và tiết kiệm không chị? Nếu có thì chị nhắn bạn ấy làm bài test đầu vào miễn phí cùng đợt này luôn để em kiểm tra xem trình độ khớp nhau không nhé!\"`\n- **Phép tính lợi ích kép:**\n    - Phụ huynh thấy mày **quá có tâm** (còn chủ động chỉ cách giảm tiền từ 300k xuống 250k cho nhà họ!).\n    - Còn mày thì từ 1 ca dạy 1 bạn thu **300.000đ** → rủ thêm 1 bạn thu **500.000đ/ca (+67%)**, rủ thêm 2 bạn thu **750.000đ/ca (+150%)**, rủ đủ 4 bạn thu **1.000.000đ/ca (+233%)** mà lịch dạy **không hề tăng thêm 1 phút nào**!\n\n##### **KỊCH BẢN \\#4: Dùng Giới Thiệu Làm Con Bài Đàm Phán (Negotiation Chip — Đổi Giới Thiệu Lấy Ưu Đãi Thay Vì Giảm Giá Suông)**\n\nKhi gặp phụ huynh thích mặc cả (\"Thôi người quen/học lâu dài em bớt cho chị chút đi\") — nhớ quy tắc Chương 4: **TUYỆT ĐỐI không giảm giá không điều kiện**\n\n. Dùng ngay chiêu này của Hormozi\n\n:  \n\n100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx+ 1\n\n`\"Dạ chị thông cảm, đơn giá 300k/ca (1-1) và 250k/ca (nhóm) là mức niêm yết chung toàn hệ thống nên em không tự ý giảm suông được vì sợ không công bằng với các gia đình khác. Nhưng nếu chị giúp em 1 việc nhỏ là` **tạo nhóm Zalo giới thiệu giúp em 2 phụ huynh cùng lớp con đang tìm chỗ học IELTS** `(chỉ cần giới thiệu làm bài test miễn phí thôi, chưa cần biết họ có học hay không), em xin phép trích ngay` **500.000đ ưu đãi tri ân** `trừ thẳng vào Chặng học phí đợt này của con nhà mình! Đôi bên cùng vui vẻ công bằng, chị thấy hợp lý không ạ?\"`\n\n(Và nếu có phụ huynh khác lỡ biết chuyện hỏi \"Sao chị kia được trừ 500k?\", mày trả lời cực sòng phẳng theo đúng Hormozi: \"Dạ chị ấy giới thiệu 2 phụ huynh cùng lớp giúp em nên được nhận gói tri ân 500k đó ạ, chị giới thiệu 2 phụ huynh em cũng áp dụng y hệt 500k cho nhà mình luôn!\" — 1 là họ thôi không hỏi nữa, 2 là họ giới thiệu ngay cho mày 2 phụ huynh mới!)\n\n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n##### **KỊCH BẢN \\#5: Sự Kiện Giới Thiệu Ngắn Hạn 14 Ngày (Referral Events — \"Tháng Đôi Bạn Cùng Tiến\")**\n\nMỗi quý 1 lần (vào Tháng 2 sau Tết, Tháng 5 trước hè, Tháng 8 đầu năm học, Tháng 11 trước kỳ thi cuối năm), tung ra chiến dịch kéo dài đúng **14 ngày** gửi cho toàn bộ học viên & phụ huynh đang học + cựu học viên\n\n:  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n- **Tên sự kiện: \"CHƯƠNG TRÌNH 'ĐÔI BẠN CÙNG TIẾN' — MỞ 6 SUẤT CHẨN ĐOÁN VIP DÀNH RIÊNG CHO BẠN THÂN HỌC VIÊN TRẠM IELTS (Từ ngày ... đến ngày ...)\"**\n- **Thể lệ cực dễ hiểu:** Trong đúng 14 ngày này, mỗi học viên Trạm IELTS được mời **1 bạn thân** vào làm bài Chẩn đoán 4 kỹ năng miễn phí + **Học trải nghiệm cùng nhau 1 buổi Giải Mã Reading Đọc Trọn Mạch** (tốn 0đ của mày vì có thể gom vào 1 buổi chiều Thứ 7/Chủ nhật chung cho 4–6 cặp bạn!). Bạn nào đăng ký học sau buổi trải nghiệm → Cả 2 bạn cùng được tặng **2 buổi học miễn phí (trị giá 600k/bạn)** hoặc **Bộ tài liệu độc quyền + 1 buổi Mock Test chấm 1-1**.\n\n##### **KỊCH BẢN \\#6: Chương Trình Giới Thiệu Thường Trực (Ongoing P.S Trong Báo Cáo Chủ Nhật)**\n\nKhông cần lúc nào cũng nhắn riêng xin giới thiệu (dễ ngại). Cứ hễ tuần nào học sinh đạt **Cờ Xanh (Hoàn thành ≥90% bài LMS và có tiến bộ rõ)**, thêm đúng **1 dòng tái bút (P.S) cực tinh tế** ở cuối bản Báo Cáo Chủ Nhật gửi Zalo phụ huynh:\n\n```\n\"P.S: Tuần tới Trạm IELTS có mở thêm 2 suất Kiểm tra năng lực đầu vào & Vẽ lộ trình số buổi miễn phí (đợt khai giảng Thứ Hai tới). Nếu trong hội phụ huynh lớp con có anh/chị nào đang hỏi tìm chỗ học IELTS có hệ thống theo dõi sát như thế này, chị cứ gửi số Zalo em để em ưu tiên suất test miễn phí cho bạn của con nhé ạ!\"\n```\n- Tỷ lệ gây phiền = **0%**, nhưng cứ lặp lại mỗi tháng 1–2 lần đúng lúc phụ huynh đang phổng mũi vì thấy con học giỏi, họ sẽ nhớ ngay tới mày mỗi khi có đồng nghiệp than chuyện tìm lớp tiếng Anh cho con!\n\n##### **KỊCH BẢN \\#7 (VŨ KHÍ HẠT NHÂN ĐÁNH VÀO PHỤ HUYNH VIỆT): Thẻ Quà Tặng VIP Có Hạn Dùng 14 Ngày (The Gift Card Play)**\n\nĐây là chiến thuật đỉnh cao xuất hiện ở cả $100M Leads\n\nvà $100M Money Models\n\n.  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx+ 1\n\n- **Tại sao nó mạnh gấp 5 lần câu nói miệng \"Chị giới thiệu hộ em nhé\"?**\n    - Nếu bảo phụ huynh đi nói \"Ê chỗ thầy này giảm giá 600k mày cho con học đi\", phụ huynh thấy mình giống **nhân viên bán hàng**.\n    - Nếu mày tặng họ **2 tấm Thẻ Đặc Quyền đẹp như thẻ ngân hàng VIP** (gửi file ảnh PNG sắc nét qua Zalo, **có in hẳn tên phụ huynh tặng trên thẻ** và **ngày hết hạn sau 14 ngày**), phụ huynh sẽ đi nói với bạn thân: \"Này, chỗ thầy dạy IELTS cho con tớ vừa tặng tớ 2 cái thẻ ưu đãi 600k kèm suất test 1-1 miễn phí cho người thân mà sắp hết hạn sau 14 ngày rồi, bỏ đi thì phí quá, bé nhà cậu đang định học IELTS thì lấy mà dùng này!\" — **Phụ huynh thấy mình cực kỳ sang, cực kỳ tốt bụng (tăng Status), còn bạn họ thấy áp lực thời hạn 14 ngày nên hành động ngay lập tức!**\n    -  \n    - 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx+ 1\n- **Cấu trúc nội dung trên ảnh Thẻ Quà Tặng (Tự làm trên Canva trong 10 phút — nền Xanh Navy đậm chữ Vàng Gold/Trắng cực sang):**\n- Plaintext\n- [smart-chip]\n\n```\n============================================================\n           TRẠM IELTS — THẺ ĐẶC QUYỀN NGƯỜI THÂN\n============================================================\nQUÀ TẶNG DÀNH RIÊNG TỪ PHỤ HUYNH: [Chị Nguyễn Thị A]\n------------------------------------------------------------\nTRỊ GIÁ: 1 SUẤT CHẨN ĐOÁN 4 KỸ NĂNG + LẬP LỘ TRÌNH 1-1 (0Đ)\n       & HỌC BỔNG 600.000Đ (Áp dụng cho Chặng 12 tuần / 24 buổi)\n------------------------------------------------------------\n• Lưu ý: Thẻ chỉ dành tặng bạn bè / người thân (không áp dụng\n  cho học viên đang theo học).\n• Giá trị gói áp dụng tối thiểu: Chặng 12 tuần (từ 5.600.000đ).\n• Hạn kích hoạt thẻ: [DD/MM/2026] (14 ngày kể từ ngày phát hành).\n• Kích hoạt nhanh qua Zalo: [SĐT Zalo Trạm IELTS] (Đinh Nguyên Phúc)\n============================================================\n```\n- \n- `[smart-chip]`\n- (Kiểm tra toán học an toàn của Hormozi: 600.000đ / 5.600.000đ = 10,7% — thấp hơn rất nhiều so với ngưỡng 20–25% tối đa\n- . Mày cho đi 600k chiết khấu để thu về ngay **5,0 – 6,6 triệu tiền mặt tươi** ngay trong 14 ngày mà 0đ quảng cáo!)  \n- 100M MONEY MODELS, HOW TO MAKE MONEY by Alex Hormozi\\_watermark.docx\n\n### **7.5. Nâng Cấp \"Đòn Bẩy Mẹ\" Lên Chuẩn Chuyên Nghiệp (Nhưng Giữ Hệ Thống Chạy Độc Lập 100%)**\n\nMày nói rất rõ: \"Mẹ tao có thể giúp thả ga nha, nhưng tao vẫn cần run được nếu không có mẹ tao\".\n\nCách làm thông minh nhất không phải là từ chối sự giúp đỡ của mẹ, cũng không phải là ỷ lại vào mẹ — mà là **chuyển hóa mẹ mày từ \"người kể chuyện tự phát\" thành 1 Siêu Đối Tác (Super-Referrer) cực chuyên nghiệp**, đồng thời đặt nguyên tắc phân bổ tỷ trọng rõ ràng:\n\n- **Tỷ trọng mục tiêu: 70–80% học viên mới** phải đến từ cỗ máy độc lập của riêng mày (Warm Outreach Group Zalo/Threads + Referral từ chính phụ huynh đang học + Content Chương 8–10). Nguồn từ mẹ mày chỉ tính là **20–30% đòn bẩy tăng tốc (Bonus)** — nghĩa là dù tháng nào mẹ không giới thiệu ai, Trạm IELTS vẫn tăng trưởng đều đặn lên 60 triệu!\n\n#### **\"Bộ Kit Zalo 3 Món\" Đưa Sẵn Cho Mẹ (Để Mẹ Giúp Đỡ Mất Công Giải Thích Mà Tỷ Lệ Chốt Cao Gấp 3 Lần)**\n\nTrước đây mẹ mày giới thiệu bằng lời nói miệng (\"Con tui nó được 8.0 IELTS dạy giỏi lắm cho con bà qua học đi\"), người nghe dễ nể mặt gật đầu cho qua hoặc ngại hỏi giá. Bây giờ mày soạn sẵn **3 thứ gọn gàng lưu vào mục \"Cloud của tôi\" trên điện thoại của mẹ**:\n\n- **Món \\#1 — 1 Ảnh Ghép \"Tường Bằng Điểm\" Nét Căng:** Tổng hợp 4 bảng điểm khủng nhất trên 1 khung ảnh duy nhất (nhìn cái là tin ngay): Lớp 8 mất gốc → 7.0 (8.5R, 7.0W) | Nhật Huy 7.0 (8.5R) | Nhật Anh 7.0 (8.0L) | Cấp tốc 1 tuần lên 6.5\n- .  \n- image\\_490e23.png\n- **Món \\#2 — 1 Tấm \"Thẻ Đặc Quyền Người Thân\" In Tên Mẹ Mày:** Ghi rõ Quà tặng riêng từ cô \\[Tên mẹ mày\\]: Suất Chẩn Đoán 4 Kỹ Năng & Bản Đồ Số Buổi Miễn Phí + Học bổng 600.000đ (có hạn dùng cuối tháng). Mẹ mày đem tấm thẻ này tặng bạn bè nhìn cực kỳ chuyên nghiệp, sang trọng, bạn mẹ không có cảm giác bị \"ép ủng hộ con bạn\"!\n- **Món \\#3 — Quy Trình \"3-Way Zalo\" Cho Mẹ:** Dặn mẹ đúng 1 thao tác duy nhất mỗi khi có người quen quan tâm:\n    - Mẹ **không cần tự báo giá 300k/buổi hay giải thích Web LMS** (dễ giải thích thiếu ý khiến khách thấy đắt).\n    - Mẹ chỉ cần gửi ảnh Món \\#1 + Món \\#2 kèm câu: \"Cháu nó làm cả hệ thống web quản lý bài học và báo cáo hàng tuần cho phụ huynh hay lắm. Để tui tạo cái nhóm Zalo 3 người có bà, tui với thằng Phúc để nó cho bé làm bài kiểm tra năng lực 4 kỹ năng miễn phí trước, xem lộ trình cần bao nhiêu buổi rồi bà hẵng quyết định, không hợp thì cứ lấy bản lộ trình về tự học thoải mái!\"\n    - Ngay khi mẹ tạo nhóm Zalo 3 người → Mày nhảy vào chạy đúng **Quy trình Phễu Kép Chương 5–6** là chốt gọn!"
+    },
+    {
+      "id": "sc_cold_sniper_and_affiliate",
+      "name": "Cold Sniper (Bình Luận 3 Lớp) & 3 Kịch Bản Mời Đối Tác Affiliates",
+      "category": "Acquisition / Leverage",
+      "source_chapter": 10,
+      "required_modules": [
+        "mod_cold_sniper",
+        "mod_affiliates_radar"
+      ],
+      "cooldown_type": "Daily / Campaign",
+      "content_markdown": "#### **BƯỚC 2: Chiến Thuật \"Bình Luận 3 Lớp\" (Value-First Commenting) — Không Bao Giờ Bị Admin Đuổi Hay Phụ Huynh Chặn**\n\n**Cấm tuyệt đối kiểu bình luận rác của đám sale trung tâm:** \"Inbox em tư vấn khóa 7.0 cam kết đầu ra giá siêu rẻ nha chị!\" — Bình luận kiểu này vừa bị Admin xóa ngay, vừa khiến phụ huynh khinh ra mặt.\n\nHãy dùng **Công thức Bình Luận 3 Lớp** (Chẩn đoán ngắn có tâm → Cho 1 giải pháp dùng được ngay → Mở cửa nhẹ nhàng không chèo kéo):\n\n##### **Mẫu Bình Luận \\#1 (Khi thấy Phụ huynh đăng hỏi: \"Con em lớp 9/10 mất gốc hoặc đang 5.0 muốn tìm chỗ học IELTS online/offline uy tín ở TP.HCM\"):**\n\n```\n\"Chào chị, em làm chuyên môn dạy IELTS (8.0) và từng đồng hành với vài bạn cấp 2–3 từ mất gốc lên 7.0 nên xin chia sẻ nhanh 3 lưu ý thực tế để chị đỡ mất tiền oan khi đi tìm lớp cho con ạ:\n```\n`1.` **Đừng vội đóng tiền cục 30–40 triệu cả năm ngay từ đầu** `— chị nên chọn chỗ cho đóng linh hoạt theo từng tháng hoặc chặng ngắn để kiểm chứng xem con có hợp phương pháp không đã.`\n\n`2. Với các bạn lớp 9–10 hay bị lệch kỹ năng hoặc mất gốc, chị nên cho con làm một bài đánh giá đủ 4 kỹ năng trước để biết` **chính xác con hổng ở đâu và cần khoảng bao nhiêu buổi** `(tránh bị trung tâm ép học lại từ đầu mất cả năm).`\n\n`3. Nếu học online thì bắt buộc phải hỏi rõ xem có` **hệ thống web quản lý từng bài tập và báo cáo tuần cho bố mẹ** `không, chứ chỉ ngồi Zoom không là tụi nhỏ dễ mở tab khác lắm.`\n\n```\nNếu chị cần 1 bản phân tích lỗi sai đầu vào khách quan cho bé trước khi quyết định chọn trung tâm nào, em có hỗ trợ chấm chẩn đoán 4 kỹ năng miễn phí trên web hệ thống bên em (không ép học), chị cần thì cứ nhắn em gửi link cho bé làm thử nha!\"\n```\n##### **Mẫu Bình Luận \\#2 (Khi thấy Phụ huynh / SV đăng than thở: \"Học trung tâm X tốn 25 triệu mà con vẫn kẹt 5.5 / Không lên được Reading\"):**\n\n```\n\"Chia sẻ thật với chị, 80% các bạn qua bên em sau khi học trung tâm đại trà đều kẹt đúng 1 lỗi giống bé nhà chị: ở lớp đông 15–20 người, thầy cô hay dạy mẹo 'nhìn câu hỏi rồi scan/skim mò keyword' cho nhanh. Mẹo này làm đề dễ thì được chứ gặp Passage 2–3 hay dạng True/False/Not Given là sập bẫy paraphrase liên tục, đọc hoài không kịp giờ.\n```\n`Chị thử bảo con tuần này làm 1 bài test nhỏ ở nhà:` **bỏ hẳn cách mò keyword**`, đọc liền một lượt từ trên xuống dưới hiểu trọn mạch ý tiếng Việt (Đọc Trọn Mạch) rồi hẵng đối chiếu câu hỏi — nhiều bạn bên em đổi đúng 1 thói quen này mà kéo Reading từ 5.5 lên thẳng 7.0–8.5 luôn ạ. Em có sẵn 1 bài test Reading 10 phút bắt bệnh tự động (kèm video giải thích cách đọc này), chị cần cho bé thử thì nhắn em gửi miễn phí nhé!\"`\n\n##### **Mẫu Bình Luận \\#3 (Khi thấy Học sinh / SV đăng hỏi: \"Còn 1–2 tháng nữa thi / Thiếu đúng 0.5 điểm có nên thi One Skill Retake không?\"):**\n\n```\n\"Cái này còn tùy bạn đang thiếu 0.5 ở kỹ năng nào và hạn nộp bằng còn mấy tuần nữa bạn ạ! Nếu trường bạn chấp nhận One Skill Retake (OSR) và bạn chỉ bị lệch đúng 1 môn (kiểu Reading/Listening có thể kéo vọt lên +1.0 để gánh tổng) thì thi OSR tiết kiệm thời gian hơn nhiều. Còn nếu lịch OSR bị hết chỗ sát ngày nộp bằng (đợt vừa rồi bên mình có bạn học viên cũng bị hết lịch OSR, chỉ còn đúng 4 ngày đành thi full lại nhưng chỉnh đúng chiến thuật nên tăng đồng loạt +0.5 cả 3 kỹ năng lên đủ 6.5 luôn)\n. Bạn chụp bảng điểm thành phần (che tên) hoặc nhắn kỹ năng yếu nhất mình xem nhanh giúp xem nên đánh OSR hay thi full cho đỡ tốn 4,66 triệu oan nha!\"  \n```\n*image\\_490e23.png*\n\n(Hiệu ứng cực mạnh của Bình Luận 3 Lớp: Không chỉ người đăng bài bấm vào trang `Phúc Đinh (Trạm IELTS)` của mày và chủ động nhắn tin, mà **hàng chục phụ huynh khác đọc lướt qua bài đó** thấy mày nói quá có tâm, quá chuyên môn cũng tự động theo dõi và nhắn tin hỏi mày!)\n\n#### **BƯỚC 3: Cá Nhân Hóa + Trao Giá Trị Lớn Nhanh (Personalize + Big Fast Value) Qua Tin Nhắn 1-1**\n\nVới những người đăng bài hỏi thẳng hoặc bình luận thể hiện nỗi đau rõ rệt (đặc biệt là Phụ huynh Cấp 2–3), sau khi để lại bình luận công khai, mày **nhắn thêm 1 tin nhắn riêng cực kỳ lịch sự** áp dụng đúng 2 nguyên tắc của Hormozi: **Nhắc đúng 1–3 chi tiết riêng của họ (Personalize)** + **Tặng thứ bình thường phải trả tiền (Big Fast Value)**\n\n.  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n##### **Kịch Bản DM \\#1 — Nhắn Phụ Huynh Vừa Đăng Hỏi Chỗ Học IELTS Cho Con:**\n\n```\n\"Em chào chị [Tên], em là Phúc (IELTS 8.0 — Founder Trạm IELTS), lúc nãy em có bình luận dưới bài chị hỏi lớp IELTS cho bé lớp [X] trong nhóm [Tên nhóm] ấy ạ!\n```\n`Thấy chị ghi bé đang gặp khó ở phần [Chi tiết riêng họ viết — VD: Reading làm không kịp giờ / chưa tự giác học online], nên em mạn phép nhắn riêng tặng gia đình 1` **Suất Chẩn Đoán Năng Lực 4 Kỹ Năng & Đo Chính Xác Số Buổi Lên \\[Mục tiêu\\]** `hoàn toàn miễn phí trên hệ thống web bên em (kèm bản Hồ sơ PDF phân tích lỗi sai chi tiết để chị cầm đi chọn trung tâm nào cũng không sợ bị vẽ thêm khóa thừa).`\n\n```\nNếu cuối tuần này bé rảnh khoảng 40 phút thì chị nhắn em gửi đường link bài làm thử nhé, hoàn toàn không có áp lực phải đăng ký học đâu ạ! Chúc chị và bé buổi tối vui vẻ.\"\n```\n##### **Kịch Bản DM \\#2 — \"Giải Cứu Khách Bất Mãn Của Trung Tâm Khác\" (Kết Hợp Cold Outreach + Rollover Upsell)**\n\n:\n\n(Dành cho phụ huynh/SV vừa bình luận than mất tiền oan ở trung tâm khác)\n\n```\n\"Em chào chị [Tên], em vừa đọc chia sẻ của chị trong nhóm [Tên nhóm] về việc bé nhà mình học bên [Trung tâm cũ] mấy tháng rồi mà điểm vẫn chững ở [Band], nghe thực sự xót ruột thay cho gia đình vì tốn cả tiền lẫn thời gian ôn thi của con.\nBên em (Trạm IELTS — dạy 1-1 300k/ca và nhóm tối đa 4 bạn 250k/ca, học qua hệ thống Web Khóa Bước Step-Lock có báo cáo Zalo Chủ nhật) chuyên gỡ các ca học trung tâm mãi không lên điểm — đợt vừa rồi có bạn lớp 8 mất gốc lên 7.0 (8.5 Reading) và nhiều bạn kẹt 5.5–6.0 bứt lên 7.0\n.\n```\n`Trước hết em xin gửi tặng bé` **1 suất Khám Bệnh 4 Kỹ Năng miễn phí** `để tìm ra chính xác lỗ hổng bên cũ chưa vá được cho con. Ngoài ra nếu sau buổi test chị thấy hợp và muốn chuyển sang bên em, Trạm IELTS có chính sách` **hỗ trợ khấu trừ ngay 1.500.000đ chi phí chuyển đổi** `vào lộ trình dài hạn để gánh bớt khoản học phí gia đình lỡ mất bên kia ạ. Chị cần xem thử bài test và mẫu báo cáo tuần bên em thì nhắn em gửi nhé!\"`  \n\n*image\\_490e23.png*\n\n##### **Kịch Bản DM \\#3 — Nhắn Học Sinh / Sinh Viên Vừa Kêu Kẹt Reading / Writing Trong Group:**\n\n```\n\"Chào [Tên], mình là Phúc bên Trạm IELTS, nãy thấy bạn hỏi trong nhóm [Tên nhóm] vụ hay sai dạng [True/False/Not Given / Writing Task 1] nên nhắn gửi bạn cái này đỡ bị trôi comment nè!\n```\n*`Mình có làm sẵn 1`* **Bài Test 10 Phút Bắt Bệnh Reading** *`miễn phí (không cần đăng ký tài khoản rườm rà), làm xong có điểm ngay kèm video mình giải thích bằng phương pháp Đọc Trọn Mạch — hồi trước có bạn sinh năm 2008 xem xong áp dụng 2 tuần kéo Reading lên thẳng 7.0 luôn`*\n\n```\n. Bạn làm thử ở link này xem có gỡ được chỗ đang bí không nha: [Link Lead Magnet #2]. Làm xong có câu nào vẫn cấn cứ chụp màn hình nhắn mình chỉ thêm cho!\"  \n```\n*image\\_490e23.png*\n\n---\n\n### **10.4. Bộ 3 Kịch Bản Mời Hợp Tác Đối Tác (Word-For-Word) & Mẫu Thỏa Thuận 1 Trang**\n\n#### **Kịch Bản Mời \\#1 — Gửi Giáo Viên Dạy Thêm Toán / Lý / Hóa / Văn / ĐGNL (Cấp 2–3)**\n\n(Tìm qua danh bạ khu vực, Google Maps trung tâm luyện thi quanh Tân Bình/TP.HCM, Facebook nhóm giáo viên, hoặc nhờ chính 7–8 học sinh hiện tại hỏi \"Em đang học thêm Toán/Văn thầy cô nào dạy hay nhất?\")\n\n```\n\"Em chào anh/chị [Tên giáo viên], em là Phúc (IELTS 8.0 — Founder Trạm IELTS), em cũng đang trực tiếp dạy kèm IELTS 1-1 và nhóm siêu nhỏ cho các bạn cấp 2–3 khu vực TP.HCM/Online ạ.\n```\n`Em nghe học sinh khen lớp [Toán/Văn/Lý] của anh/chị dạy rất sát và có tâm nên em mạn phép nhắn tin muốn đề xuất một hướng` **hợp tác hỗ trợ chéo 2 bên hoàn toàn miễn phí** `thế này:`\n\n```\n— Học sinh cấp 2–3 bên em nhiều bạn rất cần chỗ học thêm [Toán/Văn/ĐGNL] uy tín, em có thể giới thiệu trực tiếp phụ huynh bên em sang lớp anh/chị.\n```\n`— Ngược lại, em thấy phụ huynh lớp anh/chị chắc chắn cũng nhiều nhà đang đau đầu tìm chỗ luyện IELTS 6.5–7.0 cho con mà sợ mất tiền oan ở trung tâm lớn. Em muốn gửi tặng riêng các học sinh lớp anh/chị` **Suất Chẩn Đoán 4 Kỹ Năng & Đo Chính Xác Số Buổi IELTS Miễn Phí (kèm Thẻ học bổng 600k mang tên anh/chị)** `— bên em dùng hệ thống Web Khóa Bước Step-Lock có báo cáo Zalo hàng tuần (đợt vừa rồi vừa có bạn lớp 8 mất gốc lên 7.0 / 8.5 Reading) nên đảm bảo giữ uy tín 100% cho anh/chị.`\n\n`— Ngoài ra với mỗi gia đình anh/chị giới thiệu đăng ký học chính thức, bên em có chính sách trích quỹ tri ân rõ ràng (`**500k–1,5 triệu/học viên** `— hoặc quy đổi thành học bổng trừ thẳng cho chính học sinh lớp anh/chị nếu anh/chị thích).`\n\n```\nNếu tiện tuần này anh/chị cho em mời 1 ly cà phê gần khu vực mình (hoặc gọi trao đổi 10 phút) để em gửi anh/chị xem thử hệ thống Web LMS bên em được không ạ?\"\n```\n#### **Kịch Bản Mời \\#2 — Gửi Chuyên Viên / Văn Phòng Tư Vấn Du Học & Học Bổng**\n\n```\n\"Chào anh/chị [Tên], mình là Phúc (IELTS 8.0 — Founder Trạm IELTS). Mình thấy bên anh/chị đang làm mảng hồ sơ du học [Úc/Mỹ/Canada/Châu Âu] rất chuyên nghiệp nên mình nhắn đề xuất một phương án hợp tác xử lý đúng điểm nghẽn chung của ngành du học ạ:\n```\n`Mình biết có rất nhiều bạn học sinh/sinh viên đã chốt muốn đi du học nhưng` **bị treo hồ sơ hoặc trễ kỳ nhập học chỉ vì kẹt 5.5–6.0 IELTS (thiếu 0.5–1.0 band mãi không gỡ nổi)**`.`\n\n*`Bên mình chuyên các ca`* **kèm 1-1 cá nhân hóa (300k/ca 2 giờ) & cấp tốc gỡ đúng kỹ năng yếu** *`kết hợp hệ thống Web Step-Lock LMS quản lý tiến độ từng ngày (vừa rồi bên mình hỗ trợ nhiều ca kéo +0.5 cả 3 kỹ năng trong 1 tuần kịp hạn nộp hồ sơ, và ca lớp 8 mất gốc lên 7.0 / 8.5 Reading)`*\n\n```\n.\n```\n`Nếu hợp tác, Trạm IELTS sẽ hỗ trợ` **chẩn đoán 4 kỹ năng & tính chính xác số buổi miễn phí** `cho 100% học sinh đang thiếu điểm bên anh/chị (kèm báo cáo tiến độ hàng tuần gửi thẳng cho tư vấn viên để bên anh/chị canh đúng lịch nộp visa), đồng thời chia` **hoa hồng đối tác 800k – 1,5 triệu/học viên (lên tới 10% trọn lộ trình)** `— và ngược lại khách bên mình có nhu cầu du học mình giới thiệu lại 100% cho bên anh/chị.`\n\n```\nTuần này anh/chị có tiện 15 phút ngồi Meet mình demo nhanh Web LMS và bảng điểm học viên bên mình xem có khớp tệp khách của anh/chị không nhé?\"  \n```\n*image\\_490e23.png*\n\n#### **Kịch Bản Mời \\#3 — Gửi Ban Chủ Nhiệm CLB Tiếng Anh / Admin Group Sinh Viên**\n\n```\n\"Chào team [Tên CLB / Admin Group], anh là Phúc (IELTS 8.0 — Founder Trạm IELTS). Anh thấy CLB/Group mình hoạt động rất chất lượng cho các bạn sinh viên trường [Tên trường].\n```\n`Đợt tháng [X] tới bên anh đang muốn đóng góp cho cộng đồng sinh viên bằng việc` **tài trợ chuyên môn hoàn toàn miễn phí 1 buổi Workshop Online 60 phút** `chủ đề cực thiết thực:` **'Bỏ Mẹo Mò Keyword — Áp Dụng Phương Pháp Đọc Trọn Mạch Kéo Reading Lên 7.0–8.5 & Lộ Trình Đạt Chuẩn Đầu Ra Không Tốn Tiền Oan'** `(kèm tặng toàn bộ người tham gia quyền làm Bài Test Reading 10 phút tự động và bộ Cẩm nang 300 từ vựng Writing Task 1).`\n\n`Nếu CLB có thu phí nhỏ giữ chỗ hoặc gây quỹ CLB (VD: 29k–49k/vé) thì` **CLB giữ 100% số tiền đó**`, ngoài ra bất kỳ bạn nào sau buổi học có nhu cầu đăng ký lộ trình 1-1/nhóm siêu nhỏ bên anh, Trạm IELTS sẽ` **trích tài trợ thêm 500k–1.000k/học viên vào quỹ hoạt động của CLB**`.`\n\n```\nTeam thấy ý tưởng này hợp với lịch sự kiện tháng tới của CLB không? Nhắn anh biết để anh gửi đề cương chi tiết buổi chia sẻ nhé!\"\n```\n#### **Mẫu \"Thỏa Thuận Hợp Tác Đối Tác 1 Trang\" (Gửi PDF / Tin Nhắn Zalo Xác Nhận)**\n\nPlaintext\n\n```\n========================================================================\n           TRẠM IELTS — THỎA THUẬN HỢP TÁC ĐỐI TÁC ĐỒNG HÀNH\n========================================================================\nBÊN A (Đơn vị đào tạo): TRẠM IELTS — Đại diện: Đinh Nguyên Phúc (IELTS 8.0)\nZalo / SĐT: [SĐT công việc] | Website: [Link Landing Page]\nBÊN B (Đối tác giới thiệu): [Họ tên / Đơn vị]\nLĩnh vực: [GV Toán / Tư vấn du học / CLB...] | Zalo / SĐT: [...]\nSố tài khoản nhận tri ân (nếu chọn Cơ chế B): [...]\n1. QUYỀN LỢI DÀNH CHO HỌC SINH / KHÁCH HÀNG CỦA BÊN B:\n- Miễn phí 100% Suất Chẩn Đoán 4 Kỹ Năng chuẩn máy tính + Bản Đồ Số Buổi\n  cá nhân hóa + 30 phút tư vấn 1-1 cùng GV IELTS 8.0 (có Phụ huynh cùng nghe).\n- Tặng Thẻ Học Bổng 600.000đ mang tên Bên B (áp dụng khi đăng ký Chặng 12 tuần\n  từ 5.600.000đ trở lên — gói 1-1 300k/ca hoặc Nhóm 2-4 bạn 250k/ca).\n2. CƠ CHẾ GHI NHẬN HỌC VIÊN MINH BẠCH (100% KHÔNG BỎ SÓT):\n- Bên B giới thiệu thông qua 1 trong 2 cách: (a) Tạo nhóm chat Zalo 3 người\n  (Phụ huynh + Bên B + Bên A), HOẶC (b) Phụ huynh đăng ký qua link có mã riêng\n  của Bên B (?ref=[MaBenB]).\n- Bên A có trách nhiệm cập nhật trạng thái (Đã Test / Đã Nhập Học) cho Bên B\n  trong vòng 24 giờ kể từ khi học viên đăng ký.\n3. CHÍNH SÁCH TRI ÂN / HOA HỒNG (Đánh dấu [X] phương án Bên B chọn):\n[ ] Phương án A (Trao đổi chéo 0đ): Bên A ưu tiên giới thiệu ngược học sinh\n    cần dịch vụ của Bên B; giữ quyền lợi học bổng 600k tối đa cho học sinh Bên B.\n[ ] Phương án B (Hoa hồng 3 Tầng):\n    • Tầng 1 (HV thứ 1–2): 500.000đ (Chu kỳ 4 tuần) / 800.000đ (Chặng 12 tuần).\n    • Tầng 2 (HV thứ 3–5 hoặc có đợt Launch): 1.000.000đ / HV đóng Chặng 12 tuần.\n    • Tầng 3 (Từ HV thứ 6 hoặc >=2 HV/tháng): 1.500.000đ / HV đóng Chặng 12 tuần\n      (hoặc 10% học phí mỗi chu kỳ duy trì trọn lộ trình của học viên đó).\n4. THỜI ĐIỂM THANH TOÁN HOA HỒNG:\n- Thanh toán 100% qua chuyển khoản trong vòng 48 giờ sau khi học viên mới\n  hoàn thành Buổi học chính thức thứ 4 (vượt qua kỳ trải nghiệm an toàn).\nXác nhận đồng thuận giữa hai bên (Nhắn \"ĐỒNG Ý\" qua Zalo): Ngày .../.../2026\n========================================================================\n```\n`[smart-chip]` \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx+ 1"
+    },
+    {
+      "id": "sc_video_batch_120m",
+      "name": "Dây Chuyền Quay Video 120 Phút Chiều CN & 3 Kịch Bản Đầu Tiên",
+      "category": "Content / Production",
+      "source_chapter": 9,
+      "required_modules": [
+        "mod_content_camera",
+        "mod_calendar_shield"
+      ],
+      "cooldown_type": "Weekly (Sunday 14:00)",
+      "content_markdown": "### **9.5. Dây Chuyền \"Quay 2 Tiếng Chiều Chủ Nhật → Xuất 5–7 Video + 3 Bài Chữ\" (Batch Production)**\n\nNguyên tắc sống còn để mày **không bị kiệt sức hay bỏ ngang sau 2 tuần**: **TUYỆT ĐỐI KHÔNG ngày nào cũng lôi đèn, dựng máy ra quay 1 video lẻ!** Việc setup ánh sáng, thay áo, vượt qua cảm giác ngại tốn 70% năng lượng tinh thần. Hãy dồn toàn bộ vào **đúng 1 khung giờ 120 phút cố định mỗi tuần** (ví dụ: 14h00–16h00 Chủ nhật, hoặc 1 buổi sáng trống ca).\n\n#### **Bảng Thời Gian Chi Tiết Khối 120 Phút (Cầm Tay Chỉ Việc Từng Phút)**\n\n| Khung phút | Công việc cụ thể | Mẹo tối ưu tốc độ |\n| :---: | :---: | :---: |\n| **Phút 00 – 25** (Chuẩn bị đạn — 25p) | 1. Nhặt **4 ý tưởng** từ Ma trận 40 ý (Chương 8): 2 ý cho Phụ huynh + 2 ý cho HS/SV. 2. Viết nhanh **4 Phiếu Kịch Bản 4 Ô** lên 1 trang Notepad. 3. Chuẩn bị sẵn màn hình (1 câu Reading, giao diện Step-Lock LMS, 2 ảnh bảng điểm đã che mã). | Nếu có 2 video Cấp 1 (Split-Screen), mở sẵn tab Web LMS & bài đọc lên màn hình PC/iPad trước khi quay. |\n| **Phút 25 – 35** (Setup 1 lần — 10p) | Dựng tripod ngang tầm mắt, bật đèn 45 độ, cắm mic, tắt quạt, quay thử đúng **5 giây nháp** rồi nghe lại ngay xem tiếng có sạch và mặt có đủ sáng không. | **Bắt buộc test 5 giây!** Đừng quay xong 4 video rồi mới phát hiện mic chưa cắm chặt (rất cay!). |\n| **Phút 35 – 75** (Quay gom 4 Video ngắn — 40p) | • **Quay Video \\#1 & \\#2** (mặc áo Polo màu 1, VD: Xanh Navy) theo kỹ thuật **Quay Cắt Khúc Từng Câu** (mỗi video mất 7–8 phút cả nháp). • **Đổi nhanh sang áo màu 2** (VD: Trắng hoặc Đen — mất 1 phút!) để khán giả không thấy tuần nào cũng mặc đúng 1 bộ đồ. • **Quay Video \\#3 & \\#4** (kèm quay màn hình bằng OBS/iPad nếu là định dạng Cấp 1 Split-Screen). | Video đầu tiên hơi khớp mồm là bình thường — cứ quay tiếp Video \\#2, \\#3, \\#4 sẽ mượt hơn hẳn nhờ đã \"nóng máy\"! |\n| **Phút 75 – 85** (Chuyển file gọn — 10p) | Đẩy toàn bộ 4 file quay thô từ iPhone sang PC (qua cáp USB cho nhanh hoặc Google Drive/LocalSend) vào 1 thư mục duy nhất: `D:\\TramIELTS_Video\\Tuan_XX\\Raw`. | Xóa ngay các file quay nháp bị hỏng ngay trên điện thoại để không đầy bộ nhớ. |\n| **Phút 85 – 120** (Dựng nhanh 2–3 Video đầu — 35p) | Mở **Template dự án chuẩn trên CapCut PC** (Mục 9.6), dựng nhanh Video \\#1 và \\#2 (15 phút/video). Video \\#3 và \\#4 dựng nốt vào tối Thứ Ba/Thứ Năm (chỉ mất 15 phút/video). | **Giải phóng ổ cứng PC (rất quan trọng với máy ít dung lượng):** Ngay sau khi xuất file thành phẩm (`.mp4`) và đẩy bản sao lên Google Drive, **xóa sạch thư mục** `Raw` **và bộ nhớ đệm Cache của CapCut PC** mỗi cuối tuần! |\n\n#### **Công Thức Tái Chế \"1 Buổi Quay → Phủ Kín 5 Nền Tảng\" (Không Tốn Thêm Công)**\n\nTừ **4 video ngắn** vừa quay chiều Chủ nhật, mày xào ra đủ nội dung cho cả tuần:\n\n- **TikTok (**`@tramielts`**):** Đăng 3–4 video ngắn (T3, T5, T7, CN).\n- **Facebook Reels (trên Fanpage** `Trạm IELTS`**):** Đăng lại chính 3–4 file `.mp4` sạch (KHÔNG dính logo TikTok!) lên Reels — đây là nơi **Phụ huynh 38–52 tuổi lướt cực nhiều**!\n- **YouTube Shorts (kênh** `Trạm IELTS`**):** Đăng lại chính 3–4 file `.mp4` đó lên Shorts để kéo người đăng ký kênh YouTube tự nhiên.\n- **Bài Chữ Facebook Fanpage & Threads:** Lấy chính phần phụ đề tự động (file `.srt`/text) mà CapCut PC vừa tách ra từ 2 video dành cho Phụ huynh → ném qua AI nhờ biên tập lại thành **2 bài chữ mạch lạc 400 chữ** (đăng Facebook T2, T4) và **3 bài ngắn 4 dòng** (đăng Threads)! Mất đúng 5 phút mà có thêm 5 bài chữ chất lượng cao!\n- **Nhật ký Zalo:** Đăng bản video ngắn 60s đó (hoặc bài chữ kèm bảng điểm) lên Nhật ký Zalo công việc để phụ huynh đang theo dõi mày nhìn thấy đều đặn.\n\n### **9.6. Cầm Tay Chỉ Việc Dựng Video Trên CapCut PC Trong 15 Phút/Video (Chống Lỗi Dựng & Tối Ưu Tự Động Hóa)**\n\nMục tiêu dựng video giáo dục nhắm vào phụ huynh và học sinh **KHÔNG PHẢI là dựng hoa lá cành nhiều hiệu ứng bay nhảy** (dựng lố nhìn rất \"trẻ trâu\", phụ huynh không tin!). Chuẩn đẹp cho Trạm IELTS là **Sạch – Nhịp gọn – Chữ rõ dễ đọc – Bằng chứng nổi bật** (y hệt phong cách video ngắn của Alex Hormozi nhưng tiết chế nhẹ nhàng hơn cho hợp mắt người Việt).\n\n#### **Quy Trình 6 Bước Dựng Chuẩn Trên CapCut PC (Làm 1 Lần Lưu Làm Master Template)**\n\n##### **Bước 1: Tạo Khung Chuẩn & Cắt Sạch Khoảng Lặng (3 phút)**\n\n- Tạo Project mới tỷ lệ **9:16**, độ phân giải **1080p**, tốc độ khung hình **30fps**.\n- Kéo video gốc (và video quay màn hình Web LMS/iPad nếu là định dạng Cấp 1 Split-Screen) xuống timeline.\n- **Cắt khoảng lặng (Jump-Cut Tightening):** Cắt bỏ toàn bộ đoạn 1 giây im lặng, tiếng \"à... ừm...\" và những câu quay hỏng. Đảm bảo giữa 2 câu nói **không có khoảng trống quá 0,2 giây** — nhịp nói gọn gàng, gãy gọn giúp tăng tỷ lệ xem hết video lên gấp đôi! (Gợi ý: cắt bằng phím tắt `Ctrl + B` và xóa đoạn thừa, hoặc dùng công cụ cắt tự động theo sóng âm).\n\n##### **Bước 2: Xử Lý Âm Thanh Sạch Như Phòng Thu (1 phút)**\n\n- Bấm vào track video gốc → Tab **Audio (Âm thanh)**:\n    - Kéo âm lượng (**Volume**) lên mức vừa rõ (sóng âm chạm đều ngưỡng `-6dB` đến `-3dB`, không đỏ đỉnh).\n    - Bật **Noise Reduction (Giảm tiếng ồn)** để triệt tiếng quạt/tiếng xe máy ngoài đường.\n    - Bật **Loudness Normalization (Chuẩn hóa âm lượng)** để người xem không phải bấm tăng/giảm loa điện thoại.\n- **Nhạc nền (Background Music — Tùy chọn):** Nếu chèn nhạc nền (nên dùng nhạc Lo-fi nhẹ nhàng hoặc nhạc không lời doanh nhân nhịp đều), **hạ Volume nhạc nền xuống cực nhỏ mức** `-24dB` **đến** `-28dB` — chỉ để lót tai nhẹ, tuyệt đối không bao giờ lấn át giọng nói!\n\n##### **Bước 3: Chèn Nhịp Giữ Chân Thị Giác Mỗi 4–5 Giây (Visual Pattern Interrupt — 4 phút)**\n\nNão người xem video dọc sẽ bắt đầu buồn ngủ nếu 1 khung hình đứng im quá 5–7 giây. Cứ mỗi **4–5 giây**, mày chèn 1 trong 3 biến đổi siêu nhẹ này (rất sang, không rối mắt):\n\n- **Zoom nhẹ 8% (Scale Jump):** Ở các câu nhấn mạnh quan trọng, cắt clip tại đầu câu đó và tăng `Scale` từ `100%` lên `108%` (hết câu hạ lại `100%`). Chỉ cần đúng 2 cú click mà video sinh động lên hẳn!\n- **Bật Ảnh Bằng Chứng / Giao Diện LMS (Overlay B-roll):** Ngay giây mày nhắc \"bạn Gia Phúc lớp 8 đạt 7.0, Reading 8.5\" hoặc \"báo cáo Zalo Chủ nhật\", cho hiện ngay ảnh bảng điểm BC (đã khoanh đỏ điểm 8.5) hoặc ảnh Web Step-Lock LMS chiếm 60% phần trên/giữa màn hình trong **3–4 giây** kèm 1 tiếng hiệu ứng nhẹ (`Pop` / `Whoosh` ở mức `-18dB`).\n- **Từ khóa nhấn mạnh (Text Callout):** Khi nói con số đắt giá (**\"7.0 IELTS\"**, **\"8.5 READING\"**, **\"300K / CA 2 GIỜ\"**, **\"STEP-LOCK LMS\"**), cho hiện 1 dòng chữ to rõ trong 2 giây.\n\n##### **Bước 4: Phụ Đề Tự Động & Quy Tắc \"Vùng An Toàn\" (Safe Zones — 4 phút)**\n\nRất nhiều người mới dựng video cực đẹp nhưng đăng lên TikTok/Reels thì **chữ phụ đề bị nút Like/Comment và dòng caption che mất sạch!** Hãy tuân thủ **Bản Đồ Vùng An Toàn 9:16**:\n\n- **20% trên cùng:** Để đặt **Tiêu đề cố định (Hook Banner)** cho 3–5 giây đầu (hoặc suốt video) — nền màu Xanh Navy đậm `#0F172A` hoặc Đỏ Đô `#8B1E1E`, chữ Trắng/Vàng in đậm (Font khuyên dùng cho tiếng Việt không lỗi dấu: **Be Vietnam Pro Bold**, **Montserrat Bold**, hoặc **SVN-Gilroy Bold**).\n- **15% bên phải & 25% dưới cùng: VÙNG CẤM ĐỂ CHỮ!** (Nơi TikTok/Reels đặt icon thả tim, bình luận, tên kênh và dòng mô tả).\n- **Vùng đặt Phụ đề chuẩn:** Đặt ngay **dưới cằm của mày (khoảng 30–35% tính từ cạnh dưới lên)**, mỗi dòng chỉ hiển thị **4–6 từ** cho dễ đọc trên điện thoại. Dùng tính năng **Auto Captions (Phụ đề tự động — Tiếng Việt)** của CapCut PC, sau đó **BẮT BUỘC soát lại lỗi chính tả 60 giây** (đặc biệt các từ tiếng Anh như IELTS, Reading, Writing, Step-Lock, Keyword, Paraphrase mà máy hay nhận nhầm sang tiếng Việt — sai chính tả tiếng Anh là mất điểm nghiêm trọng trước mắt phụ huynh!).\n\n##### **Bước 5: Lưu Thành \"Master Template\" Để Dựng Video Sau Chỉ Mất 10–15 Phút (2 phút)**\n\n- Sau khi dựng xong Video \\#1 hoàn chỉnh (đã chỉnh chuẩn font chữ tiêu đề, vị trí phụ đề vùng an toàn, màu sắc, âm lượng nhạc nền, khung viền ảnh bằng chứng), bấm **Duplicate (Nhân bản)** dự án đó đặt tên là `_MASTER_TEMPLATE_TRAM_IELTS`.\n- Từ Video \\#2 trở đi, chỉ việc nhân bản Master Template, thay mỗi file video gốc và chạy Auto Captions — toàn bộ phong cách thương hiệu Trạm IELTS đồng bộ 100%, và nếu mày có viết/dùng script tự động cắt ghép trên CapCut PC thì cũng bám đúng layout chuẩn này để nhân tốc độ lên gấp 3 lần!\n\n##### **Bước 6: Xuất File & Checklist \"Tự Tay Bấm Đăng\" (1 phút)**\n\n- Xuất file: **1080p, 30fps, Format MP4** (dung lượng chỉ khoảng 25–45MB/video 60s — siêu nhẹ).\n- **Quy tắc đăng bài chuẩn Hormozi (Avoid Pre-scheduling):**\n-  \n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n    - Tự tay bấm nút đăng vào khung giờ vàng (**19h30 – 20h30** lúc phụ huynh và học sinh vừa ăn cơm xong lướt điện thoại).\n    - **Ảnh bìa video (Cover):** Trên TikTok và Facebook Reels, BẮT BUỘC chọn khung ảnh bìa đẹp nhất (mặt mày rõ, không nhắm mắt/méo miệng) và gắn dòng chữ tiêu đề 5–7 chữ thật rõ để ai bấm vào trang hồ sơ Trạm IELTS thấy ngay 1 lưới video sạch đẹp như chuyên gia!\n    - **Ghim bình luận đầu tiên ngay sau khi đăng 10 giây:** Dán ngay đường link Landing Page (`tramielts.vn`) hoặc bài Test Reading 10 phút + câu kêu gọi hành động ngắn.\n    - **Trả lời 100% bình luận trong 60 phút đầu tiên:** Thuật toán TikTok/Reels đẩy đề xuất cực mạnh khi thấy chủ kênh tương tác lại ngay — và mỗi câu hỏi bình luận từ phụ huynh/học sinh chính là cơ hội để mày **nhắn riêng (DM) kéo về Zalo / Link Test**!\n\n### **9.7. Bộ 3 Kịch Bản Thực Hành Đầu Tiên (Từ Dễ Đến Khó — Quay Xong Ngay Tuần Này!)**\n\nĐể mày không phải suy nghĩ thêm 1 giây nào, dưới đây là **3 Phiếu Kịch Bản 4 Ô Hoàn Chỉnh** cho buổi quay 2 tiếng đầu tiên của mày — sắp xếp theo đúng thứ tự từ **Cấp 1 (siêu dễ đỡ ngại nhất)** lên **Cấp 4**:\n\n#### **VIDEO \\#1 (Cấp 1 — Chia Đôi Màn Hình | Dành cho HS/SV → Test Reading 10 Phút | \\~60 giây)**\n\n- Setup: Nửa trên mặt mày, nửa dưới quay màn hình 1 đoạn Reading mẫu (dạng True/False/Not Given — có thể lấy đúng 3 câu Q12–14 bài Yawning mà học sinh Huyền My vừa làm đúng 3/3)\n- .  \n- image\\_490e23.png\n- **Ô 1 — HOOK (Nói nguyên văn, 4 giây):**\u000b`\"Nếu cứ đụng dạng True/False/Not Given ở Passage 3 là bạn sai tùm lum, dừng lại 50 giây xem cách học sinh của mình gỡ đúng 3 trên 3 câu không cần đoán mò!\"`\n- **Ô 2 — RETAIN (Gạch ý, 12 giây):**\n    - Chỉ ra lỗi quen thuộc: Đọc câu hỏi → gạch chân 1–2 keyword → chạy lên đoạn văn dò chữ giống y hệt → sập bẫy paraphrase.\n    - Hứa: Nhìn thẳng vào màn hình phía dưới đây, mình sửa đúng 1 thói quen là thấy đáp án bật ra ngay.\n- **Ô 3 — REWARD (Gạch ý + Gạch chân trên màn hình, 35 giây):**\n    - Áp dụng **Đọc Trọn Mạch**: Không nhảy cóc, đọc liền 2 câu chứa thông tin từ đầu đến cuối, dịch thành 1 câu tiếng Việt cực đời thường.\n    - So sánh 1-1 ý tiếng Việt đó với câu hỏi: Nói trùng ý = YES/TRUE; nói ngược ý = NO/FALSE; không nhắc tới yếu tố so sánh đó = NOT GIVEN.\n    - Bằng chứng: Đổi đúng cách đọc này mà nhiều bạn bên Trạm IELTS từ kẹt 5.5–6.0 nhảy thẳng lên **7.0 đến 8.5 Reading** (chèn nhanh 2 giây ảnh bảng điểm 8.5R Nhật Huy & 7.0R sau 2 tuần)\n    - .  \n    - image\\_490e23.png\n- **Ô 4 — CTA (Nói nguyên văn, 10 giây):**\u000b`\"Bạn muốn test thử xem mình có đang mắc bẫy mò keyword không? Bấm ngay link ở đầu trang Bio làm` **Bài Test 10 Phút Bắt Bệnh Reading** `miễn phí trên Web Trạm IELTS, có sẵn điểm ngay và video mình giải chi tiết từng câu nha!\"`\n\n#### **VIDEO \\#2 (Cấp 2 — Off-Axis Q&A + Demo Màn Hình | Dành cho Phụ Huynh → Test 4 Kỹ Năng | \\~70 giây)**\n\n- Setup: Hiện khung bong bóng tin nhắn giả lập ở góc trên: \"Thầy ơi học online 300k/ca chị sợ con mở tab chơi game, bố mẹ đi làm bận không kiểm soát được thì sao?\" → Mày mặc áo polo/sơ mi ngồi điềm tĩnh trả lời, phút giữa chuyển sang quay màn hình Web Step-Lock LMS & Báo cáo Zalo.\n- **Ô 1 — HOOK (Nói nguyên văn, 5 giây):**\u000b`\"Một chị phụ huynh vừa hỏi mình câu này rất thẳng: 'Học online 300k một ca 2 tiếng, chị sợ con ngồi trước máy tính lại mở tab chơi game thì sao em?' — Và đây là cách Trạm IELTS giải quyết tận gốc!\"`\n- **Ô 2 — RETAIN (Gạch ý, 12 giây):**\n    - Đồng cảm: Lo như vậy là quá đúng! Rất nhiều gia đình đóng cả chục triệu học lớp Zoom 15–20 người, con tắt cam lướt TikTok bố mẹ không hề hay biết cho đến tận ngày thi rớt.\n    - Dẫn: Nhưng học online tại Trạm IELTS không phải kiểu lên Zoom ngồi nghe giảng suông đâu anh chị.\n- **Ô 3 — REWARD (Demo trực tiếp màn hình Web Step-Lock LMS, 40 giây):**\n    - **Lớp khóa 1 — Tương tác 1-1 (hoặc nhóm tối đa 4 bạn):** Không thể trốn sau màn hình tắt cam.\n    - **Lớp khóa 2 — Web Khóa Bước (Step-Lock LMS):** (Chiếu màn hình web thật 10 giây) Toàn bộ lộ trình chia thành từng nấc nhỏ; con phải làm đạt chuẩn bước trước web mới mở bước sau — thầy nhìn thấy trực tiếp từng thao tác của con ngay trong ca học.\n    - **Lớp khóa 3 — Báo cáo Chủ nhật 4 dòng qua Zalo:** (Chiếu ảnh mẫu báo cáo 5 giây) Bố mẹ bận làm ăn chỉ cần tốn đúng 30 giây tối Chủ nhật là biết sạch % bài con hoàn thành và tiến độ từng tuần.\n    - Minh bạch: Học phí 300k/ca 2 giờ 1-1 (tính ra chỉ 150k/giờ, hoặc 250k/ca nhóm 2–4), đóng linh hoạt theo từng chu kỳ 4 tuần không trói hợp đồng năm — và **4 buổi đầu trải nghiệm an toàn**, không hợp hoàn lại 100% các buổi chưa học.\n- **Ô 4 — CTA (Nói nguyên văn, 12 giây):**\u000b`\"Anh chị phụ huynh muốn kiểm tra trình độ hiện tại và xem chính xác con mình cần bao nhiêu buổi để lên 6.5–7.0 trên hệ thống này, cứ bấm link đầu trang Bio (hoặc dưới bình luận) đăng ký` **Suất Chẩn Đoán 4 Kỹ Năng Miễn Phí** `nhé — mỗi tuần mình chỉ mở đúng 5 suất thủ công để tự tay đánh giá cho từng con ạ!\"`\n\n#### **VIDEO \\#3 (Cấp 4 — Direct Talking Head Kể Chuyện Case Study | Dành cho Phụ Huynh | \\~65 giây)**\n\n- Setup: Quay trực diện (để làm video cuối cùng của buổi quay khi mồm miệng đã nóng máy và hết ngại!), chèn ảnh bảng điểm Gia Phúc (đã che mã TRF)\n- .  \n- image\\_490e23.png\n- **Ô 1 — HOOK (Nói nguyên văn, 5 giây):**\u000b`\"Học sinh mới Lớp 8, tiếng Anh gần như mất gốc, làm sao thi Hội đồng Anh đạt thẳng` **7.0 IELTS — trong đó Reading 8.5 và Writing 7.0** `chỉ sau đúng 9 tháng?\"`\n-  \n- *image\\_490e23.png*\n- **Ô 2 — RETAIN (Gạch ý, 10 giây):**\n    - Chèn nhanh bảng điểm thật BC (khoanh đỏ 7.0 / 8.5R / 7.0W)\n    - .  \n    - image\\_490e23.png\n    - Nhiều phụ huynh nghĩ con lớp 8 còn nhỏ quá chưa học IELTS nổi, hoặc phải mất 3–4 năm đi học trung tâm. Thực ra bí mật nằm ở đúng 3 điều mình đã làm với bạn ấy.\n- **Ô 3 — REWARD (\"How I...\" — 3 điểm rõ ràng, 38 giây):**\n    - **Điều 1:** Không dùng giáo trình đại trà kéo dài thời gian — kiểm tra đầu vào đo chính xác lỗ hổng và cắt may lộ trình theo đúng năng lực thực tế của con.\n    - **Điều 2:** Thay học vẹt mẹo làm bài bằng phương pháp **Đọc Trọn Mạch** hiểu bản chất ngay từ 2 tháng đầu → giúp con hết sợ bài đọc dài và bứt lên tận 8.5 Reading\n    - .  \n    - image\\_490e23.png\n    - **Điều 3:** Dùng hệ thống **Web Step-Lock LMS** chia bài thành từng bước siêu nhỏ 20–30 phút/ngày để con tự giác đi từng nấc mà bố mẹ không cần la mắng nhắc học mỗi tối.\n    - Chạm vào **Status (Địa vị)** của phụ huynh: Lấy xong bằng 7.0 từ lớp 8–10 giúp con lên lớp 11–12 cực kỳ thảnh thơi tập trung ôn thi Đại học/ĐGNL!\n- **Ô 4 — CTA (Nói nguyên văn, 12 giây):**\u000b`\"Anh chị có con lớp 8 đến 12 muốn đo thử xem năng lực hiện tại của con cần chính xác bao nhiêu buổi để chạm mốc 6.5–7.0, bấm link ở bình luận/đầu trang để giữ 1 trong` **5 suất Chẩn đoán 4 kỹ năng miễn phí** `tuần này tại Trạm IELTS nhé!\"`"
+    },
+    {
+      "id": "sc_zalo_4_touch_and_form_8",
+      "name": "Form Lọc 8 Câu & Quy Trình Phản Hồi Zalo 4 Điểm Chạm (<15 Phút)",
+      "category": "Funnel / Filtering",
+      "source_chapter": 5,
+      "required_modules": [
+        "mod_warm_followup",
+        "mod_monday_diag"
+      ],
+      "cooldown_type": "Per Inbound Lead",
+      "content_markdown": "#### `[smart-chip]`**Bộ Form Lọc 8 Câu Chuẩn Chỉnh (Cài Trên Tally.so Miễn Phí Hoặc Code Thẳng Lên Web Đổ Về Google Sheet)**\n\nMày nhớ nguyên tắc Cialdini's Consistency Hormozi nhắc ở $100M Leads\n\n: sắp xếp câu hỏi từ **dễ nhất (tên, đối tượng)** đến **khó hơn (ngân sách, cam kết)** — khi khách đã bấm chọn 5 câu đầu, tâm lý nhất quán khiến họ tự nhiên hoàn thành nốt 3 câu cuối!  \n\n100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n\n- **Câu 1 (Phân luồng đối tượng):** Anh/chị/bạn đang đăng ký chẩn đoán cho ai?\n    - `[ ] Tôi là Phụ huynh đăng ký cho con` (Ưu tiên Đèn Xanh \\#1!)\n    - `[ ] Tôi là Học sinh Cấp 2–3 tự tìm hiểu`\n    - `[ ] Tôi là Sinh viên Đại học / Người đi làm`\n- **Câu 2 (Liên hệ):** Họ tên người liên hệ + **Số Zalo nhận kết quả** (bắt buộc nhập đúng 10 số).\n- **Câu 3 (Độ tuổi & Nền tảng):** Học viên hiện đang học lớp mấy / sinh viên năm mấy? Trình độ tiếng Anh hiện tại ước lượng khoảng nào?\n    - `[ ] Mất gốc / Chưa từng học IELTS`\n    - `[ ] Có nền cơ bản (~4.0 – 5.0)`\n    - `[ ] Đang kẹt mức khá (~5.5 – 6.0)`\n    - `[ ] Đã từng thi thật (ghi rõ điểm gần nhất: ___)`\n- **Câu 4 (Mục tiêu & Tính khẩn cấp — Lấy \"đạn\" tư vấn):** Mục tiêu band điểm mong muốn (6.0 / 6.5 / 7.0+?) và **dự kiến khi nào cần có bằng?**\n    - `[ ] Cần gấp trong 1–3 tháng tới`\n    - `[ ] Trong 4–9 tháng tới (chuẩn bị xét tuyển / ra trường)`\n    - `[ ] Lộ trình dài hạn trên 1 năm (học sớm từ lớp 8–10)`\n    - `[ ] Chỉ test thử cho biết, chưa có kế hoạch thi` (Dấu hiệu Đèn Đỏ)\n- **Câu 5 (Điểm huyệt nỗi đau — Lấy đúng ngôn từ khách dùng):** Khó khăn lớn nhất hiện tại của con/bạn là gì? (Chọn tối đa 2)\n    - `[ ] Đọc Reading chậm, hay dính bẫy True/False/Not Given`\n    - `[ ] Writing bí ý / Speaking ngại nói, không ai sửa sát`\n    - `[ ] Đã học trung tâm/gia sư trước đây nhưng không lên điểm`\n    - `[ ] Con thiếu tự giác khi học online, bố mẹ không có thời gian nhắc`\n    - `[ ] Mất gốc không biết bắt đầu từ đâu`\n- **Câu 6 (Bộ lọc Phễu Kép — Cực kỳ quan trọng nếu Học sinh Cấp 2–3 tự điền!):** Nếu học viên là Học sinh Cấp 2–3, Phụ huynh có thể sắp xếp cùng tham gia 15–20 phút cuối của buổi trả kết quả & lộ trình qua Google Meet không?\n    - `[ ] Có, phụ huynh sẽ nghe trực tiếp cùng con`\n    - `[ ] Em là Sinh viên / tự chủ tài chính`\n    - `[ ] Bố mẹ không tham gia, em chỉ muốn hỏi thử một mình` (Đèn Vàng → Cần kịch bản kéo phụ huynh vào)\n- **Câu 7 (Bộ lọc Sức Mua tinh tế — Không hỏi thô lỗ \"Nhà anh có giàu không?\"):** Nếu thấy phương pháp phù hợp sau buổi chẩn đoán, mức đầu tư hàng tháng gia đình/bạn dự kiến cho việc luyện thi IELTS là:\n    - `[ ] Khoảng 2,8 – 4,5 triệu/tháng (Gói 1-1 cá nhân hóa 350k/ca 2 tiếng)`\n    - `[ ] Khoảng 2,0 – 2,5 triệu/tháng (Gói Nhóm siêu nhỏ 2–4 bạn 250k/ca 2 tiếng)`\n    - `[ ] Khoảng 1 – 1,5 triệu/tháng (Gói Tự học có kiểm soát Hybrid LMS)`\n    - `[ ] Dưới 1 triệu / Hiện chỉ tìm tài liệu miễn phí` (Tự động phân loại Đèn Đỏ!)\n- **Câu 8 (Khung giờ tiện nhất):** Anh/chị tiện cho con làm bài & nghe trả kết quả vào khung giờ nào? (Trưa 12h–13h / Tối 19h–21h30 / Thứ 7 – Chủ nhật).\n\n#### **Quy Trình Phản Hồi Zalo 4 Điểm Chạm (Copy–Paste — Tốc Độ <15 Phút Tăng Tỷ Lệ Làm Bài Lên 80%)**\n\nKhi có 1 dòng mới nhảy vào Google Sheet (cài thông báo tự động về email/Telegram/Zalo cho mày):\n\n**Điểm chạm 1 — Nhắn Zalo ngay trong 5–15 phút (Cho Đèn Xanh — Phụ huynh):**\u000b`\"Em chào chị [Tên], em là Phúc — giáo viên phụ trách chuyên môn tại Trạm IELTS. Em vừa nhận được đăng ký suất Chẩn đoán 4 kỹ năng & Lập lộ trình số buổi cho con [Tên con] (lớp [X], mục tiêu [Aim]).`\n\n```\nĐể em đo chính xác năng lực và vẽ bản đồ lộ trình sát nhất, chị gửi giúp em đường link bài kiểm tra đầu vào chuẩn máy tính dưới đây cho con làm trong khoảng 40 phút (yên tĩnh, không dùng từ điển/AI hỗ trợ nhé ạ): [Link LMS dùng 1 lần].\n```\n- `Con dự kiến làm bài vào tối nay hay tối mai để em xếp lịch chấm và đặt phòng Google Meet trả kết quả trực tiếp cùng chị và con ạ?\"`\n- **Điểm chạm 2 — Xử lý Đèn Vàng (Học sinh Cấp 2–3 tự điền Form, chưa có phụ huynh):**\u000b`\"Chào [Tên em], anh Phúc bên Trạm IELTS đây. Anh thấy em đăng ký suất chẩn đoán 4 kỹ năng mục tiêu [Aim] rồi nè! Em làm trước bài Reading 10 phút này để anh bắt bệnh sơ bộ nhé: [Link LM #2]. Sau đó nếu em muốn nhận trọn bộ Bản Hồ Sơ Chẩn Đoán 4 Kỹ Năng & Bản Đồ Số Buổi chi tiết 1-1, em nhắn bố/mẹ xem qua kết quả bài đọc này rồi hẹn lịch 30 phút có cả phụ huynh cùng nghe với anh nha — vì việc sắp xếp lịch học và mục tiêu thi đại học có bố mẹ nắm chung sẽ thuận lợi hơn cho em rất nhiều!\"`\n- **Điểm chạm 3 — Xử lý Đèn Đỏ (Ngân sách <1tr / Chỉ muốn đồ miễn phí — Mất đúng 10 giây, vẫn giữ cực nhiều Goodwill):**\u000b`\"Chào [Tên bạn], cảm ơn bạn đã quan tâm Trạm IELTS! Do mỗi tuần bên mình chỉ mở giới hạn 5 suất chấm 4 kỹ năng thủ công ưu tiên các bạn có kế hoạch thi gần và tham gia tư vấn lộ trình, nên mình gửi tặng bạn trước quyền truy cập` **Bài Test 10 Phút Bắt Bệnh Reading + Video Phương Pháp Đọc Trọn Mạch** `hoàn toàn miễn phí tại đây: [Link LM #2]. Bạn cũng có thể tham gia Group Zalo cộng đồng gần 400 thành viên của Trạm IELTS [Link Group Zalo] để nhận thêm bài giảng miễn phí mỗi tuần nhé!\"`\n- **Điểm chạm 4 — Nhắc lịch 1 giờ trước buổi Google Meet Trả Kết Quả (Áp dụng bài học nhắc hẹn giảm tỷ lệ \"bom lịch\" của Hormozi):**\n-  \n- 100M-Leads-by-Alex-Hormozi\\_20231222143136.docx\n- `\"Em chào chị [Tên], em đã chấm xong bài kiểm tra 4 kỹ năng và hoàn thiện xong Bản Hồ Sơ Chẩn Đoán + Bản Đồ Số Buổi cho con [Tên con] rồi ạ (có vài phát hiện rất thú vị ở phần Reading và Writing của con). Đúng` **\\[Giờ\\]** `hôm nay em mời chị và con vào phòng Google Meet này để em trình bày chi tiết nhé ạ: [Link Meet]. Hẹn gặp hai mẹ con lát nữa ạ!\"`"
+    }
+  ],
+  "constraint_finder_6": [
+    {
+      "id": "c1_volume",
+      "metric": "weekly_action_points",
+      "threshold_red": "< 500",
+      "threshold_green": ">= 550",
+      "diagnosis": "Thiếu kỷ luật khối lượng — chưa đủ số lần tung xúc xắc để kết luận chiến lược đúng hay sai.",
+      "prescription": "KHÔNG sửa chiến lược, KHÔNG sửa web! Khóa cứng khung 09:00-10:30 sáng, làm tròn đủ 100 điểm/ngày suốt 14 ngày liên tục rồi mới soi lại số."
+    },
+    {
+      "id": "c2_leads",
+      "metric": "weekly_engaged_leads",
+      "threshold_red": "< 6",
+      "threshold_yellow": "6 - 9",
+      "threshold_green": ">= 10",
+      "diagnosis": "Hook 3 giây đầu / 2 dòng đầu quá nhạt, DM mang mùi bán hàng sớm, hoặc tiêu đề Lead Magnet chưa trúng chỗ ngứa.",
+      "prescription": "Đổi ngay Hook (Relevancy + Conflict/Unusual), chạy Poll test tiêu đề Lead Magnet trong Group Zalo 389 người, kiểm tra lại 5 Bình luận 3 Lớp."
+    },
+    {
+      "id": "c3_qualification",
+      "metric": "green_yellow_rate_pct",
+      "threshold_red": "< 40",
+      "threshold_green": ">= 50",
+      "diagnosis": "Kéo sai tệp (nhiều học sinh săn đồ free thay vì phụ huynh/SV có ngân sách).",
+      "prescription": "Tăng tỷ trọng Trụ cột 1 & 2 (Phụ huynh Cấp 2-3) lên 70% lịch đăng; làm nổi bật câu lọc ngân sách & yêu cầu có phụ huynh cùng nghe."
+    },
+    {
+      "id": "c4_test_completion",
+      "metric": "test_completion_rate_pct",
+      "threshold_red": "< 60",
+      "threshold_yellow": "60 - 69",
+      "threshold_green": ">= 70",
+      "diagnosis": "Ma sát cao (bài test quá dài) hoặc nhắn gửi link Zalo chậm >2 giờ khiến khách nguội cảm xúc.",
+      "prescription": "Rút gọn bài test đầu vào xuống 25-30 phút; phản hồi Zalo gửi link trong <15 phút + nhắc nhẹ sau 24 giờ."
+    },
+    {
+      "id": "c5_showup",
+      "metric": "meet_showup_rate_pct",
+      "threshold_red": "< 70",
+      "threshold_yellow": "70 - 79",
+      "threshold_green": ">= 80",
+      "diagnosis": "Phụ huynh sợ bị ép chốt sale trên Meet hoặc quên lịch hẹn.",
+      "prescription": "Nhấn mạnh 'chiếu 25p trả hồ sơ có 2 phát hiện bất ngờ, tuyệt đối không ép đăng ký'; gửi nhắc lịch trước 1 giờ kèm ảnh mờ 1 góc bảng điểm test."
+    },
+    {
+      "id": "c6_closing",
+      "metric": "meet_close_rate_pct",
+      "threshold_red": "< 25",
+      "threshold_yellow": "25 - 34",
+      "threshold_green": ">= 35",
+      "diagnosis": "Thiếu Mini-Demo 5p Đọc Trọn Mạch, báo giá 300k quá sớm trước khi demo LMS & Anchor 600k, hoặc bỏ sót thang Downsell / Follow-up 7 ngày.",
+      "prescription": "Ghi âm/quay màn hình tự nghe lại đúng 2 buổi Meet gần nhất; luyện lại 3 đoạn: Mini-Demo 5p, Unselling + Anchor 600k->300k, và Downsell Nhóm 250k / Chia kỳ."
+    }
+  ]
+}
