@@ -22,6 +22,7 @@ import {
   runConstraintDiagnostics,
 } from '../lib/engine';
 import type { CompetitorChannel, WeeklyFunnelRow } from '../types';
+import { HelpTerm } from './HelpTerm';
 
 const SUPABASE_SQL = `create table if not exists public.ascend_profiles (
   id uuid primary key default gen_random_uuid(),
@@ -171,7 +172,8 @@ export const ProgressArenaView: React.FC = () => {
           <div className="duo-card space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="m-0 flex items-center gap-2 text-[19px] font-black text-[var(--text-strong)]">
-                <Trophy className="h-5 w-5 text-[#E5A400]" /> Bảng Xếp Hạng Thị Trường VN
+                <Trophy className="h-5 w-5 text-[#E5A400]" />{' '}
+                <HelpTerm id="arena_score">Bảng Xếp Hạng Thị Trường VN</HelpTerm>
               </h2>
               <span className="rounded-xl bg-[var(--duo-blue-bg)] px-3 py-1 font-mono text-[14px] font-extrabold text-[var(--duo-blue-dark)]">
                 Điểm của bạn: {userScore.totalScore} ({userScore.arenaRank})
@@ -222,8 +224,8 @@ export const ProgressArenaView: React.FC = () => {
           {/* SHADOW ARENA */}
           <div className="duo-card space-y-3">
             <h3 className="m-0 flex items-center gap-2 text-[18px] font-black text-[var(--text-strong)]">
-              <Swords className="h-5 w-5 text-[var(--duo-red)]" /> Lôi Đài Bóng (Đấu Chính Mình Tuần
-              Trước)
+              <Swords className="h-5 w-5 text-[var(--duo-red)]" />{' '}
+              <HelpTerm id="shadow_arena">Lôi Đài Bóng (Đấu Chính Mình Tuần Trước)</HelpTerm>
             </h3>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {[
@@ -253,7 +255,7 @@ export const ProgressArenaView: React.FC = () => {
           {/* COMPETITOR RADAR + ACHIEVEMENTS */}
           <div className="duo-card space-y-4">
             <h3 className="m-0 text-[18px] font-black text-[var(--text-strong)]">
-              🎯 Sổ Đối Thủ MXH (Đua Tần Suất Ra Bài)
+              🎯 <HelpTerm id="competitor_radar">Sổ Đối Thủ MXH (Đua Tần Suất Ra Bài)</HelpTerm>
             </h3>
             <form
               onSubmit={(e) => {
@@ -365,6 +367,11 @@ export const ProgressArenaView: React.FC = () => {
       {/* SEGMENT 2: DIAGNOSTICS & 3 FINANCIAL WALLETS */}
       {seg === 'finance' && (
         <div className="space-y-6">
+          <div className="flex flex-wrap gap-4 text-[14px] font-bold text-[var(--text-muted)]">
+            <HelpTerm id="earned_vs_cash">Tại sao phải tách 3 Ví Tiền?</HelpTerm>
+            <HelpTerm id="ltgp_cac">LTGP : CAC là gì?</HelpTerm>
+            <HelpTerm id="constraint_6">Cây Chẩn Đoán 6 Điểm Nghẽn là gì?</HelpTerm>
+          </div>
           {/* 3 FINANCIAL WALLETS */}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
             <div className="duo-card border-[var(--duo-green)] bg-[var(--duo-green-bg)]">

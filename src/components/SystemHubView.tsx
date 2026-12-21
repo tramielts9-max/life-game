@@ -21,6 +21,7 @@ import {
   hasFourSymbolsResonance,
 } from '../lib/engine';
 import type { RoleType, SlotType, StudentRecord, TrafficLight } from '../types';
+import { HelpTerm } from './HelpTerm';
 
 type SectionType = 'hub' | 'tiers' | 'loadout' | 'gear' | 'students';
 
@@ -307,7 +308,7 @@ export const SystemHubView: React.FC<{
           <div className="space-y-3">
             <div className="flex items-center justify-between">
               <span className="text-[16px] font-black text-[var(--text-strong)]">
-                Nguyên liệu Đột phá ({mDone}/{mats.length})
+                <HelpTerm id="breakthrough_mat">Nguyên liệu Đột phá</HelpTerm> ({mDone}/{mats.length})
               </span>
             </div>
 
@@ -406,7 +407,7 @@ export const SystemHubView: React.FC<{
         <div className="duo-card space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="m-0 text-[18px] font-black text-[var(--text-strong)]">
-              ⚡ 4 Chỉ Số Tiềm Năng
+              ⚡ <HelpTerm id="potential_attrs">4 Chỉ Số Tiềm Năng</HelpTerm>
             </h3>
             <span className="rounded-xl bg-[var(--duo-amber-bg)] px-3 py-1 font-mono text-[14px] font-extrabold text-[#B45309]">
               Điểm chưa cộng: {attributes.unspentPoints}
@@ -461,7 +462,12 @@ export const SystemHubView: React.FC<{
           bannerColor="linear-gradient(135deg, #FF9600, #E5A400)"
         />
 
-        <div className="flex justify-end">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-3 text-[14px] font-bold text-[var(--text-muted)]">
+            <HelpTerm id="loadout_4_roles">Luật Loadout 4 Vai</HelpTerm>
+            <HelpTerm id="core_pillar">Bản Mệnh Cổ</HelpTerm>
+            <HelpTerm id="module_decay">Cơ chế Suy Hao</HelpTerm>
+          </div>
           <button
             onClick={() => setShowAddMod(!showAddMod)}
             className="duo-btn duo-btn-blue"
@@ -645,6 +651,10 @@ export const SystemHubView: React.FC<{
           }
           bannerColor="linear-gradient(135deg, #A55EE0, #7C3AED)"
         />
+        <div className="flex flex-wrap gap-4 text-[14px] font-bold text-[var(--text-muted)]">
+          <HelpTerm id="gear_4_slots">Hộ Cụ 4 Ô là gì?</HelpTerm>
+          <HelpTerm id="four_symbols">Đá Tứ Tượng Tề Tụ là gì?</HelpTerm>
+        </div>
 
         <div className="space-y-4">
           {gear.map((item) => {
@@ -751,7 +761,7 @@ export const SystemHubView: React.FC<{
       {/* GIA VIÊN ASSETS */}
       <div className="duo-card space-y-3">
         <h3 className="m-0 text-[18px] font-black text-[var(--text-strong)]">
-          🌱 Gia Viên (Tài sản cộng dồn)
+          🌱 <HelpTerm id="asset_garden">Gia Viên (Tài sản cộng dồn)</HelpTerm>
         </h3>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {[
@@ -783,7 +793,7 @@ export const SystemHubView: React.FC<{
       {/* STUDENT ROSTER */}
       <div className="duo-card space-y-4">
         <h3 className="m-0 text-[18px] font-black text-[var(--text-strong)]">
-          Báo Cáo Đèn Giao Thông Chủ Nhật ({students.length} bạn)
+          <HelpTerm id="traffic_light_report">Báo Cáo Đèn Giao Thông Chủ Nhật</HelpTerm> ({students.length} bạn)
         </h3>
         <form
           onSubmit={(e) => {

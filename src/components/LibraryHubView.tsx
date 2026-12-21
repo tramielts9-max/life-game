@@ -1,8 +1,6 @@
 import React, { useState } from 'react';
 import {
   ArrowLeft,
-  Check,
-  Copy,
   Search,
   CheckSquare,
   Square,
@@ -10,6 +8,8 @@ import {
 import { STATIC_PLAYBOOKS, useGameStore } from '../store/useGameStore';
 import { computeComboPower, formatVnd } from '../lib/engine';
 import type { ContentStatus } from '../types';
+import { HelpTerm } from './HelpTerm';
+import { RichPlaybookView } from './RichPlaybookView';
 
 type LibSection = 'hub' | 'combos' | 'content' | 'objections' | 'proof' | 'checklists';
 
@@ -33,16 +33,9 @@ export const LibraryHubView: React.FC = () => {
 
   const [section, setSection] = useState<LibSection>('hub');
   const [selectedComboId, setSelectedComboId] = useState(STATIC_PLAYBOOKS.signature_playbooks[0].id);
-  const [copiedId, setCopiedId] = useState<string | null>(null);
   const [searchText, setSearchText] = useState('');
   const [pillarFilter, setPillarFilter] = useState('ALL');
   const [openChapter, setOpenChapter] = useState(1);
-
-  const handleCopy = (id: string, text: string) => {
-    navigator.clipboard.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 1800);
-  };
 
   const publishedCount = Object.values(contentStatuses).filter((s) => s === 'published').length;
   const totalChecks = STATIC_PLAYBOOKS.chapters_summary.reduce((s, c) => s + c.checklist.length, 0);
@@ -143,7 +136,7 @@ export const LibraryHubView: React.FC = () => {
       <div className="space-y-5">
         <BackBtn />
         <h2 className="m-0 text-[22px] font-black text-[var(--text-strong)]">
-          ⚔️ 8 Sát Chiêu Copy–Paste
+          ⚔️ <HelpTerm id="signature_combos">8 Sát Chiêu Copy–Paste</HelpTerm>
         </h2>
 
         <div className="flex flex-wrap gap-2">
@@ -158,34 +151,22 @@ export const LibraryHubView: React.FC = () => {
           ))}
         </div>
 
-        <div className="duo-card space-y-4">
-          <div className="flex flex-wrap items-start justify-between gap-3 border-b-2 border-[var(--border)] pb-4">
-            <div>
-              <div className="text-[13px] font-extrabold text-[var(--duo-blue-dark)]">
+        <div className="duo-card space-y-5">
+          <div className="border-b-2 border-[var(--border)] pb-4">
+            <div className="text-[13.5px] font-extrabold text-[var(--duo-blue-dark)]">
+              <HelpTerm id="signature_combos">
                 Uy lực hiện tại: {power.powerPct}% (Giới hạn bởi: {power.weakestName})
-              </div>
-              <h3 className="mt-1 text-[19px] font-black text-[var(--text-strong)]">
-                {selected.name}
-              </h3>
+              </HelpTerm>
             </div>
-            <button
-              onClick={() => handleCopy(selected.id, selected.content_markdown)}
-              className="duo-btn duo-btn-green"
-            >
-              {copiedId === selected.id ? (
-                <>
-                  <Check className="h-4 w-4" /> Đã Copy!
-                </>
-              ) : (
-                <>
-                  <Copy className="h-4 w-4" /> Copy Kịch Bản
-                </>
-              )}
-            </button>
+            <h3 className="mt-1.5 text-[20px] font-black text-[var(--text-strong)]">
+              {selected.name}
+            </h3>
+            <p className="mt-1 text-[14px] font-semibold text-[var(--text-muted)]">
+              Mọi mẫu tin nhắn Zalo / lời thoại bên dưới đã được tách riêng thành hộp màu xanh — bấm{' '}
+              <strong>"Copy đoạn này"</strong> ở từng hộp để copy đúng phần chữ sạch!
+            </p>
           </div>
-          <pre className="max-h-[65vh] overflow-y-auto whitespace-pre-wrap rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-5 font-sans text-[15px] leading-relaxed text-[var(--text-strong)]">
-            {selected.content_markdown}
-          </pre>
+          <RichPlaybookView markdown={selected.content_markdown} />
         </div>
       </div>
     );
@@ -203,7 +184,7 @@ export const LibraryHubView: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="m-0 text-[22px] font-black text-[var(--text-strong)]">
-              🎬 Ma Trận 40 Ý Tưởng Content ({publishedCount}/40)
+              🎬 <HelpTerm id="content_40">Ma Trận 40 Ý Tưởng Content</HelpTerm> ({publishedCount}/40)
             </h2>
             <p className="text-[14.5px] font-semibold text-[var(--text-muted)]">
               Bấm vào nút trạng thái để chuyển vòng đời — "Đã đăng ✓" tự cộng XP & nuôi Content!
@@ -251,21 +232,11 @@ export const LibraryHubView: React.FC = () => {
           })}
         </div>
 
-        <div className="duo-card space-y-3">
-          <div className="flex items-center justify-between">
-            <h3 className="m-0 text-[18px] font-black text-[var(--text-strong)]">
-              🎙️ 12 Câu Hook 3 Giây (Chương 9)
-            </h3>
-            <button
-              onClick={() => handleCopy('hooks', STATIC_PLAYBOOKS.video_hooks_12_md)}
-              className="duo-btn duo-btn-blue"
-            >
-              {copiedId === 'hooks' ? 'Đã Copy!' : 'Copy 12 Hook'}
-            </button>
-          </div>
-          <pre className="max-h-96 overflow-y-auto whitespace-pre-wrap rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-4 font-sans text-[15px] leading-relaxed text-[var(--text-strong)]">
-            {STATIC_PLAYBOOKS.video_hooks_12_md}
-          </pre>
+        <div className="duo-card space-y-4">
+          <h3 className="m-0 text-[19px] font-black text-[var(--text-strong)]">
+            🎙️ 12 Câu Hook 3 Giây (Chương 9 — Bấm Copy Từng Câu)
+          </h3>
+          <RichPlaybookView markdown={STATIC_PLAYBOOKS.video_hooks_12_md} />
         </div>
       </div>
     );
@@ -296,20 +267,10 @@ export const LibraryHubView: React.FC = () => {
         <div className="space-y-4">
           {filtered.map((obj) => (
             <div key={obj.id} className="duo-card space-y-3">
-              <div className="flex items-start justify-between gap-3">
-                <h3 className="m-0 text-[16.5px] font-black text-[var(--tram-red)]">
-                  #{obj.id}. {obj.objection}
-                </h3>
-                <button
-                  onClick={() => handleCopy(`obj_${obj.id}`, obj.script_markdown)}
-                  className="duo-btn duo-btn-blue px-3 py-1.5 text-[13px]"
-                >
-                  {copiedId === `obj_${obj.id}` ? 'Copied!' : 'Copy'}
-                </button>
-              </div>
-              <pre className="whitespace-pre-wrap rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-4 font-sans text-[15px] leading-relaxed text-[var(--text-strong)]">
-                {obj.script_markdown}
-              </pre>
+              <h3 className="m-0 border-b-2 border-[var(--border)] pb-2.5 text-[17px] font-black text-[var(--tram-red)]">
+                #{obj.id}. {obj.objection}
+              </h3>
+              <RichPlaybookView markdown={obj.script_markdown} />
             </div>
           ))}
         </div>
@@ -323,7 +284,7 @@ export const LibraryHubView: React.FC = () => {
       <div className="space-y-6">
         <BackBtn />
         <h2 className="m-0 text-[22px] font-black text-[var(--text-strong)]">
-          🏆 Bảng Giá Chuẩn & 10 Bằng Chứng Thật
+          🏆 <HelpTerm id="pricing_money_model">Bảng Giá Chuẩn & Money Model</HelpTerm> · 10 Bằng Chứng Thật
         </h2>
 
         <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { HelpCircle, Moon, Sun, X } from 'lucide-react';
+import { BookOpen, ExternalLink, HelpCircle, Moon, Sun, X } from 'lucide-react';
 import { useGameStore } from './store/useGameStore';
 import { TodayView } from './components/TodayView';
 import { SystemHubView } from './components/SystemHubView';
@@ -69,6 +69,15 @@ export function App() {
           <span className="rounded-xl bg-[var(--duo-blue-bg)] px-2.5 py-1 text-[13px] font-extrabold text-[var(--duo-blue-dark)]">
             T{currentTier}
           </span>
+          <a
+            href="./wiki.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="duo-btn px-2.5 py-1.5 text-[12px] no-underline"
+            title="Mở Wiki Cẩm Nang"
+          >
+            📖 Wiki
+          </a>
           <button
             onClick={() => setShowGuide(true)}
             className="duo-btn px-2.5 py-1.5 text-[12px]"
@@ -119,6 +128,21 @@ export function App() {
           </div>
 
           <div className="space-y-2 border-t-2 border-[var(--border)] pt-4">
+            <a
+              href="./wiki.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="duo-nav-item no-underline"
+              style={{ textTransform: 'none', letterSpacing: 0 }}
+            >
+              <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--duo-blue-bg)] text-[var(--duo-blue-dark)]">
+                <BookOpen className="h-5 w-5" />
+              </span>
+              <span className="flex flex-1 items-center justify-between font-extrabold text-[var(--duo-blue-dark)]">
+                Wiki Cẩm Nang <ExternalLink className="h-3.5 w-3.5" />
+              </span>
+            </a>
+
             <button
               onClick={() => setShowGuide(true)}
               className="duo-nav-item"

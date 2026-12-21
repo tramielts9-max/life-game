@@ -11,10 +11,11 @@ import {
   Check,
   Grid,
   Sparkles,
-  Copy,
 } from 'lucide-react';
 import { STATIC_PLAYBOOKS, STATIC_PRESET, useGameStore } from '../store/useGameStore';
 import { formatVnd, formatVndFull, getTodayKey } from '../lib/engine';
+import { HelpTerm } from './HelpTerm';
+import { RichPlaybookView } from './RichPlaybookView';
 
 const BLOCK_TO_PLAYBOOK: Record<string, string> = {
   otg_warm: 'sc_followup_7d_and_9word',
@@ -44,7 +45,6 @@ export const TodayView: React.FC<{
   const [groupSize, setGroupSize] = useState(2);
   const [showDiceModal, setShowDiceModal] = useState(false);
   const [previewPlaybookId, setPreviewPlaybookId] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
 
   const today = getTodayKey();
   const todayLog = dailyLogs[today] || {
@@ -92,7 +92,8 @@ export const TodayView: React.FC<{
           🏠 Hôm nay làm gì?
         </h1>
         <p className="mt-1 text-[15px] font-semibold text-[var(--text-muted)]">
-          Lệ ngày: <span className="text-[var(--duo-blue-dark)]">{dayTheme.name}</span> (+
+          <HelpTerm id="day_theme">Lệ ngày</HelpTerm>:{' '}
+          <span className="text-[var(--duo-blue-dark)]">{dayTheme.name}</span> (+
           {dayTheme.xp_bonus_pct}% XP)
         </p>
       </div>
@@ -205,7 +206,7 @@ export const TodayView: React.FC<{
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-[18px] font-black text-[var(--text-strong)]">
-              📍 Bạn đang ở đâu?
+              📍 Bạn đang ở đâu? <HelpTerm id="tier_ascension" iconOnly />
             </h2>
             <p className="mt-0.5 text-[14.5px] font-semibold text-[var(--text-muted)]">
               Đang ở <strong>Trạm {currentTier} ({tierCfg.name})</strong> · Tiểu giai{' '}
@@ -268,15 +269,18 @@ export const TodayView: React.FC<{
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-[18px] font-black text-[var(--text-strong)]">
-              🔥 4 Bước Open To Goal Hôm Nay
+              🔥 4 Bước <HelpTerm id="open_to_goal">Open To Goal</HelpTerm> Hôm Nay
             </h2>
             <p className="text-[14px] font-semibold text-[var(--text-muted)]">
               Hoàn thành đủ 100 điểm để tự tô xanh 1 ô trong chuỗi 100 ngày
             </p>
           </div>
-          <button onClick={() => setShowDiceModal(true)} className="duo-btn">
-            <Grid className="h-4 w-4" /> 100 Ô Xúc Xắc ({diceCompletedDays.length}/100)
-          </button>
+          <div className="flex items-center gap-2">
+            <HelpTerm id="dice_100" iconOnly />
+            <button onClick={() => setShowDiceModal(true)} className="duo-btn">
+              <Grid className="h-4 w-4" /> 100 Ô Xúc Xắc ({diceCompletedDays.length}/100)
+            </button>
+          </div>
         </div>
 
         <div className="duo-progress-track">
@@ -351,7 +355,8 @@ export const TodayView: React.FC<{
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-[18px] font-black text-[var(--text-strong)]">
-              📅 Ca dạy hôm nay (Tải khiếu ≤ {optimalDailyTeachingCap} ca)
+              📅 Ca dạy hôm nay (<HelpTerm id="tai_khieu">Tải khiếu</HelpTerm> ≤{' '}
+              {optimalDailyTeachingCap} ca)
             </h2>
             <p className="text-[14px] font-semibold text-[var(--text-muted)]">
               Thực thu hôm nay:{' '}
@@ -506,24 +511,14 @@ export const TodayView: React.FC<{
                 </h3>
               </div>
               <div className="flex gap-2">
-                <button
-                  onClick={() => {
-                    navigator.clipboard.writeText(previewPlaybook.content_markdown);
-                    setCopied(true);
-                    setTimeout(() => setCopied(false), 1800);
-                  }}
-                  className="duo-btn duo-btn-blue"
-                >
-                  <Copy className="h-4 w-4" /> {copied ? 'Đã Copy!' : 'Copy kịch bản'}
-                </button>
                 <button onClick={() => setPreviewPlaybookId(null)} className="duo-btn px-3">
-                  <X className="h-5 w-5" />
+                  <X className="h-5 w-5" /> Đóng
                 </button>
               </div>
             </div>
-            <pre className="mt-4 flex-1 overflow-y-auto whitespace-pre-wrap rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-5 font-sans text-[15px] leading-relaxed text-[var(--text-strong)]">
-              {previewPlaybook.content_markdown}
-            </pre>
+            <div className="mt-4 flex-1 overflow-y-auto pr-1">
+              <RichPlaybookView markdown={previewPlaybook.content_markdown} />
+            </div>
           </div>
         </div>
       )}

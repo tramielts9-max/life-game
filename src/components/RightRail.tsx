@@ -8,6 +8,7 @@ import {
   getTodayKey,
   runConstraintDiagnostics,
 } from '../lib/engine';
+import { HelpTerm } from './HelpTerm';
 
 export const RightRail: React.FC = () => {
   const {
@@ -115,33 +116,37 @@ export const RightRail: React.FC = () => {
           <span className="font-mono text-[var(--duo-blue-dark)]">{xpPct}%</span>
         </div>
         <div className="flex items-center justify-between text-[13.5px] font-bold text-[var(--text-muted)]">
-          <span>Tải khiếu hôm nay</span>
+          <HelpTerm id="tai_khieu">Tải khiếu hôm nay</HelpTerm>
           <span className="font-mono text-[var(--text-strong)]">
             {totalSessions}/{optimalDailyTeachingCap} ca
           </span>
         </div>
 
-        <button
-          onClick={toggleSeclusion}
-          className={`duo-btn w-full text-[13px] ${seclusionActive ? 'duo-btn-amber' : ''}`}
-        >
-          {seclusionActive ? (
-            <>
-              <PlayCircle className="h-4 w-4" /> Đang Bế Quan (Tắt)
-            </>
-          ) : (
-            <>
-              <PauseCircle className="h-4 w-4" /> Bật Bế Quan (Tạm nghỉ)
-            </>
-          )}
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            onClick={toggleSeclusion}
+            className={`duo-btn flex-1 text-[13px] ${seclusionActive ? 'duo-btn-amber' : ''}`}
+          >
+            {seclusionActive ? (
+              <>
+                <PlayCircle className="h-4 w-4" /> Đang Bế Quan (Tắt)
+              </>
+            ) : (
+              <>
+                <PauseCircle className="h-4 w-4" /> Bật Bế Quan
+              </>
+            )}
+          </button>
+          <HelpTerm id="be_quan" iconOnly />
+        </div>
       </div>
 
       {/* CARD 2: VỊ TRÍ ĐẤU HẠNG */}
       <div className="duo-rail-card space-y-2.5">
         <div className="flex items-center justify-between">
           <h3 className="m-0 flex items-center gap-1.5 text-[16px] font-black text-[var(--text-strong)]">
-            <Trophy className="h-4 w-4 text-[#E5A400]" /> Hạng {userScore.arenaRank}
+            <Trophy className="h-4 w-4 text-[#E5A400]" />{' '}
+            <HelpTerm id="arena_score">Hạng {userScore.arenaRank}</HelpTerm>
           </h3>
           <span className="font-mono text-[16px] font-black text-[var(--duo-blue-dark)]">
             {userScore.totalScore}đ
@@ -168,8 +173,11 @@ export const RightRail: React.FC = () => {
       {/* CARD 3: 1 CẢNH BÁO DUY NHẤT (CHỐNG RỐI) */}
       {hungriest ? (
         <div className="duo-rail-card space-y-2.5 border-[var(--duo-amber)] bg-[var(--duo-amber-bg)]">
-          <div className="flex items-center gap-2 text-[15px] font-black text-[#92400E]">
-            <Utensils className="h-4 w-4" /> Module đang đói ({hungriest.sat}%)
+          <div className="flex items-center justify-between text-[15px] font-black text-[#92400E]">
+            <span className="flex items-center gap-2">
+              <Utensils className="h-4 w-4" /> Module đang đói ({hungriest.sat}%)
+            </span>
+            <HelpTerm id="module_decay" iconOnly />
           </div>
           <div className="text-[14.5px] font-extrabold text-[var(--text-strong)]">
             {hungriest.mod.name}
@@ -183,8 +191,11 @@ export const RightRail: React.FC = () => {
         </div>
       ) : primaryBottleneck && primaryBottleneck.status === 'red' ? (
         <div className="duo-rail-card space-y-2.5 border-[var(--duo-red)] bg-[var(--duo-red-bg)]">
-          <div className="flex items-center gap-2 text-[15px] font-black text-[var(--duo-red-dark)]">
-            <AlertTriangle className="h-4 w-4" /> Điểm nghẽn tuần này
+          <div className="flex items-center justify-between text-[15px] font-black text-[var(--duo-red-dark)]">
+            <span className="flex items-center gap-2">
+              <AlertTriangle className="h-4 w-4" /> Điểm nghẽn tuần này
+            </span>
+            <HelpTerm id="constraint_6" iconOnly />
           </div>
           <div className="text-[14px] font-extrabold text-[var(--text-strong)]">
             {primaryBottleneck.label} ({primaryBottleneck.valueDisplay})
