@@ -2,6 +2,7 @@ import type {
   GearItem,
   LoadoutModule,
   MonthlyFinanceRow,
+  StudentRecord,
   TrafficLight,
   WeeklyFunnelRow,
 } from '../types';
@@ -33,8 +34,8 @@ export function getTodayKey(): string {
 }
 
 /**
- * Compute live satiety (0-100) from lastFedAt and feed_cadence_hours.
- * Paused when Seclusion Mode (Bế Quan) is enabled.
+ * Tính % nhịp duy trì thực tế (0-100) dựa trên lần làm gần nhất & chu kỳ giờ.
+ * Đóng băng hoàn toàn khi bật Chế độ Tạm nghỉ (mượn cơ chế Bế quan).
  */
 export function computeLiveSatiety(
   mod: LoadoutModule,
@@ -43,7 +44,6 @@ export function computeLiveSatiety(
 ): number {
   if (seclusionActive) return Math.round(mod.satiety);
   const elapsedHours = Math.max(0, (nowMs - mod.lastFedAt) / (1000 * 60 * 60));
-  // Drops 65% over 1 full cadence window (so 100% -> 35% hungry if missed 1 cycle, 0% if missed ~1.5 cycles)
   const decay = (elapsedHours / Math.max(1, mod.feed_cadence_hours)) * 65;
   return Math.max(0, Math.min(100, Math.round(mod.satiety - decay)));
 }
@@ -55,20 +55,24 @@ export function getModuleHealthState(satiety: number): {
   sealed: boolean;
 } {
   if (satiety >= 60) {
-    return { label: 'No (Thriving)', color: 'emerald', efficiency: 1.0, sealed: false };
+    return { label: 'Ổn định', color: 'emerald', efficiency: 1.0, sealed: false };
   }
   if (satiety >= 20) {
-    return { label: 'Đói (Hungry)', color: 'amber', efficiency: 0.7, sealed: false };
+    return { label: 'Đang nguội', color: 'amber', efficiency: 0.7, sealed: false };
   }
   if (satiety >= 1) {
-    return { label: 'Kiệt sức', color: 'orange', efficiency: 0.3, sealed: false };
+    return { label: 'Sắp đứt nhịp', color: 'orange', efficiency: 0.3, sealed: false };
   }
-  return { label: 'Tự phong (Sealed)', color: 'rose', efficiency: 0.0, sealed: true };
+  return { label: 'Tạm khóa (cần khôi phục)', color: 'rose', efficiency: 0.0, sealed: true };
 }
 
+const LEGACY_MODULE_ALIASES: Record<string, string> = {
+  mod_cold_sniper: 'mod_community_intent',
+};
+
 /**
- * Weakest-Link Rule from sat_chieu.md:
- * Combo effectiveness is bottlenecked by the hungriest required module.
+ * Luật Mắt Xích Yếu Nhất:
+ * Độ sẵn sàng của 1 Quy trình bị giới hạn bởi Động cơ yếu nhất trong nhóm thành phần.
  */
 export function computeComboPower(
   requiredModuleIds: string[],
@@ -80,7 +84,8 @@ export function computeComboPower(
   let weakestName = '';
   let starBonus = 0;
 
-  for (const id of requiredModuleIds) {
+  for (const rawId of requiredModuleIds) {
+    const id = LEGACY_MODULE_ALIASES[rawId] || rawId;
     const found = modules.find((m) => m.id === id);
     if (!found) continue;
     const sat = computeLiveSatiety(found, seclusionActive);
@@ -89,16 +94,16 @@ export function computeComboPower(
       minEff = st.efficiency;
       weakestName = found.name;
     }
-    starBonus += found.stars * 2; // +2% per star per component (sat_chieu.md)
+    starBonus += found.stars * 2;
   }
 
   const powerPct = Math.round(minEff * (100 + starBonus));
-  return { powerPct, weakestName, ready: minEff > 0 };
+  return { powerPct, weakestName: weakestName || 'Ổn định', ready: minEff > 0 };
 }
 
 /**
- * Diminishing Returns curve from tiem_nang.md:
- * Points 1-35: +1.5% | 36-75: +1.0% | 76+: +0.6%
+ * Công thức giảm dần hiệu suất cho 4 Năng lực nền:
+ * 1-35 điểm: +1.5% | 36-75 điểm: +1.0% | 76+ điểm: +0.6%
  */
 export function computeAttributeBonusPct(points: number): number {
   let remaining = Math.max(0, points);
@@ -124,18 +129,18 @@ export function getDisciplineRank(xp: number, currentTier: number): {
   nextXp: number | null;
 } {
   if (xp >= 200000 && currentTier >= 4) {
-    return { name: 'Grandmaster (Tông Sư)', bonusPct: 24, nextXp: null };
+    return { name: 'Bậc 5 · Kiến Trúc Sư Hệ Thống', bonusPct: 24, nextXp: null };
   }
   if (xp >= 100000 && currentTier >= 4) {
-    return { name: 'Principal (Chuẩn Tông Sư)', bonusPct: 20, nextXp: 200000 };
+    return { name: 'Bậc 4 · Điều Phối Toàn Diện', bonusPct: 20, nextXp: 200000 };
   }
   if (xp >= 30000 && currentTier >= 3) {
-    return { name: 'Master (Đại Sư)', bonusPct: 16, nextXp: 100000 };
+    return { name: 'Bậc 3 · Vận Hành Chuyên Sâu', bonusPct: 16, nextXp: 100000 };
   }
   if (xp >= 5000) {
-    return { name: 'Specialist (Chuẩn Đại Sư)', bonusPct: 8, nextXp: 30000 };
+    return { name: 'Bậc 2 · Thành Thạo Hệ Thống', bonusPct: 8, nextXp: 30000 };
   }
-  return { name: 'Novice (Phổ Thông)', bonusPct: 0, nextXp: 5000 };
+  return { name: 'Bậc 1 · Đang Chuẩn Hóa', bonusPct: 0, nextXp: 5000 };
 }
 
 export function hasFourSymbolsResonance(gear: GearItem[]): boolean {
@@ -143,6 +148,144 @@ export function hasFourSymbolsResonance(gear: GearItem[]): boolean {
     gear.filter((g) => g.socket_level >= 3 && g.durability_pct >= 50).map((g) => g.socket)
   );
   return symbols.size >= 4;
+}
+
+export interface PowerLoopPillar {
+  id: 'product' | 'students' | 'content' | 'revenue';
+  stepNum: number;
+  title: string;
+  shortName: string;
+  scorePct: number;
+  status: TrafficLight;
+  summary: string;
+  feedsInto: string;
+  actionLabel: string;
+  targetRoute:
+    | { tab: 'system'; section: 'gear' | 'students' | 'loadout' | 'tiers' }
+    | { tab: 'library'; section?: 'content' }
+    | { tab: 'progress' };
+}
+
+/**
+ * Bảng Mạnh Lên 4 Bánh Răng (mượn cơ chế Xanh/Vàng/Đỏ của Cổ Tiên Lộ):
+ * Kết nối trực tiếp Sản phẩm Web LMS -> Học viên & Phụ huynh -> Video AutoEdit -> Doanh thu & Lên Cấp.
+ */
+export function computePowerLoop(params: {
+  gear: GearItem[];
+  modules: LoadoutModule[];
+  students: StudentRecord[];
+  publishedVideos: number;
+  earnedRevenueMonthlyVnd: number;
+  targetRevenueVnd: number;
+  seclusionActive: boolean;
+}): {
+  pillars: PowerLoopPillar[];
+  weakestPillar: PowerLoopPillar;
+} {
+  const {
+    gear,
+    modules,
+    students,
+    publishedVideos,
+    earnedRevenueMonthlyVnd,
+    targetRevenueVnd,
+    seclusionActive,
+  } = params;
+
+  const webGear = gear.find((g) => g.slot === 'infrastructure_armor');
+  const videoGear = gear.find((g) => g.slot === 'production_gloves');
+
+  const webMilestonePct = webGear
+    ? Math.round((webGear.completed_milestones.length / Math.max(1, webGear.upgrade_milestones.length)) * 100)
+    : 40;
+  const prodMod = modules.find((m) => m.id === 'mod_product_builder');
+  const prodModSat = prodMod ? computeLiveSatiety(prodMod, seclusionActive) : 70;
+  const productScore = Math.round(
+    webMilestonePct * 0.55 + (webGear?.durability_pct ?? 75) * 0.25 + prodModSat * 0.2
+  );
+
+  const greenStudents = students.filter((s) => s.flag === 'green').length;
+  const redStudents = students.filter((s) => s.flag === 'red').length;
+  const greenPct = students.length ? Math.round((greenStudents / students.length) * 100) : 100;
+  const coreMod = modules.find((m) => m.id === 'mod_core_steplock');
+  const coreSat = coreMod ? computeLiveSatiety(coreMod, seclusionActive) : 80;
+  const studentScore = Math.max(
+    0,
+    Math.min(100, Math.round(greenPct * 0.65 + coreSat * 0.35 - redStudents * 20))
+  );
+
+  const videoMod = modules.find((m) => m.id === 'mod_content_camera');
+  const videoSat = videoMod ? computeLiveSatiety(videoMod, seclusionActive) : 55;
+  const videoGearPct = videoGear
+    ? Math.round((videoGear.completed_milestones.length / Math.max(1, videoGear.upgrade_milestones.length)) * 100)
+    : 20;
+  const videoVolPct = Math.min(100, Math.round((publishedVideos / 10) * 100));
+  const contentScore = Math.round(videoVolPct * 0.4 + videoSat * 0.35 + videoGearPct * 0.25);
+
+  const revRatioPct = Math.min(
+    100,
+    Math.round((earnedRevenueMonthlyVnd / Math.max(1, targetRevenueVnd)) * 100)
+  );
+  const diagMod = modules.find((m) => m.id === 'mod_monday_diag');
+  const diagSat = diagMod ? computeLiveSatiety(diagMod, seclusionActive) : 70;
+  const revenueScore = Math.round(revRatioPct * 0.7 + diagSat * 0.3);
+
+  const toStatus = (score: number): TrafficLight =>
+    score >= 70 ? 'green' : score >= 45 ? 'yellow' : 'red';
+
+  const pillars: PowerLoopPillar[] = [
+    {
+      id: 'product',
+      stepNum: 1,
+      title: 'Web LMS & Báo Cáo Phụ Huynh',
+      shortName: '1. Sản phẩm Web',
+      scorePct: productScore,
+      status: toStatus(productScore),
+      summary: `${webGear?.completed_milestones.length || 0}/${webGear?.upgrade_milestones.length || 6} mốc nâng cấp · Độ bền ${webGear?.durability_pct || 0}%`,
+      feedsInto: 'Giảm việc tay chân khi dạy → Phụ huynh thấy rõ lộ trình con',
+      actionLabel: 'Mở lộ trình nâng Web',
+      targetRoute: { tab: 'system', section: 'gear' },
+    },
+    {
+      id: 'students',
+      stepNum: 2,
+      title: 'Học Viên & Truyền Miệng Zalo',
+      shortName: '2. HV & Phụ huynh',
+      scorePct: studentScore,
+      status: redStudents > 0 ? 'red' : toStatus(studentScore),
+      summary: `${greenPct}% HV Cờ Xanh (${students.length} bạn)${redStudents > 0 ? ` · ${redStudents} Cờ Đỏ!` : ''}`,
+      feedsInto: 'Phụ huynh hài lòng → Tự giới thiệu (89% tin cậy VN) + Case Study thật',
+      actionLabel: 'Xem lớp & Báo cáo PH',
+      targetRoute: { tab: 'system', section: 'students' },
+    },
+    {
+      id: 'content',
+      stepNum: 3,
+      title: 'Video AI (TramIELTS_AutoEdit)',
+      shortName: '3. Video & Uy tín',
+      scorePct: contentScore,
+      status: toStatus(contentScore),
+      summary: `${publishedVideos} video đã đăng · Nhịp Video ${videoSat}%`,
+      feedsInto: 'Khách tự kiểm chứng cách dạy → Tự vào làm Test & nhắn Zalo',
+      actionLabel: 'Mở 40 chủ đề Video',
+      targetRoute: { tab: 'library', section: 'content' },
+    },
+    {
+      id: 'revenue',
+      stepNum: 4,
+      title: 'Doanh Thu Thực & Lên Cấp',
+      shortName: '4. Tiền & Chẩn đoán',
+      scorePct: revenueScore,
+      status: toStatus(revenueScore),
+      summary: `${formatVnd(earnedRevenueMonthlyVnd)} / mục tiêu ${formatVnd(targetRevenueVnd)}`,
+      feedsInto: 'Tạo dòng tiền & dư thời gian → Quay lại nâng cấp Sản phẩm (Bước 1)',
+      actionLabel: 'Soi điểm nghẽn & Tiền',
+      targetRoute: { tab: 'progress' },
+    },
+  ];
+
+  const weakestPillar = [...pillars].sort((a, b) => a.scorePct - b.scorePct)[0];
+  return { pillars, weakestPillar };
 }
 
 export interface DiagnosticResult {
@@ -157,7 +300,7 @@ export interface DiagnosticResult {
 }
 
 /**
- * Automated Chapter 12 6-Constraint Finder + Core LMS Guard
+ * Cây Chẩn Đoán 6 Điểm Nghẽn Sáng Thứ Hai (đã điều chỉnh cho mô hình Sản phẩm + Video + Truyền miệng tại VN)
  */
 export function runConstraintDiagnostics(week: WeeklyFunnelRow | undefined): {
   checks: DiagnosticResult[];
@@ -180,79 +323,79 @@ export function runConstraintDiagnostics(week: WeeklyFunnelRow | undefined): {
   const checks: DiagnosticResult[] = [
     {
       id: 'c0_core_lms',
-      label: 'Bản Mệnh: Tỷ lệ Cờ Xanh LMS',
+      label: 'Lõi sản phẩm: Học viên Cờ Xanh LMS',
       valueDisplay: `${week.lmsGreenPct}%`,
       targetDisplay: '≥ 85%',
       status: week.lmsGreenPct < 75 ? 'red' : week.lmsGreenPct < 85 ? 'yellow' : 'green',
-      diagnosis: 'Chất lượng bám sát học viên đang tụt — nguy cơ rớt điểm & nghỉ ngang tháng sau.',
+      diagnosis: 'Học viên làm bài chưa đều — nguy cơ chững điểm, phụ huynh giảm niềm tin và mất nguồn truyền miệng.',
       prescription:
-        'Dừng mở rộng marketing mới; xử lý ngay 100% học viên Cờ Đỏ/Vàng bằng gọi 5 phút phụ huynh + giảm tải bài tập LMS tạm thời.',
+        'Ưu tiên xử lý 100% học viên Cờ Đỏ/Vàng ngay + gửi đầy đủ link parent-report.html kèm nhận xét rõ cho phụ huynh trước khi kéo thêm khách mới.',
       priority: 0,
     },
     {
       id: 'c1_volume',
-      label: '1. Kỷ luật Khối lượng (Open To Goal)',
+      label: '1. Nhịp xây hệ thống (Điểm/tuần)',
       valueDisplay: `${week.actionPoints}đ`,
-      targetDisplay: '≥ 550đ/tuần',
-      status: week.actionPoints < 500 ? 'red' : week.actionPoints < 550 ? 'yellow' : 'green',
-      diagnosis: 'Chưa đủ số lần tung xúc xắc (Volume) để đánh giá chiến lược đúng hay sai.',
+      targetDisplay: '≥ 500đ/tuần',
+      status: week.actionPoints < 400 ? 'red' : week.actionPoints < 500 ? 'yellow' : 'green',
+      diagnosis: 'Tuần qua chưa giữ đều khung 90 phút sáng cho 4 mảng (Web, Video AutoEdit, Chăm PH/Zalo, Cộng đồng).',
       prescription:
-        'KHÔNG sửa web, KHÔNG đổi chiến lược! Khóa cứng khung 09:00–10:30 làm tròn 100 điểm/ngày suốt 14 ngày liên tục.',
+        'Khoan thay đổi chiến lược! Chỉ cần giữ đều khung 09:00–10:30 hoàn thành đủ 100 điểm/ngày trong 2 tuần liên tục để có đủ dữ liệu thật.',
       priority: 1,
     },
     {
       id: 'c2_leads',
-      label: '2. Engaged Leads (Điền Form / Test 10p)',
+      label: '2. Lượt quan tâm tự tìm tới (Inbound / Giới thiệu)',
       valueDisplay: `${week.engagedLeads} lượt`,
-      targetDisplay: '≥ 10/tuần',
-      status: week.engagedLeads < 6 ? 'red' : week.engagedLeads < 10 ? 'yellow' : 'green',
-      diagnosis: 'Hook 3 giây đầu nhạt, DM mang mùi bán hàng sớm, hoặc tiêu đề Lead Magnet chưa trúng nỗi đau.',
+      targetDisplay: '≥ 8/tuần',
+      status: week.engagedLeads < 4 ? 'red' : week.engagedLeads < 8 ? 'yellow' : 'green',
+      diagnosis: 'Video ngắn chưa chạm đúng nỗi đau ở 3 giây đầu, hoặc chưa kích hoạt đủ nguồn Truyền miệng / Bài Test Chẩn Đoán công khai.',
       prescription:
-        'Test đổi Hook (Relevancy + Conflict), chạy Poll test tiêu đề Lead Magnet trong Group Zalo 389 người, kiểm tra lại 5 Bình luận 3 Lớp.',
+        'Đổi góc Hook 3 giây đầu (tập trung lỗi sai thật + demo màn hình Web LMS & Báo cáo Phụ huynh), và chia sẻ kết quả học viên thật vào nhóm Zalo 389 / phụ huynh đang hài lòng.',
       priority: 2,
     },
     {
       id: 'c3_qual',
-      label: '3. Tỷ lệ Lọc Đèn Xanh/Vàng',
+      label: '3. Tỷ lệ đúng tệp (Phụ huynh / Học viên có nhu cầu thật)',
       valueDisplay: `${qualPct}%`,
       targetDisplay: '≥ 50%',
       status: qualPct < 40 ? 'red' : qualPct < 50 ? 'yellow' : 'green',
-      diagnosis: 'Nội dung kéo sai tệp (nhiều học sinh săn free thay vì phụ huynh có ngân sách 300k/250k).',
+      diagnosis: 'Nội dung đang kéo nhiều người xem giải trí hoặc tìm mẹo miễn phí thay vì phụ huynh cấp 2–3 / học viên cần lộ trình nghiêm túc.',
       prescription:
-        'Đẩy tỷ trọng Trụ cột 1 & 2 (đánh thẳng Phụ huynh Cấp 2–3) lên 70% lịch đăng và nhấn mạnh câu lọc ngân sách trong Form 8 câu.',
+        'Tăng tỷ trọng video phân tích lộ trình dài hạn, demo Bản đồ Grab trên parent-report.html và đăng đều song song Facebook (tệp phụ huynh Gen X/Y).',
       priority: 3,
     },
     {
       id: 'c4_test',
-      label: '4. Tỷ lệ Hoàn Thành Bài Test',
+      label: '4. Tỷ lệ hoàn thành Bài Test Chẩn Đoán',
       valueDisplay: `${testPct}%`,
       targetDisplay: '≥ 70%',
       status: testPct < 60 ? 'red' : testPct < 70 ? 'yellow' : 'green',
-      diagnosis: 'Ma sát làm bài cao (test quá dài) hoặc gửi link Zalo quá chậm (>2 giờ) khiến khách nguội.',
+      diagnosis: 'Bài test quá dài/khó mở trên điện thoại Zalo hoặc phản hồi hướng dẫn chậm khiến phụ huynh/học sinh bỏ dở.',
       prescription:
-        'Rút gọn bài test còn 25–30 phút; phản hồi gửi link trong <15 phút + nhắn nhắc lịch sự sau 24 giờ.',
+        'Rút gọn bản Test công khai xuống 10–15 phút chạy mượt trên điện thoại, trả link nhanh trong <15 phút và nhắc nhẹ lịch sự sau 24 giờ.',
       priority: 4,
     },
     {
       id: 'c5_show',
-      label: '5. Tỷ lệ Vào Phòng Meet (Show-Up)',
+      label: '5. Tỷ lệ vào buổi tư vấn lộ trình (Google Meet)',
       valueDisplay: `${showPct}%`,
       targetDisplay: '≥ 80%',
       status: showPct < 70 ? 'red' : showPct < 80 ? 'yellow' : 'green',
-      diagnosis: 'Phụ huynh ngại bị ép chốt sale hoặc quên lịch Meet.',
+      diagnosis: 'Phụ huynh ngại bị chèo kéo bán khóa học hoặc quên lịch hẹn.',
       prescription:
-        'Nhắn rõ "chiếu 25p trả hồ sơ có 2 phát hiện bất ngờ, tuyệt đối không ép đăng ký"; gửi nhắc trước 1 giờ kèm ảnh mờ bảng điểm test.',
+        'Gửi trước ảnh mờ Hồ sơ Chẩn đoán kèm câu nói rõ: "Em chiếu 25 phút phân tích điểm hổng + lộ trình cho con, phụ huynh tham khảo thoải mái không ép đăng ký".',
       priority: 5,
     },
     {
       id: 'c6_close',
-      label: '6. Tỷ lệ Chốt Đơn Meet (Close Rate)',
+      label: '6. Tỷ lệ đăng ký sau tư vấn (Close Rate)',
       valueDisplay: `${closePct}%`,
       targetDisplay: '≥ 35%',
       status: closePct < 25 ? 'red' : closePct < 35 ? 'yellow' : 'green',
-      diagnosis: 'Thiếu Mini-Demo 5p Đọc Trọn Mạch, báo giá 300k trước khi demo LMS & Anchor 600k, hoặc quên thang Downsell.',
+      diagnosis: 'Báo học phí trước khi cho phụ huynh thấy tận mắt Web LMS & mẫu Báo cáo Phụ huynh, hoặc chưa đưa phương án Nhóm 250k / Hybrid 1,19tr cho ngân sách vừa.',
       prescription:
-        'Ghi âm tự nghe lại 2 buổi Meet gần nhất; luyện lại 3 đoạn: Mini-Demo 5p, Anchor 600k→300k, và Downsell Nhóm 250k / Chia kỳ.',
+        'Luôn demo trực tiếp Web LMS + mở mẫu parent-report.html thật trên màn hình trước khi chiếu bảng giá 1 trang; gửi thêm video 8–10p giới thiệu cách dạy trước buổi Meet.',
       priority: 6,
     },
   ];
@@ -269,8 +412,8 @@ export function runConstraintDiagnostics(week: WeeklyFunnelRow | undefined): {
 }
 
 /**
- * Composite Ascend Competitive Score (0 - 1000+):
- * 40% Normalized Earned Revenue + 30% Leverage (VND/hr) + 30% System Health
+ * Điểm Hệ Thống (0 - 1000+):
+ * 40% Doanh thu thực dạy + 30% Giá trị/giờ dạy + 30% Sức khỏe hệ thống
  */
 export function computeSeasonScore(params: {
   earnedRevenueMonthlyVnd: number;
@@ -285,11 +428,8 @@ export function computeSeasonScore(params: {
   healthComponent: number;
   arenaRank: 'Bronze' | 'Iron' | 'Silver' | 'Gold' | 'Amethyst';
 } {
-  // Normalize 100M VND/month => 1000 raw, capped softly around 1200
   const revRaw = Math.min(1200, (params.earnedRevenueMonthlyVnd / 100_000_000) * 1000);
-  // Normalize 500k VND/hour => 1000 raw
   const levRaw = Math.min(1200, (params.effectiveHourlyRateVnd / 500_000) * 1000);
-  // Health: OTG (600/wk = 500) + LMS Green (100% = 350) + Streak (30d = 150)
   const otgPart = Math.min(500, (params.weeklyOtgAvg / 600) * 500);
   const lmsPart = (Math.min(100, params.lmsGreenPct) / 100) * 350;
   const streakPart = Math.min(150, (params.streakDays / 30) * 150);
@@ -324,7 +464,6 @@ export function computeFinanceSummary(rows: MonthlyFinanceRow[]) {
     latest && latest.newStudents > 0
       ? Math.round(latest.marketingAndAffiliateCostVnd / latest.newStudents)
       : 0;
-  // Avg 3tr/mo * 95% gross margin * avgRetentionMonths
   const ltgp = latest ? Math.round(3_000_000 * 0.95 * latest.avgRetentionMonths) : 15_675_000;
   const ltgpCacRatio = cac > 0 ? Number((ltgp / cac).toFixed(1)) : Infinity;
   const badChurnPct =

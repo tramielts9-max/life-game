@@ -1,19 +1,19 @@
 {
-  "preset_id": "tram_ielts_system_builder_v1",
-  "preset_name": "Trạm IELTS — System Builder Edition",
+  "preset_id": "tram_ielts_product_system_v2",
+  "preset_name": "Trạm IELTS — Hệ Thống Sản Phẩm & Tự Vận Hành v2",
   "editable": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "starting_profile": {
     "display_name": "Phúc Đinh (Trạm IELTS)",
-    "main_discipline": "System Builder — IELTS Education",
+    "main_discipline": "Xây Hệ Thống Giáo Dục IELTS (Product-First)",
     "sub_disciplines": [
-      "EdTech & LMS Engineering",
-      "Direct Response Marketing (Hormozi)",
-      "Physical Conditioning (Support)"
+      "Web LMS & Báo Cáo Phụ Huynh (ielts-test12-main)",
+      "Dây Chuyền Video AI (TramIELTS_AutoEdit)",
+      "Truyền Miệng & Kênh Tin Cậy VN (Zalo / FB / TikTok)"
     ],
     "current_tier": 1,
     "current_sub_stage": 4,
-    "current_stage_label": "Tier 1 — Peak (Đỉnh phong)",
+    "current_stage_label": "Cấp 1 — Sẵn sàng bứt phá sang Cấp 2",
     "baseline_metrics": {
       "earned_revenue_monthly_vnd": 20000000,
       "active_students": 8,
@@ -35,179 +35,276 @@
       "execution": 18,
       "focus": 16,
       "agility": 14,
-      "unspent_points": 0
+      "unspent_points": 3
     }
   },
   "tiers": [
     {
       "tier": 1,
       "code": "TIER_1",
-      "name": "Solo Operator",
-      "subtitle": "Vận hành đơn lẻ & Đóng gói bệ phóng",
-      "hormozi_level_map": "Cấp 1 → Chạm ngưỡng Cấp 2",
-      "target_earned_revenue_vnd": 20000000,
-      "target_active_students": 8,
+      "name": "Chuẩn Hóa Sản Phẩm & Báo Cáo Phụ Huynh",
+      "subtitle": "Biến Web LMS + Báo cáo phụ huynh thành vũ khí tạo niềm tin & truyền miệng số 1",
+      "hormozi_level_map": "Chặng 1 (20tr → 30tr/tháng · Sản phẩm làm gốc)",
+      "target_earned_revenue_vnd": 28000000,
+      "target_active_students": 10,
       "xp_steps": [300, 450, 600, 750],
       "slots_unlocked": { "active": 4, "passive": 1, "support": 1 },
       "unlocked_features": [
-        "daily_open_to_goal_basic",
-        "proof_vault_case_studies",
-        "sunday_traffic_light_report",
-        "warm_outreach_engine",
-        "landing_page_funnel_setup"
+        "daily_100_balanced",
+        "web_lms_parent_report_v1",
+        "autoedit_video_starter",
+        "warm_referral_system",
+        "proof_vault_clean"
       ],
       "locked_features": [
-        "cold_sniper_15_groups",
-        "money_model_phase_2_hybrid",
-        "affiliates_30_hitlist",
-        "step_lock_guarantee_phase_2",
-        "paid_ads_facebook",
-        "hiring_3d_assistant"
+        "public_diagnostic_funnel",
+        "hybrid_lms_package",
+        "partner_referral_network",
+        "paid_ads_from_winning_videos",
+        "hiring_assistant_ta"
       ],
       "breakthrough_to_next": {
-        "title": "Đột phá Tier 1 → Tier 2: Tự Lập Khỏi Nguồn Quen & Xây Phễu 0đ",
-        "sprint_reference": "Chặng 1 (Ngày 1 → Ngày 14)",
+        "title": "Lên Cấp 2: Khóa Chặt Trải Nghiệm Phụ Huynh & Bật Dây Chuyền Video Tự Động",
+        "sprint_reference": "Chặng 1 (Ngày 1 → Ngày 21)",
         "required_earned_revenue_vnd": 28000000,
         "required_materials": [
-          { "id": "bt1_1", "label": "Hoàn thành Kho 6+ ảnh Proof sạch đã che TRF/Candidate ID + 5 hồ sơ Case Study 3 dòng (Ch 1)", "done": false, "editable": true },
-          { "id": "bt1_2", "label": "Chốt Bảng Trình Bày Offer 1 Trang mốc 300k/250k + Đặt tên Cơ chế Độc quyền Step-Lock LMS & Đọc Trọn Mạch (Ch 2)", "done": false, "editable": true },
-          { "id": "bt1_3", "label": "Đóng gói đủ 3 Quà tặng PDF 0đ COGS + Thẻ Đặc Quyền 600k trên Canva (Ch 3)", "done": false, "editable": true },
-          { "id": "bt1_4", "label": "Deploy Landing Page 8 Block lên Vercel/GitHub + Form Lọc 8 Câu + Bài Test Reading 10 Phút 0 AI (Ch 5)", "done": false, "editable": true },
-          { "id": "bt1_5", "label": "Thiết lập Fanpage Trạm IELTS + FB Chuyên Môn tách biệt FB cá nhân + Bio TikTok/YT/Threads (Ch 8)", "done": false, "editable": true },
-          { "id": "bt1_6", "label": "Gửi Báo cáo Đèn Giao Thông Chủ Nhật cho 100% học viên hiện tại ít nhất 2 tuần liên tiếp (Ch 11)", "done": false, "editable": true },
-          { "id": "bt1_7", "label": "Quét sạch 5 Mỏ Tệp Ấm (Group Zalo 389, 10 cựu HS, 50 tin nhắn 9 chữ, Bộ Kit 3 Món cho mẹ) (Ch 7)", "done": false, "editable": true },
-          { "id": "bt1_8", "label": "Đăng 3 bài Facebook + Quay & đăng 3 Video đầu tiên (trả xong 'thuế ngại camera') (Ch 9)", "done": false, "editable": true }
+          {
+            "id": "bt1_1",
+            "label": "[Web LMS — Ưu tiên #1] Hoàn thiện luồng Báo cáo Phụ huynh 1 chạm trên admin.html + kiểm tra parent-report.html mở mượt trên điện thoại trong Zalo",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_2",
+            "label": "[Web LMS — Ưu tiên #2] Gửi link Báo cáo Lộ trình kiểu Grab qua Zalo cho 100% phụ huynh hiện tại ít nhất 2 tuần liên tiếp và ghi nhận phản hồi thật",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_3",
+            "label": "[Web LMS — Ưu tiên #3] Thêm checklist 'Bài cần làm trước buổi học tới' ngay đầu trang học viên + cảnh báo học viên chưa làm bài trước 24h trong admin.html",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_4",
+            "label": "[Bằng chứng thật] Làm sạch 6+ ảnh bảng điểm thật (che Candidate/TRF ID) + viết hồ sơ 3 dòng cho 5 học viên tiêu biểu (Gia Phúc 7.0/8.5R, Nhật Huy 8.5R...)",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_5",
+            "label": "[Video AI — AutoEdit] Cố định góc quay + chạy trơn tru TramIELTS_AutoEdit xuất bản 5 video ngắn đầu tiên quay chính màn hình Web LMS & cách học thật",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_6",
+            "label": "[Kênh tin cậy VN] Tách gọn Trang Facebook chuyên môn (cho phụ huynh Gen X/Y) + kênh TikTok/YouTube Shorts (cho HS/SV Gen Z), bio trỏ về 1 đầu mối Zalo",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt1_7",
+            "label": "[Truyền miệng văn minh] Kích hoạt tệp ấm sẵn có (Nhóm Zalo 389, 10 học viên cũ, phụ huynh đang hài lòng) bằng kết quả thật — tuyệt đối KHÔNG spam người lạ",
+            "done": false,
+            "editable": true
+          }
         ],
         "skill_trial": {
-          "title": "Thử thách Xung Kích Khiếu Bích (Kỹ năng thật, không RNG)",
-          "condition": "Chốt thành công ít nhất 3 học viên mới ĐỘC LẬP (không qua mẹ giới thiệu) bằng quy trình Test Chẩn Đoán → Google Meet 30p (300k/250k) + chạy đủ 48 Giờ Vàng Onboarding."
+          "title": "Thử thách thực tế lên Cấp 2",
+          "condition": "Duy trì ≥ 85% học viên hoàn thành bài đúng hạn + 100% phụ huynh nhận báo cáo lộ trình đều đặn 2 tuần + có ít nhất 2 học viên mới đến từ Truyền miệng hoặc khách tự nhắn sau khi xem Video/Bài viết."
         }
       }
     },
     {
       "tier": 2,
       "code": "TIER_2",
-      "name": "0đ Machine Builder",
-      "subtitle": "Cỗ máy Kéo khách 0 đồng & Dòng tiền 30 ngày",
-      "hormozi_level_map": "Cấp 2 (20tr → 45tr/tháng)",
+      "name": "Cỗ Máy Inbound & Phễu Web Tự Động",
+      "subtitle": "Khách tự xem Video → tự làm Test Chẩn Đoán trên Web → tự nhắn Zalo đặt lịch",
+      "hormozi_level_map": "Chặng 2 (28tr → 45tr/tháng · Tự động hóa phễu)",
       "target_earned_revenue_vnd": 45000000,
       "target_active_students": 15,
       "xp_steps": [11340, 13230, 15120, 17010],
       "requires_weekly_insight_per_step": true,
       "slots_unlocked": { "active": 5, "passive": 2, "support": 2 },
       "unlocked_features": [
-        "open_to_goal_100pts_full",
-        "cold_sniper_15_groups",
-        "video_batch_120m_pipeline",
-        "money_model_phase_2_hybrid",
-        "anchor_600k_and_upsell_12w",
-        "monday_6_constraint_diagnostic",
-        "test_log_more_better_new"
+        "public_diagnostic_funnel",
+        "autoedit_v2_low_touch",
+        "hybrid_lms_package",
+        "monday_constraint_radar",
+        "ab_test_weekly_log"
       ],
       "locked_features": [
-        "affiliates_30_hitlist",
-        "step_lock_guarantee_phase_2",
-        "paid_ads_facebook",
-        "hiring_3d_assistant"
+        "partner_referral_network",
+        "waitlist_price_upgrade",
+        "paid_ads_from_winning_videos",
+        "hiring_assistant_ta"
       ],
       "breakthrough_to_next": {
-        "title": "Đột phá Tier 2 → Tier 3: Hệ Thống Ổn Định & Tăng Gấp Đôi Doanh Thu",
-        "sprint_reference": "Chặng 2 (Ngày 15 → Ngày 45)",
+        "title": "Lên Cấp 3: Đạt 45tr/Tháng Với Phễu Web + Video Chạy Đều Không Cần Săn Khách",
+        "sprint_reference": "Chặng 2 (Ngày 22 → Ngày 60)",
         "required_earned_revenue_vnd": 45000000,
         "required_materials": [
-          { "id": "bt2_1", "label": "Đạt ≥ 550 điểm Open To Goal/tuần trong 4 tuần liên tiếp (không bỏ trống 2 ngày liên tiếp) (Ch 11)", "done": false, "editable": true },
-          { "id": "bt2_2", "label": "Hoàn thành cột mốc ≥ 10 Video ngắn + 1 Video Dài YouTube 10–12p 'Chốt Niềm Tin' gửi trước Meet (Ch 8–9)", "done": false, "editable": true },
-          { "id": "bt2_3", "label": "Tiếp cận ≥ 200 phụ huynh/SV bằng Cold Sniper (Bình luận 3 Lớp + DM) trong 15 hội nhóm (Ch 10)", "done": false, "editable": true },
-          { "id": "bt2_4", "label": "Bật đầy đủ Money Model Giai đoạn 2: Anchor 600k + Chặng 12 tuần (6,8tr/5,6tr) + Gói Hybrid LMS (1,19tr/4w) + Q&A tối CN (Ch 4)", "done": false, "editable": true },
-          { "id": "bt2_5", "label": "Thiết lập Tài khoản Dự trữ Học phí Chưa Dạy (Unearned Cash Vault) tách bạch 100% với Earned Revenue (Ch 12)", "done": false, "editable": true },
-          { "id": "bt2_6", "label": "Ghi chép ít nhất 4 vòng A/B Test hàng tuần vào Nhật ký Test Log (1 biến số/tuần) (Ch 12)", "done": false, "editable": true }
+          {
+            "id": "bt2_1",
+            "label": "[Web LMS — Phễu tự động] Mở bài Test Chẩn Đoán Nhanh 10–15 phút công khai (từ diagnostic/) → tự chấm & xuất trang Hồ sơ Lộ trình mẫu (giống parent-report.html) + nút nhắn Zalo",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt2_2",
+            "label": "[Web LMS — Độ bền] Nâng tốc độ web (Vite minify file lớn như calendar-system.js 147KB) + rà soát đồng bộ Firebase/GAS không lệch dữ liệu + script check lỗi 923 file JSON tự động",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt2_3",
+            "label": "[Web LMS — AI Báo cáo] Tích hợp AI tự nháp 2–3 dòng nhận xét phụ huynh từ lỗi sai tuần đó (bạn chỉ duyệt 5 giây rồi bấm gửi)",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt2_4",
+            "label": "[Video AI — AutoEdit v2] Nâng TramIELTS_AutoEdit giảm tối đa bước thủ công CapCut + tự sinh 3 gợi ý Hook/Caption/CTA; đạt mốc ≥ 20 video ngắn + 1 video YouTube 8–10p giới thiệu cách dạy gửi trước mọi buổi tư vấn",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt2_5",
+            "label": "[Cấu trúc gói & Tiền] Mở đủ 3 tầng gói (1-1 300k · Nhóm 2–4 bạn 250k · Tự học Hybrid LMS 1,19tr/4w) + tách riêng 100% Quỹ Học Phí Chưa Dạy",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt2_6",
+            "label": "[Đo lường] Hoàn thành 4 phiên Chẩn Đoán sáng Thứ Hai liên tiếp & ghi lại 4 vòng thử nghiệm (mỗi tuần chỉ tối ưu đúng 1 điểm nghẽn)",
+            "done": false,
+            "editable": true
+          }
         ],
         "skill_trial": {
-          "title": "Thử thách Xung Kích Khiếu Bích Tier 2 → 3",
-          "condition": "Đạt Doanh thu thực dạy ≥ 45tr/tháng (≥ 14 HV + 2–3 Hybrid) + Tỷ lệ chốt Google Meet ≥ 35% (trên ≥ 12 buổi) + Tỷ lệ học viên Cờ Xanh LMS ≥ 85%."
+          "title": "Thử thách thực tế lên Cấp 3",
+          "condition": "Đạt doanh thu thực dạy ≥ 45tr/tháng (≥ 14 HV + 2–3 Hybrid) · Tỷ lệ chốt tư vấn khách từ Video/Test/Truyền miệng ≥ 35% · Học viên đạt Cờ Xanh LMS ≥ 85%."
         }
       }
     },
     {
       "tier": 3,
       "code": "TIER_3",
-      "name": "Leverage & Referral Engine",
-      "subtitle": "Đòn bẩy Đối tác, Giới thiệu & Tối ưu Biên Lợi Nhuận",
-      "hormozi_level_map": "Cấp 2 + Cấp 4 (45tr → 65tr+/tháng)",
+      "name": "Hệ Sinh Thái Truyền Miệng & Đòn Bẩy Nhóm",
+      "subtitle": "Học viên cũ giới thiệu học viên mới > số người nghỉ · Chuyển dần sang nhóm nhỏ giảm giờ dạy",
+      "hormozi_level_map": "Chặng 3 (45tr → 65tr+/tháng · Đòn bẩy thời gian)",
       "target_earned_revenue_vnd": 65000000,
       "target_active_students": 22,
       "xp_steps": [16200, 18900, 21600, 24300],
+      "requires_weekly_insight_per_step": true,
       "slots_unlocked": { "active": 6, "passive": 3, "support": 2 },
       "unlocked_features": [
-        "affiliates_30_hitlist",
-        "referral_14d_campaign",
-        "step_lock_guarantee_phase_2",
-        "waitlist_and_price_test_350k",
-        "group_conversion_ratio_tracker",
-        "hiring_3d_assistant_unlock_prep"
+        "partner_referral_network",
+        "waitlist_price_upgrade",
+        "group_leverage_mode",
+        "assistant_sop_prep"
       ],
       "locked_features": [
-        "paid_ads_facebook",
+        "paid_ads_from_winning_videos",
         "multi_system_expansion"
       ],
       "breakthrough_to_next": {
-        "title": "Đột phá Tier 3 → Tier 4: Chạm Cứng 60Tr+ & Giải Phóng Thời Gian",
-        "sprint_reference": "Chặng 3 & 4 (Ngày 46 → Ngày 100)",
+        "title": "Lên Cấp 4: Chạm Cứng 60tr+/Tháng & Bắt Đầu Giải Phóng Giờ Dạy",
+        "sprint_reference": "Chặng 3 (Ngày 61 → Ngày 100)",
         "required_earned_revenue_vnd": 60000000,
         "required_materials": [
-          { "id": "bt3_1", "label": "Khai hỏa Hit List 30 Đối tác Affiliates (12 GV Toán/Văn/Lý/Hóa + 8 Du học + 5 CLB SV) → Kích hoạt ≥ 3–5 Đối tác chạy Launch Whisper-Tease-Shout (Ch 10)", "done": false, "editable": true },
-          { "id": "bt3_2", "label": "Tổ chức thành công 1 Workshop Online 60p với CLB SV hoặc Văn phòng Du học (Ch 10–11)", "done": false, "editable": true },
-          { "id": "bt3_3", "label": "Chạy xong Chiến dịch Giới thiệu 14 ngày 'Đôi Bạn Cùng Tiến' + Quét lại 50–80 lead cũ bằng Tin nhắn 9 chữ (Ch 7–11)", "done": false, "editable": true },
-          { "id": "bt3_4", "label": "Bật Cam kết Bảo hành Step-Lock Pha 2 & Đẩy tỷ trọng Nhóm 2–4 bạn lên ≥ 40% số slot Giờ Vàng (Ch 3–4)", "done": false, "editable": true },
-          { "id": "bt3_5", "label": "Hoàn thành ≥ 30–50 Video/Bài viết + Sở hữu ≥ 3 Video Organic thắng đậm + Kho ≥ 15 Case Study điểm cao mới (Ch 11–12)", "done": false, "editable": true },
-          { "id": "bt3_6", "label": "Chạm lấp đầy 75–85% Giờ Vàng (18h–22h) → Bật Waitlist & Test nâng giá 1-1 mới lên 350k/ca (giữ 300k cho HV cũ) (Ch 11)", "done": false, "editable": true }
+          {
+            "id": "bt3_1",
+            "label": "[Truyền miệng hệ thống] Gắn cơ chế giới thiệu 'Đôi bạn cùng tiến' ngay sau mốc phụ huynh hài lòng với báo cáo tiến độ → đạt ≥ 15% học viên mới từ giới thiệu",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt3_2",
+            "label": "[Đối tác cùng tệp] Kết nối 3–5 đối tác không cạnh tranh (GV Toán/Văn/Lý/Hóa cấp 2–3, tư vấn du học, CLB sinh viên) để chia sẻ bài Test Chẩn Đoán miễn phí",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt3_3",
+            "label": "[Kho tài sản nội dung] Cán mốc ≥ 40 video ngắn đã đăng (có ≥ 3 video organic mang về nhiều lượt test nhất) + Kho ≥ 15 Case Study điểm thật",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt3_4",
+            "label": "[Đòn bẩy lịch dạy] Đẩy tỷ trọng lớp Nhóm 2–4 bạn lên ≥ 40% khung giờ tối (18h–22h) → khi kín 80% lịch thì mở danh sách chờ & thử mức 350k/ca cho học viên 1-1 mới",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt3_5",
+            "label": "[Tài liệu bàn giao] Đóng gói quy trình vận hành (SOP) cho Trợ lý/Trợ giảng để chuẩn bị giao bớt khâu chấm bài, nhắc lịch & đăng video",
+            "done": false,
+            "editable": true
+          }
         ],
         "skill_trial": {
-          "title": "Thử thách Xung Kích Khiếu Bích Tier 3 → 4",
-          "condition": "Doanh thu thực dạy bền vững ≥ 60tr/tháng trong 2 tháng liên tiếp + Referral Rate ≥ 15% (vượt Bad Churn < 5%) + Hoàn thành tài liệu 3D để tuyển Nhân sự #1 (Trợ lý Part-time 3–4tr/tháng)."
+          "title": "Thử thách thực tế lên Cấp 4",
+          "condition": "Doanh thu thực dạy bền vững ≥ 60tr/tháng trong 2 tháng liên tiếp + Tỷ lệ học viên từ Truyền miệng ≥ 15% (vượt tỷ lệ nghỉ ngang < 5%) + Không vượt quá 4 ca dạy/ngày."
         }
       }
     },
     {
       "tier": 4,
       "code": "TIER_4",
-      "name": "Paid Scale & Team",
-      "subtitle": "Quảng cáo Tự Tài Trợ (CFA) & Nhân bản Đội ngũ 3D",
-      "hormozi_level_map": "Cấp 3 + Cấp 5 (65tr → 120tr+/tháng)",
+      "name": "Khuếch Đại Bằng Quảng Cáo Thắng & Đội Ngũ Nhỏ",
+      "subtitle": "Chỉ chạy quảng cáo trên video organic đã chứng minh ra khách + có trợ lý/trợ giảng gánh vận hành",
+      "hormozi_level_map": "Chặng 4 (65tr → 120tr+/tháng · Nhân bản hệ thống)",
       "target_earned_revenue_vnd": 120000000,
       "target_active_students": 40,
       "xp_steps": [49000, 61000, 73000, 85000],
       "slots_unlocked": { "active": 7, "passive": 4, "support": 3 },
       "unlocked_features": [
-        "paid_ads_facebook",
-        "hiring_3d_assistant",
-        "hiring_3d_ta_teacher",
-        "agency_vetting_6_criteria"
+        "paid_ads_from_winning_videos",
+        "hiring_assistant_ta"
       ],
       "locked_features": [
         "multi_system_expansion"
       ],
       "breakthrough_to_next": {
-        "title": "Đột phá Tier 4 → Tier 5: Tài Sản Tự Vận Hành (120Tr+/Tháng)",
-        "sprint_reference": "Giai đoạn 2 (Tháng 4 → Tháng 9)",
+        "title": "Lên Cấp 5: Hệ Thống Tự Vận Hành 120tr+/Tháng",
+        "sprint_reference": "Giai đoạn Mở rộng (Tháng 4 → Tháng 9)",
         "required_earned_revenue_vnd": 120000000,
         "required_materials": [
-          { "id": "bt4_1", "label": "Tuyển & đào tạo thành công Nhân sự #1 (Trợ lý Điều phối & Marketing 3–4tr/tháng) bằng quy trình 3D, giải phóng 18–20h/tuần (Ch 12)", "done": false, "editable": true },
-          { "id": "bt4_2", "label": "Cài Meta Pixel + Chạy Test 3 mẫu FB Ads từ 3 Video Organic thắng đậm (150k–200k/ngày) đạt CAC ≤ 1.5tr & LTGP:CAC ≥ 10:1 (Ch 12)", "done": false, "editable": true },
-          { "id": "bt4_3", "label": "Đào tạo Trợ giảng / Giáo viên #1 gánh các lớp Nhóm nền tảng giữ tỷ lệ Cờ Xanh ≥ 85%", "done": false, "editable": true }
+          {
+            "id": "bt4_1",
+            "label": "[Đội ngũ #1] Tuyển & đào tạo 1 Trợ lý điều phối (nhắc bài, duyệt gửi báo cáo phụ huynh, đăng video từ AutoEdit) giúp giải phóng 15–20 giờ/tuần",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt4_2",
+            "label": "[Khuếch đại an toàn] Chạy thử ngân sách nhỏ (150k–200k/ngày) chỉ cho 3 video organic đã ra khách tốt nhất dẫn thẳng về Bài Test Chẩn Đoán trên Web LMS",
+            "done": false,
+            "editable": true
+          },
+          {
+            "id": "bt4_3",
+            "label": "[Đội ngũ #2] Đào tạo 1 Trợ giảng/Giáo viên đứng các lớp nhóm nền tảng theo chuẩn Web LMS, giữ nguyên tỷ lệ học viên Cờ Xanh ≥ 85%",
+            "done": false,
+            "editable": true
+          }
         ],
         "skill_trial": {
-          "title": "Thử thách Xung Kích Khiếu Bích Tier 4 → 5",
-          "condition": "Hệ thống tự vận hành tạo doanh thu ≥ 120tr/tháng trong khi bạn trực tiếp đứng lớp ≤ 12h/tuần."
+          "title": "Thử thách thực tế lên Cấp 5",
+          "condition": "Hệ thống duy trì doanh thu thực dạy ≥ 120tr/tháng trong khi bạn trực tiếp đứng lớp ≤ 12 giờ/tuần."
         }
       }
     },
     {
       "tier": 5,
       "code": "TIER_5",
-      "name": "Multi-System Ecosystem",
-      "subtitle": "Nhân bản Hệ thống sang Sản phẩm & Ngách mới",
-      "hormozi_level_map": "Cấp 6 – 7 (150tr+/tháng)",
+      "name": "Nền Tảng EdTech & Hệ Sinh Thái Đa Sản Phẩm",
+      "subtitle": "Đóng gói Web LMS & Tự động hóa thành tài sản nhân rộng độc lập khỏi giờ công cá nhân",
+      "hormozi_level_map": "Chặng 5 (150tr+/tháng · Tự do hệ thống)",
       "target_earned_revenue_vnd": 200000000,
       "target_active_students": 80,
       "xp_steps": [220000, 290000, 360000, 430000],
@@ -215,15 +312,20 @@
       "unlocked_features": ["all_systems_unlocked", "multi_system_expansion"],
       "locked_features": [],
       "breakthrough_to_next": {
-        "title": "Tùy chỉnh bởi người chơi (Custom Endgame)",
-        "sprint_reference": "Tầm nhìn dài hạn",
+        "title": "Tầm nhìn dài hạn (Tự tùy chỉnh)",
+        "sprint_reference": "Mở rộng dài hạn",
         "required_earned_revenue_vnd": 300000000,
         "required_materials": [
-          { "id": "bt5_1", "label": "Đóng gói Step-Lock LMS thành SaaS / Nền tảng EdTech hoặc mở rộng sang ngách kỹ năng thứ 2", "done": false, "editable": true }
+          {
+            "id": "bt5_1",
+            "label": "Đóng gói nền tảng Trạm IELTS LMS + Cổng Phụ Huynh thành sản phẩm cho các giáo viên/trung tâm khác thuê hoặc mở rộng sang phân khúc tự học quy mô lớn",
+            "done": false,
+            "editable": true
+          }
         ],
         "skill_trial": {
-          "title": "Endgame Mastery",
-          "condition": "Tự định nghĩa mục tiêu tự do tài chính & hệ sinh thái của riêng bạn."
+          "title": "Làm chủ hệ thống",
+          "condition": "Tự định nghĩa mục tiêu tự do thời gian & quy mô sản phẩm của riêng bạn."
         }
       }
     }
@@ -231,141 +333,155 @@
   "loadout_modules": [
     {
       "id": "mod_core_steplock",
-      "name": "Step-Lock Delivery & Retention",
+      "name": "Chất Lượng Dạy & Báo Cáo Phụ Huynh (Lõi)",
       "role": "Core",
       "slot_type": "core",
       "is_core_pillar": true,
       "unlock_tier": 1,
-      "description": "Chất lượng đào tạo lõi, bám sát học sinh trên Web Step-Lock LMS và gửi Báo cáo Đèn Giao Thông tối Chủ nhật.",
+      "description": "Động cơ sống còn số 1: Học viên học đều trên Web LMS + Phụ huynh nhận Báo cáo Lộ trình kiểu Grab qua Zalo đúng hẹn để yên tâm và tự giới thiệu bạn bè.",
       "feed_cadence_hours": 168,
-      "feed_action": "Gửi 100% Báo cáo Chủ Nhật (Xanh/Vàng/Đỏ) & duy trì ≥85% học viên Cờ Xanh LMS",
-      "rescue_protocol": "Nhắn/gọi 5 phút xử lý toàn bộ học viên Cờ Vàng/Đỏ + hoàn thành 100% báo cáo tuần kế tiếp.",
+      "feed_action": "Gửi 100% link Báo cáo Phụ huynh (parent-report.html) tối CN & giữ ≥85% học viên đạt Cờ Xanh",
+      "rescue_protocol": "Liên hệ trực tiếp phụ huynh các em đang Cờ Vàng/Đỏ (5 phút/em) + gửi bù đầy đủ báo cáo tuần tới.",
       "mastery_xp_per_use": 120,
       "stars": 2,
       "satiety": 85
     },
     {
-      "id": "mod_warm_followup",
-      "name": "Warm Outreach & Follow-Up",
+      "id": "mod_product_builder",
+      "name": "Xây & Nâng Cấp Web LMS (ielts-test12-main)",
+      "role": "Defense",
+      "slot_type": "active",
+      "unlock_tier": 1,
+      "description": "Nâng cấp sản phẩm gốc theo hướng giảm việc tay chân khi dạy: Báo cáo phụ huynh 1 chạm, checklist bài tập rõ ràng, bài test chẩn đoán công khai và tối ưu tốc độ mobile.",
+      "feed_cadence_hours": 72,
+      "feed_action": "Hoàn thành 1 đầu việc nâng cấp thật cho Web LMS hoặc sửa triệt để 1 lỗi gây cấn cho học viên/phụ huynh",
+      "rescue_protocol": "Chọn đúng 1 hạng mục đang ưu tiên nhất ở phần 4 Hạ Tầng và xử lý dứt điểm trong 60 phút.",
+      "mastery_xp_per_use": 80,
+      "stars": 2,
+      "satiety": 80
+    },
+    {
+      "id": "mod_content_camera",
+      "name": "Dây Chuyền Video AI (TramIELTS_AutoEdit)",
       "role": "Offense",
       "slot_type": "active",
       "unlock_tier": 1,
-      "description": "Khai thác 5 mỏ tệp ấm (Zalo 389, Threads 2k, cựu HS, phụ huynh hiện tại) + Chuỗi Follow-up 7 ngày & Tin nhắn 9 chữ.",
+      "description": "Bạn tập trung chọn đúng nỗi đau + quay thô 1 lần; TramIELTS_AutoEdit lo cắt khoảng lặng, vẽ thẻ chữ PNG và zoom để ra video đều trên TikTok/Reels/Shorts.",
+      "feed_cadence_hours": 72,
+      "feed_action": "Quay + chạy AutoEdit xuất bản video mới (hoặc đăng bài phân tích thật kèm ảnh Web LMS) + trả lời 100% bình luận",
+      "rescue_protocol": "Quay nhanh 1 video 60s chia sẻ lỗi sai học viên vừa gặp trên Web LMS, chạy AutoEdit và đăng ngay.",
+      "mastery_xp_per_use": 70,
+      "stars": 1,
+      "satiety": 60
+    },
+    {
+      "id": "mod_warm_followup",
+      "name": "Truyền Miệng, Tệp Ấm & Chăm Sóc Zalo",
+      "role": "Offense",
+      "slot_type": "active",
+      "unlock_tier": 1,
+      "description": "Kênh chuyển đổi cao nhất tại VN (89% tin truyền miệng — Nielsen): chăm sóc tệp ấm Zalo 389, Threads 2k, học viên cũ và hỏi thăm khách đã chủ động quan tâm.",
       "feed_cadence_hours": 48,
-      "feed_action": "Hoàn thành block 20đ Warm/Follow-up (10–15 tin nhắn ấm/ngày)",
-      "rescue_protocol": "Gửi 15 Tin nhắn 9 chữ khơi lại danh sách cũ trong 1 buổi sáng.",
-      "mastery_xp_per_use": 40,
+      "feed_action": "Phản hồi nhanh khách nhắn Zalo (<15p), theo dõi lịch sự người đã làm Test, hoặc gửi cập nhật hay cho tệp ấm",
+      "rescue_protocol": "Gửi tin nhắn hỏi thăm tự nhiên cho 5 phụ huynh đang hài lòng / khách từng quan tâm gần đây.",
+      "mastery_xp_per_use": 50,
       "stars": 1,
       "satiety": 70
     },
     {
-      "id": "mod_content_camera",
-      "name": "Content & Camera Engine",
-      "role": "Offense",
-      "slot_type": "active",
-      "unlock_tier": 1,
-      "description": "Sản xuất nội dung đa kênh (FB Fanpage, TikTok/Reels, YouTube, Zalo) theo Ma trận 40 ý tưởng + Batch 120p chiều CN.",
-      "feed_cadence_hours": 72,
-      "feed_action": "Đăng bài/Video đúng 19h30 + Rep 100% bình luận (30đ/ngày)",
-      "rescue_protocol": "Quay nhanh 2 Video Cấp 1 (Chia đôi màn hình LMS) và xuất bản trong 48 giờ.",
-      "mastery_xp_per_use": 55,
-      "stars": 1,
-      "satiety": 55
-    },
-    {
       "id": "mod_meet_closing",
-      "name": "Dual-Track Meet Closing",
+      "name": "Tư Vấn Lộ Trình & Chốt Lớp (Google Meet 30p)",
       "role": "Offense",
       "slot_type": "active",
       "unlock_tier": 1,
-      "description": "Phễu kép 30 phút (Phụ huynh + Con): Khám bệnh → Mini-Demo 5p Đọc Trọn Mạch → Demo LMS → Money Model 300k/250k.",
+      "description": "Chiếu trực tiếp kết quả Test Chẩn Đoán + Bản đồ Lộ trình Web LMS + Báo cáo Phụ huynh mẫu để phụ huynh tự thấy giá trị thay vì chèo kéo.",
       "feed_cadence_hours": 168,
-      "feed_action": "Thực hiện ≥ 1 buổi Google Meet tư vấn hoặc tự nghe lại ghi âm 1 buổi cũ để rút kinh nghiệm",
-      "rescue_protocol": "Tập luyện lại 3 đoạn: Mini-Demo 5p + Anchor 600k→300k + 3 lời từ chối hay gặp nhất.",
+      "feed_action": "Thực hiện ≥ 1 buổi tư vấn lộ trình 30p hoặc nghe lại 1 buổi cũ để tối ưu phần demo Web LMS",
+      "rescue_protocol": "Rà lại bộ tài liệu chiếu khi tư vấn: Bảng giá 1 trang + 3 ảnh Case Study + link demo parent-report.html.",
       "mastery_xp_per_use": 90,
       "stars": 1,
       "satiety": 65
     },
     {
-      "id": "mod_calendar_shield",
-      "name": "3-Color Calendar Shield",
-      "role": "Defense",
+      "id": "mod_community_intent",
+      "name": "Hỗ Trợ Cộng Đồng Có Nhu Cầu (Không Spam DM)",
+      "role": "Intel",
       "slot_type": "active",
       "unlock_tier": 1,
-      "description": "Khóa cứng 09:00–10:30 Open To Goal (không cho ca dạy đè) & giữ trần Tải khiếu ≤ 4 ca dạy thực tế/ngày.",
+      "description": "Thay thế hoàn toàn Cold DM làm phiền: chỉ bình luận giải đáp có chiều sâu khi phụ huynh/HS chủ động đăng bài hỏi về IELTS trong hội nhóm — ai thấy hợp sẽ tự tìm tới bạn.",
+      "feed_cadence_hours": 72,
+      "feed_action": "Trả lời có tâm 2–3 câu hỏi thật của phụ huynh/HS trong group (KHÔNG tự ý nhắn tin mời chào người lạ)",
+      "rescue_protocol": "Tìm 2 bài phụ huynh đang băn khoăn về lộ trình IELTS cho con và viết câu trả lời phân tích rõ ràng, chân thành.",
+      "mastery_xp_per_use": 45,
+      "stars": 1,
+      "satiety": 70
+    },
+    {
+      "id": "mod_calendar_shield",
+      "name": "Bảo Vệ Lịch Làm Việc & Trần ≤ 4 Ca Dạy/Ngày",
+      "role": "Defense",
+      "slot_type": "passive",
+      "unlock_tier": 1,
+      "description": "Khóa khung giờ sáng xây hệ thống (không để ca dạy ăn mất) và giữ giới hạn ≤ 4 ca dạy/ngày để không kiệt sức khi vừa học Đại học vừa xây sản phẩm.",
       "feed_cadence_hours": 48,
-      "feed_action": "Bảo vệ thành công khung 09:00–10:30 & không vượt quá 4 ca dạy/ngày",
-      "rescue_protocol": "Sắp xếp lại lịch tuần trên Google Calendar, tách rạch ròi 3 màu Đỏ–Xanh Dương–Xanh Lá.",
+      "feed_action": "Giữ khung 09:00–10:30 cho hệ thống & không vượt quá 4 ca dạy trực tiếp/ngày",
+      "rescue_protocol": "Sắp xếp lại lịch tuần, gom học viên cùng trình độ sang lớp Nhóm 2–4 bạn để giảm số ca.",
       "mastery_xp_per_use": 35,
       "stars": 1,
       "satiety": 80
     },
     {
       "id": "mod_cashflow_vault",
-      "name": "Unearned Cash Vault",
+      "name": "Quỹ Tiền & Tách Học Phí Chưa Dạy",
       "role": "Defense",
       "slot_type": "passive",
       "unlock_tier": 1,
-      "description": "Tách tuyệt đối Cash Collected (tiền đóng chặng 12 tuần) khỏi Earned Revenue (tiền đã dạy xong).",
+      "description": "Tách rạch ròi Tiền Đã Dạy Xong (được phép tiêu) khỏi Quỹ Học Phí Phụ Huynh Đóng Trước (khóa lại, không tiêu nhầm).",
       "feed_cadence_hours": 168,
-      "feed_action": "Đối chiếu số dư Quỹ Học Phí Chưa Dạy mỗi tuần/tháng (Tab 2)",
-      "rescue_protocol": "Kiểm toán lại toàn bộ buổi đã dạy vs tiền đã thu và chuyển phần chưa dạy về ví dự trữ.",
+      "feed_action": "Đối chiếu số buổi đã dạy vs học phí thu trước mỗi tuần/tháng",
+      "rescue_protocol": "Rà lại toàn bộ số buổi còn lại của từng học viên và chuyển phần chưa dạy về quỹ dự trữ.",
       "mastery_xp_per_use": 50,
       "stars": 1,
       "satiety": 90
     },
     {
       "id": "mod_monday_diag",
-      "name": "Monday Constraint Radar",
+      "name": "Soi Điểm Nghẽn Sáng Thứ Hai (15 Phút)",
       "role": "Intel",
       "slot_type": "support",
       "unlock_tier": 1,
-      "description": "15 phút sáng Thứ Hai nhập 4 Tab Dashboard, chạy Cây Chẩn Đoán 6 Điểm Nghẽn và chọn đúng 1 biến số A/B Test.",
+      "description": "Mỗi sáng Thứ Hai nhập 6 chỉ số thực tế của tuần (Sản phẩm, Video, Khách tự nhắn, Test, Tư vấn, Chốt) để hệ thống tự chỉ ra ĐÚNG 1 khâu đang tắc nhất.",
       "feed_cadence_hours": 168,
-      "feed_action": "Hoàn thành phiên 15p sáng Thứ Hai (08:45–09:00) & ghi Test Log",
-      "rescue_protocol": "Nhập bù số liệu tuần bị lỡ và chốt 1 giả thuyết A/B Test mới ngay.",
+      "feed_action": "Hoàn thành phiên nhập số 15 phút sáng Thứ Hai & chốt 1 việc cải thiện tuần mới",
+      "rescue_protocol": "Nhập bù số liệu tuần vừa qua vào tab Đấu Hạng & Tài Chính để hệ thống chẩn đoán lại.",
       "mastery_xp_per_use": 70,
       "stars": 1,
       "satiety": 75
     },
     {
-      "id": "mod_cold_sniper",
-      "name": "Cold Sniper Outreach",
-      "role": "Offense",
-      "slot_type": "active",
-      "unlock_tier": 2,
-      "description": "Bắn tỉa 15 hội nhóm Phụ huynh/Cư dân/SV: 5 Bình luận 3 Lớp + 8–10 DM cá nhân hóa mỗi ngày.",
-      "feed_cadence_hours": 48,
-      "feed_action": "Hoàn thành block 30đ Cold Sniper trong ngày",
-      "rescue_protocol": "Viết 5 Bình luận 3 Lớp chất lượng cao vào đúng các bài phụ huynh hỏi lớp IELTS.",
-      "mastery_xp_per_use": 45,
-      "stars": 1,
-      "satiety": 100
-    },
-    {
       "id": "mod_affiliates_radar",
-      "name": "Affiliates & Competitor Intel",
+      "name": "Mạng Lưới Đối Tác Cùng Tệp (Mở ở Cấp 3)",
       "role": "Intel",
       "slot_type": "active",
       "unlock_tier": 3,
-      "description": "Quản lý Hit List 30 Đối tác (GV Toán/Văn, Du học, CLB SV) + theo dõi chỉ số đối thủ IELTS.",
+      "description": "Hợp tác chéo cùng giáo viên Toán/Văn/Lý/Hóa cấp 2–3, trung tâm du học và CLB sinh viên — tặng bài Test Chẩn Đoán Web LMS miễn phí cho học sinh của họ.",
       "feed_cadence_hours": 168,
-      "feed_action": "Chăm/mời ≥ 3 đối tác trong tuần + cập nhật 1 đối thủ trên Competitor Radar",
-      "rescue_protocol": "Gửi báo cáo hiệu quả / lời mời cà phê cho 3 đối tác tiềm năng nhất.",
+      "feed_action": "Trao đổi/chăm sóc 2–3 đối tác trong tuần",
+      "rescue_protocol": "Gửi kết quả học sinh do đối tác giới thiệu kèm lời cảm ơn và báo cáo tiến độ.",
       "mastery_xp_per_use": 65,
       "stars": 1,
       "satiety": 100
     },
     {
       "id": "mod_physical_recovery",
-      "name": "Physical Conditioning (Rèn Thân)",
+      "name": "Thể Lực & Phục Hồi (Chống Kiệt Sức)",
       "role": "Recovery",
       "slot_type": "passive",
       "unlock_tier": 1,
-      "description": "Trục ngang duy trì HP/Stamina: ngủ trước 23h, tập thể dục 3–4 buổi/tuần, nghỉ trọn sáng Chủ Nhật.",
+      "description": "Nền tảng sức bền để chạy đường dài: ngủ đủ giấc, tập thể dục 3–4 buổi/tuần, nghỉ trọn sáng Chủ Nhật (bật Chế độ Tạm nghỉ).",
       "feed_cadence_hours": 72,
-      "feed_action": "Hoàn thành 1 buổi tập (≥30p) hoặc chuỗi ngủ đúng giờ + nghỉ ngơi giữa ca",
-      "rescue_protocol": "Bật chế độ Bế Quan nửa ngày + 1 buổi tập nhẹ + ngủ đủ 8 tiếng.",
+      "feed_action": "Tập thể dục ≥ 30 phút hoặc duy trì chuỗi ngủ đúng giờ + nghỉ ngơi giữa các ca dạy",
+      "rescue_protocol": "Bật Chế độ Tạm nghỉ nửa ngày + đi vận động nhẹ + ngủ đủ 8 tiếng.",
       "mastery_xp_per_use": 40,
       "stars": 1,
       "satiety": 75
@@ -374,59 +490,63 @@
   "gear_equipment": [
     {
       "slot": "infrastructure_armor",
-      "name": "Web Step-Lock LMS & AI Backend",
+      "name": "Web LMS & Hệ Thống Báo Cáo Phụ Huynh (ielts-test12-main)",
       "rarity": "Rare",
       "enhance_level": 4,
-      "durability_pct": 85,
+      "durability_pct": 80,
       "socket": "azure_dragon",
       "upgrade_milestones": [
-        "Lv1: Kho đề + Video cơ bản",
-        "Lv4 (Hiện tại): Step-Lock quản lý từng bước + AI chấm nháp",
-        "Lv6: Tích hợp Test Reading 10p 0 AI tự động xuất điểm",
-        "Lv8: Tự động sinh bản nháp Báo cáo Đèn Giao Thông Chủ Nhật",
-        "Lv10: Cổng Phụ Huynh xem tiến độ realtime"
+        "[Đã có] 923 bài tập JSON 4 kỹ năng + AI trợ giảng + Refactor 3 đợt + parent-report.html (Bản đồ Grab) & ui-live-class-hub.js",
+        "[Ưu tiên #1 — Báo cáo Phụ huynh] Làm bảng Gửi Báo Cáo 1 Chạm trong admin.html: tự lọc HS Xanh/Vàng/Đỏ + sắp hết buổi → 1 bấm tạo tin nhắn tóm tắt + link parent-report.html riêng",
+        "[Ưu tiên #2 — Mobile Zalo & AI Nháp] Tối ưu parent-report.html mở siêu mượt trên điện thoại trong Zalo + thêm dòng AI tự nháp nhận xét từ lỗi sai tuần đó + nút PH xác nhận đã xem",
+        "[Ưu tiên #3 — Tự động giữ kỷ luật HS] Hiện checklist 'Bài cần làm trước buổi tới' ngay đầu index.html + báo đỏ tự động ai chưa làm bài trước 24h trong admin.html",
+        "[Ưu tiên #4 — Phễu đầu vào tự động] Mở Bài Test Chẩn Đoán 10–15p công khai (từ diagnostic/) → tự chấm & xuất trang Hồ sơ Lộ trình mẫu (giống parent-report.html) + nút nhắn Zalo",
+        "[Ưu tiên #5 — Độ bền & Tốc độ] Thêm build nén Vite (giảm tải calendar-system.js 147KB), chuẩn hóa đồng bộ Firebase/GAS không lệch dữ liệu + script check lỗi 923 file JSON tự động"
       ]
     },
     {
       "slot": "production_gloves",
-      "name": "Studio Quay Dựng & CapCut Master Template",
-      "rarity": "Common",
-      "enhance_level": 1,
-      "durability_pct": 60,
+      "name": "Dây Chuyền Video AI (TramIELTS_AutoEdit)",
+      "rarity": "Uncommon",
+      "enhance_level": 3,
+      "durability_pct": 70,
       "socket": "white_tiger",
       "upgrade_milestones": [
-        "Lv1 (Hiện tại): Laptop/điện thoại cơ bản",
-        "Lv3: Góc quay sạch + Ánh sáng mặt sáng + Mic thu âm rõ",
-        "Lv5: _MASTER_TEMPLATE_TRAM_IELTS trên CapCut PC (dựng 15p/clip)",
-        "Lv8: Quy trình quay 120p CN → 5–7 video + Trợ lý dựng"
+        "[Đã có] Python tool tự cắt khoảng lặng/từ đệm (timeline_trimmer.py), gọi Gemini vẽ thẻ chữ PNG (card_renderer.py), chèn zoom xen kẽ vào CapCut Free & tự backup",
+        "[Ưu tiên #1 — Setup 2 phút] Cố định góc quay + ánh sáng + mic để bật máy là quay ngay, không mất công chỉnh mỗi lần",
+        "[Ưu tiên #2 — Giảm thao tác tay] Tích hợp tự nhận diện giọng nói/phụ đề trực tiếp (Whisper/Gemini) để bỏ bước mở CapCut chạy Auto Captions rồi tắt thủ công",
+        "[Ưu tiên #3 — AI sinh Hook & CTA] Cho AutoEdit xuất kèm 3 phương án Hook 3 giây đầu + Caption + CTA dẫn về Bài Test Chẩn Đoán cho từng video",
+        "[Ưu tiên #4 — Vòng lặp đo lường] Ghi lại Top 3 video giữ chân tốt nhất & mang nhiều lượt làm Test nhất để nhân bản đúng công thức"
       ]
     },
     {
       "slot": "operations_boots",
-      "name": "Google Calendar 3 Màu + Zalo Templates + Master Tracker",
+      "name": "Bộ Công Cụ Zalo & Lịch Vận Hành (zalo-extension + zalo-pc-auditor)",
       "rarity": "Uncommon",
-      "enhance_level": 2,
+      "enhance_level": 3,
       "durability_pct": 75,
       "socket": "black_tortoise",
       "upgrade_milestones": [
-        "Lv2 (Hiện tại): Google Sheet theo dõi band điểm",
-        "Lv4: Khóa cứng 3 màu Calendar + 5 phím tắt Zalo (/welcome, /xanh, /vang, /do)",
-        "Lv6: Form lọc 8 câu tự phân loại Đèn Giao Thông",
-        "Lv9: CRM + Tự động nhắc mốc Retention 6 tháng"
+        "[Đã có] Chrome Extension đọc tin nhắn Zalo đẩy lịch/giao bài lên Cloud + app Soi Zalo PC bằng Gemini",
+        "[Ưu tiên #1 — Bảo vệ thời gian] Chia lịch 3 màu rõ ràng: Khung sáng xây hệ thống · Khung tối dạy ≤ 4 ca · Sáng CN nghỉ ngơi",
+        "[Ưu tiên #2 — Phím tắt Zalo] Lưu sẵn 5 mẫu trả lời nhanh: Chào HS mới · Gửi báo cáo Xanh/Vàng/Đỏ · Nhắc gia hạn học phí · Xin giới thiệu nhẹ nhàng",
+        "[Ưu tiên #3 — Tự động nhắc học phí] Nối cảnh báo còn ≤ 2 buổi từ Web LMS sang nhắc phụ huynh gia hạn đúng chu kỳ 4/12 tuần",
+        "[Ưu tiên #4 — Nâng cấp Zalo Business / OA] Khi vượt 15+ học viên, mở giới hạn hội thoại khách lạ và tự động hóa thông báo báo cáo tuần"
       ]
     },
     {
       "slot": "brand_accessory",
-      "name": "Landing Page 8 Block & Bức Tường Proof 10 Case Study",
+      "name": "Kênh Tin Cậy VN & Hồ Sơ Bằng Chứng (Facebook · TikTok · Case Study)",
       "rarity": "Common",
-      "enhance_level": 1,
-      "durability_pct": 45,
+      "enhance_level": 2,
+      "durability_pct": 55,
       "socket": "vermilion_bird",
       "upgrade_milestones": [
-        "Lv1 (Hiện tại): Google Sites cũ (đang bị lỗ rò niềm tin — Durability <50%!)",
-        "Lv4: Landing Page 8 Block mới trên Vercel/GitHub + 6 ảnh Proof sạch",
-        "Lv6: Video YouTube 10–12p Chốt Niềm Tin gửi trước 100% Meet",
-        "Lv9: Kho 20+ Case Study + Brand Trạm IELTS uy tín đầu ngách"
+        "[Đã có] 10 học viên đạt kết quả thật (Gia Phúc lớp 8 → 7.0/8.5R, Nhật Huy 8.5R...) + Group Zalo 389 + 2k Threads",
+        "[Ưu tiên #1 — Kho bằng chứng sạch] Che thông tin bảo mật cho 6+ bảng điểm thật + viết tóm tắt 3 dòng hành trình cho 5 Case Study mạnh nhất",
+        "[Ưu tiên #2 — Kênh kép đúng tệp VN] Trang Facebook chuyên môn cho phụ huynh Gen X/Y đối chiếu + kênh TikTok/Shorts cho học sinh/SV Gen Z",
+        "[Ưu tiên #3 — Video chốt niềm tin] Quay 1 video 8–10p 'Bên trong Trạm IELTS & Cách phụ huynh theo dõi lộ trình con' gửi trước mọi buổi tư vấn",
+        "[Ưu tiên #4 — Hệ thống truyền miệng] Biến mỗi học viên đạt điểm mục tiêu thành 1 câu chuyện thật + tặng ưu đãi 'Đôi bạn cùng tiến' cho phụ huynh giới thiệu"
       ]
     }
   ],
@@ -434,41 +554,65 @@
     "target_points": 100,
     "locked_window": "09:00 - 10:30 (T2 → T7)",
     "blocks": [
-      { "id": "otg_warm", "label": "Warm Outreach & Follow-Up Zalo (25p)", "detail": "10–15 người ấm + đẩy hết chuỗi FU 7 ngày", "points": 20, "feeds_module": "mod_warm_followup" },
-      { "id": "otg_cold", "label": "Cold Sniper 15 Hội Nhóm (30p)", "detail": "5 Bình luận 3 Lớp + 8–10 DM cá nhân hóa", "points": 30, "feeds_module": "mod_cold_sniper" },
-      { "id": "otg_content", "label": "Content / Video / Tương Tác (30p)", "detail": "Viết bài/dựng clip + tự bấm đăng 19h30 + rep 100% cmt", "points": 30, "feeds_module": "mod_content_camera" },
-      { "id": "otg_aff_cskh", "label": "Affiliates / CSKH Fast Win (15p)", "detail": "Nhắn 3–5 Đối tác Hit List HOẶC gửi 1 Fast Win cho PH cũ", "points": 20, "feeds_module": "mod_affiliates_radar" }
+      {
+        "id": "otg_product",
+        "label": "Nâng Cấp Sản Phẩm Web LMS / AutoEdit (30p)",
+        "detail": "Làm 1 bước cụ thể trong lộ trình Báo cáo Phụ huynh (ielts-test12-main) hoặc tối ưu TramIELTS_AutoEdit",
+        "points": 30,
+        "feeds_module": "mod_product_builder"
+      },
+      {
+        "id": "otg_content",
+        "label": "Sản Xuất Video & Nội Dung Tin Cậy (30p)",
+        "detail": "Chọn 1 nỗi đau thật → quay thô 60s → chạy TramIELTS_AutoEdit hoặc đăng bài Case Study/Demo Web LMS + rep 100% bình luận",
+        "points": 30,
+        "feeds_module": "mod_content_camera"
+      },
+      {
+        "id": "otg_warm",
+        "label": "Chăm Học Viên, Báo Cáo Phụ Huynh & Tệp Ấm Zalo (20p)",
+        "detail": "Kiểm tra bài tập HS, gửi cập nhật/báo cáo cho phụ huynh, trả lời nhanh khách chủ động nhắn & chăm tệp ấm (Zalo 389 / học viên cũ)",
+        "points": 25,
+        "feeds_module": "mod_warm_followup"
+      },
+      {
+        "id": "otg_community",
+        "label": "Hỗ Trợ Cộng Đồng Có Nhu Cầu — Không Spam DM (10p)",
+        "detail": "Chỉ trả lời 2–3 bài phụ huynh/HS đang chủ động hỏi về lộ trình IELTS trong group một cách có tâm (tuyệt đối không nhắn tin làm phiền người lạ)",
+        "points": 15,
+        "feeds_module": "mod_community_intent"
+      }
     ]
   },
   "weekly_day_themes": [
-    { "day": 1, "name": "Thứ Hai — Diagnostic & Test Log", "bonus_focus": "15p Soi bệnh 6 điểm nghẽn + Chốt 1 biến số A/B Test tuần", "xp_bonus_pct": 25 },
-    { "day": 2, "name": "Thứ Ba — Cold Sniper Day", "bonus_focus": "Đào sâu 15 hội nhóm Phụ huynh & Sinh viên", "xp_bonus_pct": 25 },
-    { "day": 3, "name": "Thứ Tư — Content & Proof Day", "bonus_focus": "Xuất bản Case Study thật & Demo Web LMS", "xp_bonus_pct": 25 },
-    { "day": 4, "name": "Thứ Năm — Warm & Pipeline Clean", "bonus_focus": "Tin nhắn 9 chữ & quét sạch chuỗi Follow-up 7 ngày", "xp_bonus_pct": 25 },
-    { "day": 5, "name": "Thứ Sáu — Meet Closing & Upsell", "bonus_focus": "Tập trung chuyển đổi Meet & BAMFAM Rollover 12 tuần", "xp_bonus_pct": 25 },
-    { "day": 6, "name": "Thứ Bảy — Affiliates & Gear Upgrade", "bonus_focus": "Mở rộng đối tác + Bảo trì/nâng cấp Hộ cụ (Web LMS, Template)", "xp_bonus_pct": 25 },
-    { "day": 0, "name": "Chủ Nhật — Rest, Batch Video & Traffic Light", "bonus_focus": "Sáng nghỉ ngơi (Bế quan), 14h Batch Video, 19h30 Báo cáo 100% PH", "xp_bonus_pct": 30 }
+    { "day": 1, "name": "Thứ Hai — Soi Điểm Nghẽn & Chốt 1 Ưu Tiên Tuần", "bonus_focus": "15p nhập số liệu tuần cũ, xem bánh răng nào đang Vàng/Đỏ và chốt đúng 1 việc sửa", "xp_bonus_pct": 25 },
+    { "day": 2, "name": "Thứ Ba — Nâng Cấp Web LMS & Báo Cáo Phụ Huynh", "bonus_focus": "Tập trung hoàn thiện tính năng giảm sức dạy và làm phụ huynh yên tâm nhất", "xp_bonus_pct": 25 },
+    { "day": 3, "name": "Thứ Tư — Case Study & Demo Sản Phẩm Thật", "bonus_focus": "Đăng bằng chứng điểm số thật + quay màn hình Web Step-Lock LMS thực tế", "xp_bonus_pct": 25 },
+    { "day": 4, "name": "Thứ Năm — Tệp Ấm Zalo & Hỗ Trợ Cộng Đồng", "bonus_focus": "Hỏi thăm phụ huynh hài lòng, chăm khách đã làm Test & trả lời câu hỏi có nhu cầu thật", "xp_bonus_pct": 25 },
+    { "day": 5, "name": "Thứ Sáu — Tư Vấn Lộ Trình & Gia Hạn Học Phí", "bonus_focus": "Chiếu bản đồ lộ trình chốt lớp mới + nhắc lịch sự học viên sắp hết chu kỳ", "xp_bonus_pct": 25 },
+    { "day": 6, "name": "Thứ Bảy — Tối Ưu TramIELTS_AutoEdit & Kho Bài Tập", "bonus_focus": "Cải tiến dây chuyền dựng video AI và rà soát lỗi web/JSON", "xp_bonus_pct": 25 },
+    { "day": 0, "name": "Chủ Nhật — Nghỉ Sáng · Quay Video Batch · Gửi 100% Báo Cáo PH", "bonus_focus": "Sáng nghỉ ngơi (Tạm nghỉ), chiều quay gọn 3–5 video, 19h30 gửi đủ Báo cáo Lộ trình cho 100% phụ huynh", "xp_bonus_pct": 30 }
   ],
   "competitive_benchmarks": {
     "vietnam_market_ghosts": [
-      { "id": "ghost_1", "rank_tier": "Bronze", "name": "Mặt bằng Lao động VN (GSO)", "earned_revenue_vnd": 8500000, "hourly_rate_vnd": 50000, "discipline_score": 300, "tier": 1, "note": "Thu nhập bình quân chung tại VN" },
-      { "id": "ghost_2", "rank_tier": "Bronze", "name": "Gia sư IELTS Phổ thông (150k/ca)", "earned_revenue_vnd": 12000000, "hourly_rate_vnd": 75000, "discipline_score": 420, "tier": 1, "note": "Cạnh tranh bằng giá rẻ, bán giờ công" },
-      { "id": "ghost_3", "rank_tier": "Iron", "name": "Giáo viên IELTS Cứng (Mốc xuất phát của bạn)", "earned_revenue_vnd": 20000000, "hourly_rate_vnd": 150000, "discipline_score": 550, "tier": 1, "note": "Top ~10–15% thu nhập VN — Ngưỡng đột phá Tier 2" },
-      { "id": "ghost_4", "rank_tier": "Silver", "name": "Solopreneur 0đ Đều Khách (Mốc 45 ngày)", "earned_revenue_vnd": 40000000, "hourly_rate_vnd": 250000, "discipline_score": 720, "tier": 2, "note": "Phễu 0đ chạy đều + Upsell Chặng 12 tuần" },
-      { "id": "ghost_5", "rank_tier": "Gold", "name": "System Builder 60Tr (Mục tiêu 100 ngày)", "earned_revenue_vnd": 60000000, "hourly_rate_vnd": 350000, "discipline_score": 880, "tier": 3, "note": "20–23 HV + Hybrid LMS + Referral + 3–5 Affiliates" },
-      { "id": "ghost_6", "rank_tier": "Amethyst", "name": "Micro-Brand EdTech (Paid Ads + Team 3D)", "earned_revenue_vnd": 120000000, "hourly_rate_vnd": 600000, "discipline_score": 960, "tier": 4, "note": "Client-Financed Ads + Trợ lý & Trợ giảng tự vận hành" }
+      { "id": "ghost_1", "rank_tier": "Bronze", "name": "Mặt bằng thu nhập phổ thông VN", "earned_revenue_vnd": 8500000, "hourly_rate_vnd": 50000, "discipline_score": 300, "tier": 1, "note": "Mốc tham chiếu mặt bằng chung" },
+      { "id": "ghost_2", "rank_tier": "Bronze", "name": "Gia sư IELTS phổ thông (150k/ca)", "earned_revenue_vnd": 12000000, "hourly_rate_vnd": 75000, "discipline_score": 420, "tier": 1, "note": "Dạy thủ công PDF/Zalo, cạnh tranh giá rẻ" },
+      { "id": "ghost_3", "rank_tier": "Iron", "name": "Giáo viên IELTS có hệ thống (Mốc xuất phát)", "earned_revenue_vnd": 20000000, "hourly_rate_vnd": 150000, "discipline_score": 550, "tier": 1, "note": "8 học viên + Web LMS riêng — chuẩn bị lên Cấp 2" },
+      { "id": "ghost_4", "rank_tier": "Silver", "name": "Hệ thống Sản phẩm + Video Inbound (Cấp 2)", "earned_revenue_vnd": 40000000, "hourly_rate_vnd": 250000, "discipline_score": 720, "tier": 2, "note": "Báo cáo PH tự động + Phễu Test Web + Video đều" },
+      { "id": "ghost_5", "rank_tier": "Gold", "name": "Cỗ máy Truyền miệng 60Tr/Tháng (Cấp 3)", "earned_revenue_vnd": 60000000, "hourly_rate_vnd": 350000, "discipline_score": 880, "tier": 3, "note": "20–23 HV + Nhóm nhỏ + Truyền miệng > Nghỉ ngang" },
+      { "id": "ghost_6", "rank_tier": "Amethyst", "name": "Micro-Brand EdTech Có Đội Ngũ (Cấp 4)", "earned_revenue_vnd": 120000000, "hourly_rate_vnd": 600000, "discipline_score": 960, "tier": 4, "note": "Trợ lý & Trợ giảng vận hành theo chuẩn Web LMS" }
     ]
   },
   "achievements_and_titles": [
-    { "id": "ach_first_3_solo", "title": "Độc Lập Tác Chiến", "condition": "Chốt 3 học viên mới đầu tiên hoàn toàn không qua nguồn mẹ giới thiệu", "bonus": "+5% Execution XP", "tier": 1 },
-    { "id": "ach_camera_breaker", "title": "Phá Băng Ống Kính", "condition": "Quay và xuất bản đủ 10 Video lộ mặt đầu tiên", "bonus": "+5% Content Efficiency", "tier": 2 },
-    { "id": "ach_dice_14", "title": "Nhịp Xúc Xắc 14 Ngày", "condition": "Hoàn thành 14 ngày Open To Goal liên tiếp không trống 2 ngày liền", "bonus": "+3 Vitality", "tier": 1 },
-    { "id": "ach_dice_100", "title": "Bất Bại 100 Ngày", "condition": "Tô xanh ≥ 85/100 ô trong bảng 100 Ô Xúc Xắc", "bonus": "Danh hiệu Hiếm Mùa + +10% Global XP", "tier": 3 },
-    { "id": "ach_green_wall", "title": "Bức Tường Cờ Xanh", "condition": "Duy trì ≥ 85% học viên Cờ Xanh LMS trong 4 tuần liên tiếp", "bonus": "+10% Referral Luck", "tier": 2 },
-    { "id": "ach_shadow_slayer", "title": "Phá Ảnh Khách", "condition": "4 tuần liên tiếp vượt điểm Bóng tuần trước của chính mình trên Lôi Đài Bóng", "bonus": "+5 Focus", "tier": 2 },
-    { "id": "ach_first_pack12", "title": "Đòn Bẩy Tiền Mặt", "condition": "Chốt thành công gói Chặng 12 tuần đầu tiên (6,8tr / 5,6tr) & cất đúng vào Unearned Vault", "bonus": "+5% Defense Efficiency", "tier": 2 },
-    { "id": "ach_zero_to_60m", "title": "X3 Đòn Bẩy (60 Triệu/Tháng)", "condition": "Chạm cứng 60.000.000đ Doanh thu Thực Dạy (Earned Revenue) trong 1 tháng", "bonus": "Mở khóa Khung Vàng Tier 3", "tier": 3 },
-    { "id": "ach_four_symbols", "title": "Tứ Tượng Tề Tụ", "condition": "Nâng cả 4 ô Hộ cụ lên cấp ≥ 4 và giữ độ bền ≥ 80%", "bonus": "+2% Capacity, +1% Output", "tier": 3 },
-    { "id": "ach_eternal_garden", "title": "Gia Viên Tự Sinh Trưởng", "condition": "Đạt Referral Rate ≥ 20% đồng thời Bad Churn < 5% trong 1 tháng", "bonus": "Danh hiệu Vĩnh Viễn 'Hệ Thống Vĩnh Cửu'", "tier": 3 }
+    { "id": "ach_parent_report_100", "title": "Báo Cáo Chuẩn Chỉnh", "condition": "Gửi link Báo cáo Lộ trình (parent-report.html) cho 100% phụ huynh 4 tuần liên tiếp", "bonus": "+10% Uy tín Truyền miệng", "tier": 1 },
+    { "id": "ach_first_3_inbound", "title": "Khách Tự Tìm Tới", "condition": "Đón 3 học viên mới đầu tiên từ Truyền miệng hoặc từ Video/Test Web (không spam DM)", "bonus": "+5% XP Hệ thống", "tier": 1 },
+    { "id": "ach_autoedit_10", "title": "Dây Chuyền AutoEdit", "condition": "Quay và xuất bản đủ 10 video ngắn bằng TramIELTS_AutoEdit", "bonus": "+5% Hiệu suất Nội dung", "tier": 2 },
+    { "id": "ach_dice_14", "title": "Nhịp Kỷ Luật 14 Ngày", "condition": "Hoàn thành 14 ngày 100 điểm liên tiếp không bỏ trống 2 ngày liền", "bonus": "+3 Sức bền", "tier": 1 },
+    { "id": "ach_public_diag", "title": "Phễu Chẩn Đoán Tự Động", "condition": "Đưa Bài Test Chẩn Đoán công khai lên Web LMS và có 20 lượt khách tự vào làm", "bonus": "+10% Hiệu suất Chuyển đổi", "tier": 2 },
+    { "id": "ach_green_wall", "title": "Lớp Học Bám Sát 85%", "condition": "Duy trì ≥ 85% học viên Cờ Xanh LMS trong 4 tuần liên tiếp", "bonus": "+5 Tập trung", "tier": 2 },
+    { "id": "ach_four_infra", "title": "4 Hạ Tầng Đồng Bộ", "condition": "Nâng cả 4 Hạ tầng (Web LMS, AutoEdit, Zalo, Kênh Tin Cậy) lên cấp ≥ 4 và giữ độ bền ≥ 80%", "bonus": "Kích hoạt Cộng Hưởng Hệ Thống (+2% Công suất, +1% Hiệu suất)", "tier": 3 },
+    { "id": "ach_zero_to_60m", "title": "Cột Mốc 60 Triệu Thực Dạy", "condition": "Chạm 60.000.000đ Doanh thu Thực Dạy trong 1 tháng với ≤ 4 ca dạy/ngày", "bonus": "Mở khóa Khung Vàng Cấp 3", "tier": 3 },
+    { "id": "ach_dice_100", "title": "Bền Bỉ 100 Ngày", "condition": "Hoàn thành ≥ 85/100 ngày trong Chuỗi 100 Ngày Xây Hệ Thống", "bonus": "Danh hiệu Mùa + +10% Tổng XP", "tier": 3 },
+    { "id": "ach_eternal_wom", "title": "Cỗ Máy Tự Sinh Trưởng", "condition": "Tỷ lệ học viên từ Truyền miệng ≥ 15% và tỷ lệ nghỉ ngang < 5% trong 1 tháng", "bonus": "Danh hiệu Vĩnh Viễn 'Sản Phẩm Tự Bán Hàng'", "tier": 3 }
   ]
 }

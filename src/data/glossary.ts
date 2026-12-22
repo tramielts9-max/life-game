@@ -7,220 +7,229 @@ export interface GlossaryEntry {
 }
 
 export const GLOSSARY: Record<string, GlossaryEntry> = {
+  power_loop: {
+    id: 'power_loop',
+    term: 'Vòng Lặp 4 Bánh Răng & Bảng Mạnh Lên',
+    shortExplain:
+      'Mượn cơ chế "Bảng Mạnh Lên (Xanh/Vàng/Đỏ)" của Cổ Tiên Lộ: cho thấy 4 mảng cốt lõi đang nối nhau thế nào và mảng nào đang yếu nhất cần bù ngay.',
+    howItWorks:
+      '1. Web LMS & Báo cáo Phụ huynh tốt → 2. Học viên tiến bộ, phụ huynh yên tâm tự giới thiệu → 3. Lấy kết quả thật quay Video bằng AutoEdit kéo khách tự nhắn Zalo → 4. Tăng doanh thu thực & thời gian quay lại nâng cấp Web.',
+    wikiSlug: 'vong-lap-ket-noi',
+  },
   open_to_goal: {
     id: 'open_to_goal',
-    term: 'Open To Goal (100 điểm/ngày)',
+    term: 'Mục Tiêu 100 Điểm/Ngày (Khung Sáng 90 Phút)',
     shortExplain:
-      'Khung giờ vàng 90 phút mỗi sáng (09:00–10:30, T2–T7) dành riêng cho việc kéo học sinh mới — chưa làm xong 100 điểm thì chưa mở việc phụ.',
+      'Khung giờ vàng 09:00–10:30 (T2–T7) dành riêng để xây hệ thống, chia đều cho 4 việc thật: Nâng Web (30đ), Video AutoEdit (30đ), Chăm HV/Phụ huynh/Zalo (25đ), Hỗ trợ cộng đồng không spam (15đ).',
     howItWorks:
-      'Gồm 4 khối: Warm/Follow-up (20đ) + Cold Sniper (30đ) + Content/Video (30đ) + CSKH/Đối tác (20đ). Đủ 100đ tự tô xanh 1 ô Xúc Xắc và nuôi no các Module.',
-    wikiSlug: 'open-to-goal',
+      'Mỗi khi bấm xong 1 việc, hệ thống tự cộng XP lên Cấp, tự nuôi no Động cơ tương ứng (chống suy hao) và tự tô xanh 1 ngày trong Chuỗi 100 Ngày khi đủ 100đ.',
+    wikiSlug: 'nhip-hang-ngay',
   },
   dice_100: {
     id: 'dice_100',
-    term: '100 Ô Xúc Xắc',
+    term: 'Chuỗi 100 Ngày Xây Hệ Thống',
     shortExplain:
-      'Bảng theo dõi kỷ luật 100 ngày liên tiếp để đưa Trạm IELTS từ 20 triệu lên 60 triệu/tháng.',
+      'Bảng đếm 100 ngày kỷ luật để đưa Trạm IELTS từ 20tr lên 60tr/tháng dựa trên Sản phẩm tốt + Truyền miệng + Video đều đặn.',
     howItWorks:
-      'Mỗi ngày hoàn thành 100đ Open To Goal tô xanh 1 ô. Luật thép: Không bao giờ để trống 2 ngày liên tiếp.',
-    wikiSlug: 'open-to-goal',
+      'Đủ 100 điểm/ngày tự tô xanh 1 ô. Nguyên tắc đơn giản: Không bao giờ để 2 ngày liên tiếp trống hoàn toàn (trừ khi bật Chế độ Tạm nghỉ).',
+    wikiSlug: 'nhip-hang-ngay',
   },
   day_theme: {
     id: 'day_theme',
-    term: 'Lệ Ngày (Day Theme)',
+    term: 'Trọng Tâm Theo Thứ Trong Tuần',
     shortExplain:
-      'Mỗi thứ trong tuần có 1 trọng tâm ưu tiên để bạn không bị dàn trải và được thưởng thêm +25% XP.',
+      'Mỗi ngày trong tuần tập trung sâu hơn vào 1 mảng (T2 Soi số · T3 Nâng Web · T4 Case Study · T5 Zalo & Cộng đồng · T6 Tư vấn · T7 AutoEdit · CN Nghỉ sáng & Báo cáo PH) để không bị dàn trải.',
     howItWorks:
-      'T2 Soi bệnh & Test · T3 Cold Group · T4 Content & Proof · T5 Warm/Tin nhắn 9 chữ · T6 Meet & Upsell · T7 Affiliates & Sửa Hộ cụ · CN Nghỉ sáng + Quay Video + Báo cáo PH.',
-    wikiSlug: 'open-to-goal',
+      'Mượn cơ chế Lệ Ngày từ game: làm đúng trọng tâm ngày giúp đầu óc đỡ loạn và nhận thêm +25% XP (Chủ Nhật +30%).',
+    wikiSlug: 'nhip-hang-ngay',
   },
   tai_khieu: {
     id: 'tai_khieu',
-    term: 'Tải Khiếu (Trần ca dạy ≤ 4 ca/ngày)',
+    term: 'Giới Hạn Ca Dạy (≤ 4 Ca/Ngày)',
     shortExplain:
-      'Giới hạn số ca dạy tối ưu mỗi ngày để bảo vệ sức khỏe, giọng nói và chừa năng lượng xây hệ thống.',
+      'Mức trần số ca dạy trực tiếp mỗi ngày (mặc định 4 ca = 8 tiếng) để bảo vệ sức khỏe và giữ thời gian nâng cấp Web LMS + học Đại học.',
     howItWorks:
-      'Vượt quá 4 ca/ngày (8 tiếng dạy) hệ thống sẽ bật cảnh báo Đỏ chống kiệt sức (burnout). Muốn tăng tiền khi kín ca thì chuyển sang Nhóm 2–4 bạn hoặc tăng giá.',
-    wikiSlug: 'tai-khieu-be-quan',
+      'Mượn cơ chế "Tải khiếu" chống cày quá sức: vượt 4 ca/ngày hệ thống báo đỏ. Muốn tăng thu nhập khi kín ca thì chuyển dần sang nhóm 2–4 bạn hoặc gói tự học Hybrid LMS.',
+    wikiSlug: 'gioi-han-va-tam-nghi',
   },
   be_quan: {
     id: 'be_quan',
-    term: 'Chế Độ Bế Quan (Tạm Nghỉ An Toàn)',
+    term: 'Chế Độ Tạm Nghỉ (Đóng Băng Suy Hao)',
     shortExplain:
-      'Nút tạm đóng băng hệ thống khi bạn nghỉ sáng Chủ nhật, bận thi Đại học hoặc bị ốm.',
+      'Nút tạm dừng an toàn khi bạn nghỉ sáng Chủ nhật, bận thi Đại học hoặc cần hồi sức.',
     howItWorks:
-      'Khi bật Bế Quan, đồng hồ Suy Hao (đói) của toàn bộ Module sẽ đứng yên hoàn toàn — bạn nghỉ ngơi thoải mái mà không bị tụt chỉ số oan.',
-    wikiSlug: 'tai-khieu-be-quan',
+      'Mượn cơ chế "Bế quan" trong game: khi bật, đồng hồ tụt nhịp của toàn bộ 6+ Động cơ sẽ đứng yên hoàn toàn — nghỉ xong quay lại không bị phạt oan.',
+    wikiSlug: 'gioi-han-va-tam-nghi',
   },
   tier_ascension: {
     id: 'tier_ascension',
-    term: '5 Tier (5 Trạm) & Đột Phá',
+    term: 'Lộ Trình 5 Cấp & Điều Kiện Lên Cấp',
     shortExplain:
-      '5 giai đoạn phát triển từ giáo viên tự dạy (20tr/th) lên hệ thống tự vận hành (150tr+/th). Mỗi Tier chia 4 tiểu giai (Sơ → Trung → Cao → Đỉnh).',
+      '5 giai đoạn phát triển từ chuẩn hóa Web LMS & Báo cáo Phụ huynh (Cấp 1) → Phễu Video & Test tự động (Cấp 2) → Truyền miệng 60tr (Cấp 3) → Đội ngũ nhỏ (Cấp 4) → Nền tảng EdTech (Cấp 5).',
     howItWorks:
-      'Lên Tier mới bắt buộc hoàn thành Nguyên liệu Đột phá + Thử thách kỹ năng thật. Tính năng nâng cao (như Ads, Tuyển người) bị khóa ở Tier thấp để chống ôm đồm.',
-    wikiSlug: 'five-tiers',
+      'Mượn cơ chế Đột Phá có điều kiện: muốn lên Cấp phải hoàn thành các hạng mục thật (sản phẩm + kết quả học viên) chứ không chỉ bấm cho vui; các việc nặng như Ads hay Tuyển người được khóa ở Cấp thấp để tránh ôm đồm.',
+    wikiSlug: 'lo-trinh-5-cap',
   },
   breakthrough_mat: {
     id: 'breakthrough_mat',
-    term: 'Nguyên Liệu Đột Phá',
+    term: 'Hạng Mục Bắt Buộc Để Lên Cấp',
     shortExplain:
-      'Danh sách các đầu việc bắt buộc phải làm xong ở thực tế (Landing page, 6 ảnh Proof, 3 HV mới độc lập...) mới đủ điều kiện lên Tier tiếp theo.',
+      'Danh sách việc cụ thể ngoài đời (nâng cấp parent-report.html, xuất bản 5 video AutoEdit, hoàn thiện Test Chẩn Đoán...) cần làm xong trước khi sang giai đoạn mới.',
     howItWorks:
-      'Bạn có thể tự thêm, xóa hoặc sửa bất kỳ nguyên liệu nào cho khớp với kế hoạch thực tế của mình.',
-    wikiSlug: 'five-tiers',
+      'Bạn có thể tự thêm, sửa hoặc xóa bất kỳ đầu việc nào để bám sát thực tế triển khai của riêng mình.',
+    wikiSlug: 'lo-trinh-5-cap',
   },
   potential_attrs: {
     id: 'potential_attrs',
-    term: '4 Chỉ Số Tiềm Năng',
+    term: '4 Năng Lực Nền (Phát Triển Cân Bằng)',
     shortExplain:
-      '4 năng lực nền của người xây hệ thống: Vitality (Sức bền), Execution (Thực thi), Focus (Tập trung), Agility (Linh hoạt).',
+      '4 năng lực cốt lõi: Sức bền · Xây Hệ thống · Nội dung & Truyền đạt · Vận hành & Chốt.',
     howItWorks:
-      'Áp dụng quy luật giảm dần (1–35 điểm: +1.5%/đ · 36–75: +1.0% · 76+: +0.6%) để khuyến khích phát triển cân bằng, tránh lệch 1 mảng.',
-    wikiSlug: 'potential-attributes',
+      'Áp dụng quy luật giảm dần hiệu suất (1–35đ: +1.5%/đ · 36–75đ: +1.0% · 76+: +0.6%) để nhắc bạn phát triển đều cả Sản phẩm lẫn Phân phối, tránh chỉ code mà quên làm video hoặc ngược lại.',
+    wikiSlug: 'lo-trinh-5-cap',
   },
   loadout_4_roles: {
     id: 'loadout_4_roles',
-    term: 'Loadout 4 Vai (Nuôi Cổ)',
+    term: 'Động Cơ Hệ Thống & Cơ Chế Giữ Nhịp',
     shortExplain:
-      'Các động cơ vận hành kinh doanh của bạn được chia làm 4 vai: Công (Kéo khách/Chốt), Thủ (Lịch/Tiền), Trinh sát (Đo số/Đối tác), Trị (Thể chất).',
+      'Mọi đầu việc lặp lại của Trạm IELTS được gom thành các Động cơ (Lõi · Xây dựng · Kéo khách · Vận hành · Đo lường · Thể lực).',
     howItWorks:
-      'Mỗi vai chỉ chiếm tối đa 50% ô hoạt động để giữ cân bằng. Module nào làm đều sẽ lên Sao (★) và tăng uy lực cho các chiến dịch lớn.',
-    wikiSlug: 'loadout-decay',
+      'Cơ chế mượn từ game: động cơ nào làm đều thì tăng Sao (★) và hoạt động 100% hiệu suất; động cơ nào bỏ bê quá chu kỳ sẽ giảm % nhịp và báo Vàng/Đỏ để nhắc bạn làm lại.',
+    wikiSlug: 'dong-co-va-suy-hao',
   },
   core_pillar: {
     id: 'core_pillar',
-    term: 'Bản Mệnh Cổ (Core Pillar)',
+    term: 'Động Cơ Lõi (Chất Lượng Dạy & Báo Cáo Phụ Huynh)',
     shortExplain:
-      'Trụ cột sống còn số 1 của Trạm IELTS: Chất lượng dạy trên Web Step-Lock LMS và Báo cáo Chủ nhật cho phụ huynh.',
+      'Trụ cột số 1 không được phép hỏng: Học viên tiến bộ thật trên Web LMS và Phụ huynh thấy rõ tiến độ qua Báo cáo Lộ trình.',
     howItWorks:
-      'Nếu Bản Mệnh Cổ tụt dưới 20% (bỏ bê học viên) sẽ dính "Khiếu Trọng Thương" (-30% toàn bộ XP và khóa nút Đột phá) cho tới khi cứu lại.',
-    wikiSlug: 'loadout-decay',
+      'Nếu Động cơ Lõi tụt quá thấp (bỏ bê học viên/phụ huynh), toàn bộ hệ thống bị cảnh báo đỏ và ưu tiên cứu trước khi tìm học viên mới — vì sản phẩm kém mà kéo khách chỉ tự làm hỏng uy tín.',
+    wikiSlug: 'dong-co-va-suy-hao',
   },
   module_decay: {
     id: 'module_decay',
-    term: 'Suy Hao (Độ No / Đói / Tự Phong)',
+    term: 'Cơ Chế Suy Hao (Ổn Định / Cần Chú Ý / Tạm Khóa)',
     shortExplain:
-      'Cơ chế mô phỏng thực tế: thói quen hay kênh marketing nào bỏ bê quá chu kỳ sẽ tụt % Độ No và yếu dần.',
+      'Mô phỏng thực tế kinh doanh: kênh Video, chăm sóc phụ huynh hay bảo trì Web nếu bỏ quên lâu sẽ nguội dần.',
     howItWorks:
-      '≥60% No (100% lực) · 20–59% Đói (70% lực) · 1–19% Kiệt sức (30% lực) · 0% Tự phong (tạm khóa, bấm Cứu Module để hồi sinh — không mất vĩnh viễn).',
-    wikiSlug: 'loadout-decay',
+      '≥60% Ổn định (100% lực) · 20–59% Đang nguội (70% lực) · 1–19% Sắp đứt nhịp (30% lực) · 0% Tạm khóa (bấm Khôi phục và làm 1 phiên thật để bật lại, không mất tiến độ cũ).',
+    wikiSlug: 'dong-co-va-suy-hao',
   },
   gear_4_slots: {
     id: 'gear_4_slots',
-    term: 'Hộ Cụ 4 Ô (Hạ Tầng)',
+    term: '4 Hạ Tầng Tự Động Hóa (Lộ Trình Nâng Cấp Thật)',
     shortExplain:
-      '4 bộ công cụ cốt lõi giúp bạn làm việc nhanh gấp nhiều lần: Web LMS, Góc quay & CapCut, Lịch 3 Màu & Zalo, Landing Page & Proof.',
+      '4 tài sản kỹ thuật giúp bạn giảm tối đa việc tay chân: (1) Web LMS & Báo cáo Phụ huynh · (2) TramIELTS_AutoEdit · (3) Công cụ Zalo & Lịch · (4) Kênh Tin Cậy & Bằng Chứng.',
     howItWorks:
-      'Mỗi món có Độ bền 0–100%. Nếu độ bền <50% (ví dụ web cũ bị lỗi uy tín) sẽ bị trừ 30% hiệu lực. Bấm Sửa khi bạn đã bảo trì/cập nhật ngoài đời.',
-    wikiSlug: 'gear-four-symbols',
+      'Mỗi hạ tầng có danh sách mốc nâng cấp thật. Tích xong 1 mốc trong này sẽ tự tăng cấp hạ tầng, hồi độ bền, cộng XP lên Cấp và nuôi no Động cơ Xây Web/AutoEdit.',
+    wikiSlug: 'ha-tang-san-pham',
   },
   four_symbols: {
     id: 'four_symbols',
-    term: 'Đá Tứ Tượng Tề Tụ',
+    term: 'Cộng Hưởng 4 Hạ Tầng Đồng Bộ',
     shortExplain:
-      '4 loại lõi nâng cấp gắn vào 4 Ô Hộ Cụ: Thanh Long (Sức chứa), Bạch Hổ (Sản lượng), Huyền Vũ (Phòng thủ), Chu Tước (Chuyển đổi).',
+      'Thưởng khi cả 4 hạ tầng (Web LMS · AutoEdit · Zalo · Kênh Tin Cậy) đều được nâng cấp cân đối (mỗi lõi ≥ Lv.3 và độ bền ≥ 50%).',
     howItWorks:
-      'Khi cả 4 ô Hộ Cụ đều có Đá ≥ Lv.3 và Độ bền ≥ 50%, kích hoạt thưởng ẩn Tứ Tượng Tề Tụ (+2% Sức chứa, +1% Tổng sản lượng).',
-    wikiSlug: 'gear-four-symbols',
+      'Nhắc bạn tránh tình trạng Web thì rất xịn nhưng Kênh tin cậy/Video lại bỏ trống (độ bền thấp) khiến không ai biết tới sản phẩm tốt của bạn.',
+    wikiSlug: 'ha-tang-san-pham',
   },
   traffic_light_report: {
     id: 'traffic_light_report',
-    term: 'Báo Cáo Đèn Giao Thông (Xanh / Vàng / Đỏ)',
+    term: 'Báo Cáo Phụ Huynh Đèn Giao Thông (Xanh / Vàng / Đỏ)',
     shortExplain:
-      'Hệ thống phân loại tiến độ học viên gửi Zalo phụ huynh đúng 20h00 tối Chủ nhật (tốn 2 phút/bạn).',
+      'Cách phân loại tiến độ học viên để gửi kèm link parent-report.html cho phụ huynh mỗi tối Chủ Nhật (tốn 2 phút/em).',
     howItWorks:
-      '🟢 Xanh (≥85% bài LMS — dịp vàng xin giới thiệu) · 🟡 Vàng (50–80% — giảm tải nhẹ & nhắc phụ huynh) · 🔴 Đỏ (<50% — gọi 5 phút can thiệp gấp).',
-    wikiSlug: 'playbooks-content',
+      '🟢 Xanh (≥85% bài LMS — phụ huynh rất yên tâm, dịp tốt xin giới thiệu tự nhiên) · 🟡 Vàng (50–80% — điều chỉnh nhẹ tải bài & nhắn phụ huynh phối hợp) · 🔴 Đỏ (<50% — liên hệ xử lý ngay trước khi học viên nản bỏ học).',
+    wikiSlug: 'quy-trinh-va-noi-dung',
   },
   asset_garden: {
     id: 'asset_garden',
-    term: 'Gia Viên (Tài Sản Cộng Dồn)',
+    term: 'Kho Tài Sản Tích Lũy (Làm 1 Lần, Dùng Mãi Mãi)',
     shortExplain:
-      'Nơi đếm những tài sản "làm 1 lần, mang khách về mãi mãi": Video đã đăng, Case Study sạch, Đối tác Affiliates.',
+      'Đếm những tài sản thật còn ở lại mãi với Trạm IELTS: Video đã đăng từ AutoEdit, Case Study điểm thật và Đối tác giới thiệu.',
     howItWorks:
-      'Khi tỷ lệ khách Giới thiệu (Referral) vượt tỷ lệ nghỉ ngang (Bad Churn < 5%), Gia Viên đạt trạng thái Tự Sinh Trưởng Vĩnh Cửu.',
-    wikiSlug: 'finance-3-wallets',
+      'Khác với việc nhắn tin lạnh (dừng nhắn là hết khách), Video tốt + Web tốt + Truyền miệng tích lũy càng lâu càng kéo khách tự tìm tới.',
+    wikiSlug: 'tai-chinh-va-chan-doan',
   },
   signature_combos: {
     id: 'signature_combos',
-    term: '8 Sát Chiêu & Luật Uy Lực (Weakest-Link)',
+    term: 'Quy Trình Thực Chiến & Luật Mắt Xích Yếu Nhất',
     shortExplain:
-      '8 quy trình chiến dịch lớn (48 Giờ Vàng, Chốt Meet 30p, Follow-up 7 ngày...) ghép từ 2 Module đang chạy.',
+      'Bộ quy trình từng bước (Onboarding 48h, Báo cáo Chủ Nhật, Tư vấn Google Meet 30p, Quay Video Batch, Hỗ trợ cộng đồng...).',
     howItWorks:
-      'Uy lực của một Sát Chiêu phụ thuộc vào Module đói nhất trong cặp thành phần (cộng thêm +2% cho mỗi Sao ★). Một khâu bị bỏ bê sẽ kéo cả chiến dịch yếu đi.',
-    wikiSlug: 'playbooks-content',
+      'Hiệu quả của một quy trình bị kéo xuống bởi khâu yếu nhất trong 2 Động cơ tạo nên nó. Ví dụ: Kịch bản tư vấn hay đến mấy mà Chất lượng dạy/Web LMS đang yếu thì vẫn khó chốt và dễ rụng học viên.',
+    wikiSlug: 'quy-trinh-va-noi-dung',
   },
   content_40: {
     id: 'content_40',
-    term: 'Ma Trận 40 Ý Tưởng Content',
+    term: 'Kho 40 Chủ Đề Video & Bài Viết (4 Trụ Cột)',
     shortExplain:
-      'Kho 40 đề tài bài viết & video đã soạn sẵn cho 3 tháng, chia đúng 4 trụ cột nhắm thẳng Phụ huynh Cấp 2–3 và Sinh viên.',
+      '40 đề tài thực tế đánh trúng phụ huynh cấp 2–3 và học sinh/sinh viên (bóc lỗi học IELTS tốn tiền oan, Case Study thật, phương pháp Đọc Trọn Mạch, hậu trường Web LMS).',
     howItWorks:
-      'Bấm vào nút trạng thái để chuyển vòng đời: Chưa làm → Đang viết → Đã quay → Đã đăng ✓ (tự cộng 60 Season XP và nuôi no Content Engine).',
-    wikiSlug: 'playbooks-content',
+      'Bấm đổi trạng thái: Chưa làm → Đang viết → Đã quay → Đã đăng ✓. Khi chuyển sang "Đã đăng ✓", hệ thống tự +1 Video trong Kho Tài Sản, cộng XP và nuôi no Động cơ Video AutoEdit.',
+    wikiSlug: 'quy-trinh-va-noi-dung',
   },
   pricing_money_model: {
     id: 'pricing_money_model',
-    term: 'Bảng Giá & Money Model (300k / 250k / 1,19tr)',
+    term: 'Cấu Trúc Học Phí Minh Bạch (300k / 250k / 1,19tr)',
     shortExplain:
-      'Cấu trúc giá 4 tầng giúp chốt đơn cao mà không phá giá: Anchor VIP 600k → Core 1-1 300k → Nhóm 250k → Hybrid LMS 1,19tr.',
+      '4 tầng học phí rõ ràng để phụ huynh dễ chọn đúng ngân sách mà không phải phá giá: VIP trực tiếp 600k · 1-1 Online 300k · Nhóm 2–4 bạn 250k · Tự học Hybrid LMS 1,19tr/4 tuần.',
     howItWorks:
-      'Thu theo Chu kỳ 4 tuần (8/12 buổi) thay vì tháng dương lịch giúp tăng +8,3% doanh thu/năm miễn phí. Đóng chặng 12 tuần (6,8tr / 5,6tr) bơm dòng tiền mặt nhanh.',
-    wikiSlug: 'finance-3-wallets',
+      'Thu theo chu kỳ 4 tuần (8/12 buổi) hoặc chặng 12 tuần rõ ràng. Minh bạch học phí đi kèm demo Web LMS + Báo cáo phụ huynh giúp tránh cảm giác "bán hàng chèo kéo".',
+    wikiSlug: 'tai-chinh-va-chan-doan',
   },
   earned_vs_cash: {
     id: 'earned_vs_cash',
-    term: '3 Ví Tài Chính (Earned / Cash / Unearned Vault)',
+    term: '3 Quỹ Tiền Rõ Ràng (Đã Dạy / Đã Thu / Chưa Dạy)',
     shortExplain:
-      'Quy tắc sống còn của Hormozi: KHÔNG BAO GIỜ tiêu nhầm tiền học phí phụ huynh đóng trước cho tháng sau.',
+      'Nguyên tắc an toàn tài chính bắt buộc: không tiêu nhầm học phí phụ huynh đóng trước cho các buổi chưa dạy.',
     howItWorks:
-      'Cash = Tổng tiền chảy vào tài khoản. Earned = Tiền của đúng số buổi ĐÃ DẠY XONG (chỉ khoản này được tiêu & tính Rank). Unearned Vault = Cash - Earned (cất riêng vào ví dự trữ).',
-    wikiSlug: 'finance-3-wallets',
+      'Tiền Đã Thu = tổng tiền vào tài khoản. Tiền Đã Dạy Xong = phần thực sự kiếm được (được phép chi tiêu & tính thứ hạng). Quỹ Chưa Dạy = phần chênh lệch khóa riêng để giữ an toàn.',
+    wikiSlug: 'tai-chinh-va-chan-doan',
   },
   ltgp_cac: {
     id: 'ltgp_cac',
-    term: 'Tỷ Lệ LTGP : CAC',
+    term: 'Tỷ Lệ Lợi Nhuận Học Viên / Chi Phí Tìm Khách',
     shortExplain:
-      'So sánh tổng lợi nhuận 1 học viên mang lại trọn lộ trình (LTGP ~15,6tr) với chi phí để tìm ra họ (CAC).',
+      'So sánh tổng lợi nhuận 1 học viên mang lại suốt lộ trình (~15,6tr) với số tiền bỏ ra để tìm ra họ.',
     howItWorks:
-      'Chuẩn an toàn của Hormozi là ≥ 3:1. Kênh 0 đồng của Trạm IELTS đạt 10:1 đến vô cực, cực kỳ khỏe để sau này tự tin bật Paid Ads ở Tier 4.',
-    wikiSlug: 'finance-3-wallets',
+      'Khi khách đến từ Truyền miệng và Video tự nhiên (chi phí quảng cáo 0đ), tỷ lệ này cực kỳ khỏe — tạo dư địa an toàn trước khi nghĩ tới quảng cáo ở Cấp 4.',
+    wikiSlug: 'tai-chinh-va-chan-doan',
   },
   constraint_6: {
     id: 'constraint_6',
-    term: 'Cây Chẩn Đoán 6 Điểm Nghẽn (Sáng Thứ Hai)',
+    term: 'Chẩn Đoán 6 Điểm Nghẽn Sáng Thứ Hai',
     shortExplain:
-      'Công cụ tự đọc 6 con số phễu tuần của bạn để chỉ ra ĐÚNG 1 mắt xích đang bị tắc nhất kèm đơn thuốc sửa.',
+      'Công cụ tự đọc 6 con số của tuần vừa rồi để chỉ ra ĐÚNG 1 mắt xích đang nghẽn nhất (Sản phẩm → Nhịp làm → Lượt quan tâm → Lọc tệp → Hoàn thành Test → Vào tư vấn → Chốt lớp).',
     howItWorks:
-      'Mỗi sáng Thứ Hai chỉ tốn 15 phút nhập số. Áp dụng luật More–Better–New: mỗi tuần CHỈ sửa đúng 1 biến số tại điểm nghẽn đỏ nhất.',
-    wikiSlug: 'diagnostics-6-constraints',
+      'Mỗi tuần chỉ tốn 15 phút nhập số và CHỈ sửa đúng 1 điểm đỏ nhất thay vì sửa lung tung cùng lúc.',
+    wikiSlug: 'tai-chinh-va-chan-doan',
   },
   arena_score: {
     id: 'arena_score',
-    term: 'Ascend Power Score & Hạng Thị Trường VN',
+    term: 'Điểm Hệ Thống & Bảng Đối Chiếu Thị Trường VN',
     shortExplain:
-      'Điểm xếp hạng tổng hợp công bằng để đọ vị thế thực tế của bạn với 6 mốc thị trường Việt Nam (từ 8,5tr lên 120tr/tháng).',
+      'Thước đo tổng hợp vị thế thực tế của bạn theo 3 yếu tố công bằng: 40% Doanh thu thực dạy + 30% Giá trị mỗi giờ dạy + 30% Sức khỏe hệ thống (Kỷ luật + % Học viên Xanh).',
     howItWorks:
-      'Công thức: 40% Doanh thu thực dạy (Earned) + 30% Đòn bẩy (VNĐ/giờ trực tiếp) + 30% Kỷ luật hệ thống (OTG + Cờ Xanh LMS + Chuỗi ngày). Chống cày ảo bán sức!',
-    wikiSlug: 'arena-leaderboard',
+      'Ngăn bẫy "cày 8 ca/ngày kiếm nhiều nhưng kiệt sức": muốn điểm cao phải tăng chất lượng sản phẩm, tăng đòn bẩy giờ dạy và giữ học viên ổn định.',
+    wikiSlug: 'dau-hang-va-thi-truong',
   },
   shadow_arena: {
     id: 'shadow_arena',
-    term: 'Lôi Đài Bóng (Shadow Arena)',
+    term: 'So Kè Với Chính Mình Tuần Trước',
     shortExplain:
-      'Trận đấu 1v1 mỗi tuần giữa bạn tuần này với "cái bóng" của chính bạn tuần trước.',
+      'Đặt 4 chỉ số tuần này cạnh tuần trước (Điểm nhịp ngày, Khách tự tìm tới, Học viên mới, % Học viên Xanh LMS) để thấy mình đang tiến hay chững.',
     howItWorks:
-      'So trực tiếp 4 chỉ số: Điểm OTG, Engaged Leads, HV chốt mới và % Cờ Xanh LMS. Thua không bị phạt, thắng 4 tuần liên tiếp mở danh hiệu Phá Ảnh Khách.',
-    wikiSlug: 'arena-leaderboard',
+      'Thua tuần trước không bị phạt; chỉ để nhìn thẳng vào con số và chỉnh lại ngay tuần sau.',
+    wikiSlug: 'dau-hang-va-thi-truong',
   },
   competitor_radar: {
     id: 'competitor_radar',
-    term: 'Sổ Đối Thủ MXH (Competitor Radar)',
+    term: 'Sổ Theo Dõi Kênh Cùng Ngách',
     shortExplain:
-      'Cách dùng Facebook / TikTok / Threads đúng hướng: đo tần suất đăng bài thật của đối thủ để đua kỷ luật, không so thu nhập flex ảo.',
+      'Theo dõi tần suất ra video & cách truyền đạt của 3–5 kênh IELTS uy tín để học góc nội dung hay và giữ nhịp sản xuất, không so sánh ảo.',
     howItWorks:
-      'Ghi lại 3–5 kênh IELTS cùng phân khúc cùng số video/tuần của họ để đặt mục tiêu cày vượt sản lượng nội dung.',
-    wikiSlug: 'arena-leaderboard',
+      'Ghi lại kênh nào đang làm tốt trên TikTok/Facebook/YouTube, họ ra bao nhiêu video/tuần và lợi thế thật của Trạm IELTS so với họ là gì.',
+    wikiSlug: 'dau-hang-va-thi-truong',
   },
 };

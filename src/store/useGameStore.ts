@@ -20,7 +20,6 @@ import type {
   StudentRecord,
   ThemeMode,
   TierConfig,
-  TrafficLight,
   WeeklyFunnelRow,
 } from '../types';
 import { getTodayKey } from '../lib/engine';
@@ -35,17 +34,17 @@ export interface GameState {
 
   // Vertical Progression
   currentTier: number;
-  currentSubStage: number; // 1=Early, 2=Mid, 3=High, 4=Peak
+  currentSubStage: number; // 1..4
   currentXp: number;
   disciplineXp: number;
-  weeklyInsights: number; // Cảm ngộ (Tier 2+)
+  weeklyInsights: number;
   optimalDailyTeachingCap: number;
   seclusionActive: boolean;
   seasonNumber: number;
   seasonXp: number;
   campaignStartDate: string;
 
-  // Potential Attributes
+  // 4 Năng lực nền
   attributes: {
     vitality: number;
     execution: number;
@@ -61,11 +60,11 @@ export interface GameState {
   gear: GearItem[];
   achievements: AchievementItem[];
 
-  // Daily & 100-Day Dice
+  // Daily & 100-Day Tracker
   dailyLogs: Record<string, DailyLog>;
-  diceCompletedDays: string[]; // array of YYYY-MM-DD (up to 100)
+  diceCompletedDays: string[];
 
-  // Diagnostics, Finance & Students (Ch 11-12)
+  // Diagnostics, Finance & Students
   weeklyFunnel: WeeklyFunnelRow[];
   monthlyFinance: MonthlyFinanceRow[];
   abTests: AbTestEntry[];
@@ -78,7 +77,7 @@ export interface GameState {
 
   // Playbooks & Progress
   contentStatuses: Record<number, ContentStatus>;
-  chapterChecklistDone: Record<string, boolean>; // key: "ch1_0"
+  chapterChecklistDone: Record<string, boolean>;
 
   // Competitive & Cloud
   competitors: CompetitorChannel[];
@@ -101,7 +100,7 @@ export interface GameState {
   spendAttributePoint: (attr: 'vitality' | 'execution' | 'focus' | 'agility') => void;
   grantBonusXp: (amount: number, reason?: string) => void;
 
-  // Loadout Modules
+  // Engine Modules
   feedModule: (modId: string) => void;
   rescueModule: (modId: string) => void;
   upgradeModuleStar: (modId: string) => void;
@@ -115,7 +114,7 @@ export interface GameState {
   }) => void;
   deleteModule: (modId: string) => void;
 
-  // Gear
+  // 4 Infrastructures (Web LMS, AutoEdit, Zalo, Brand)
   repairGear: (slot: string) => void;
   enhanceGear: (slot: string) => void;
   upgradeGearSocket: (slot: string) => void;
@@ -130,7 +129,9 @@ export interface GameState {
   addStudent: (student: Omit<StudentRecord, 'id'>) => void;
   updateStudent: (id: string, patch: Partial<StudentRecord>) => void;
   deleteStudent: (id: string) => void;
-  updateAssetGarden: (patch: Partial<{ publishedVideos: number; cleanCaseStudies: number; activeAffiliates: number }>) => void;
+  updateAssetGarden: (
+    patch: Partial<{ publishedVideos: number; cleanCaseStudies: number; activeAffiliates: number }>
+  ) => void;
 
   // Playbooks & Checklists
   cycleContentStatus: (contentId: number) => void;
@@ -143,7 +144,9 @@ export interface GameState {
   setActiveTitle: (title: string) => void;
 
   // Config & Backup
-  updateProfile: (patch: Partial<{ displayName: string; mainDiscipline: string; optimalDailyTeachingCap: number }>) => void;
+  updateProfile: (
+    patch: Partial<{ displayName: string; mainDiscipline: string; optimalDailyTeachingCap: number }>
+  ) => void;
   updatePricing: (patch: Partial<PricingConfig>) => void;
   updateCloudConfig: (patch: Partial<CloudSyncConfig>) => void;
   importStateJson: (jsonStr: string) => boolean;
@@ -151,6 +154,40 @@ export interface GameState {
 }
 
 const now = Date.now();
+
+const GEAR_TO_MODULE: Record<string, string> = {
+  infrastructure_armor: 'mod_product_builder',
+  production_gloves: 'mod_content_camera',
+  operations_boots: 'mod_warm_followup',
+  brand_accessory: 'mod_warm_followup',
+};
+
+function applyTierXpGain(
+  state: {
+    currentTier: number;
+    currentSubStage: number;
+    currentXp: number;
+    tiers: TierConfig[];
+    attributes: GameState['attributes'];
+  },
+  gainedXp: number
+) {
+  let nextXp = state.currentXp + gainedXp;
+  let nextSub = state.currentSubStage;
+  let nextUnspent = state.attributes.unspentPoints;
+  const tierCfg = state.tiers.find((t) => t.tier === state.currentTier);
+  if (tierCfg) {
+    while (nextSub < 4 && nextXp >= tierCfg.xp_steps[nextSub - 1]) {
+      nextXp -= tierCfg.xp_steps[nextSub - 1];
+      nextSub += 1;
+      nextUnspent += 2;
+    }
+    if (nextSub === 4) {
+      nextXp = Math.min(nextXp, tierCfg.xp_steps[3]);
+    }
+  }
+  return { nextXp, nextSub, nextUnspent };
+}
 
 function buildInitialModules(): LoadoutModule[] {
   return presetRaw.loadout_modules.map((m) => ({
@@ -199,7 +236,7 @@ function buildInitialStudents(): StudentRecord[] {
       lmsCompletionPct: 92,
       flag: 'green',
       paidUntilDate: '2027-01-15',
-      note: 'Aim 7.0 — lộ trình cá nhân hóa Step-Lock',
+      note: 'Aim 7.0 — theo dõi qua parent-report.html',
     },
     {
       id: 'st_2',
@@ -221,7 +258,7 @@ function buildInitialStudents(): StudentRecord[] {
       lmsCompletionPct: 74,
       flag: 'yellow',
       paidUntilDate: '2027-01-10',
-      note: 'Đang bận thi học kỳ trên trường, giảm nhẹ tải LMS',
+      note: 'Bận thi học kỳ, cần giảm nhẹ tải bài & báo phụ huynh',
     },
     {
       id: 'st_4',
@@ -289,11 +326,11 @@ function createDefaultState() {
     displayName: presetRaw.starting_profile.display_name,
     mainDiscipline: presetRaw.starting_profile.main_discipline,
     subDisciplines: [...presetRaw.starting_profile.sub_disciplines],
-    activeTitle: 'Solo Operator · IELTS 8.0',
+    activeTitle: 'Xây Hệ Thống Trạm IELTS · Cấp 1',
 
     currentTier: 1,
-    currentSubStage: 4, // Peak of Tier 1 (~20tr/mo, ready to prep breakthrough to Tier 2!)
-    currentXp: 680, // out of 750 Peak step
+    currentSubStage: 4,
+    currentXp: 680,
     disciplineXp: 3800,
     weeklyInsights: 1,
     optimalDailyTeachingCap: 4,
@@ -343,9 +380,9 @@ function createDefaultState() {
     weeklyFunnel: [
       {
         id: 'wk_0',
-        weekLabel: 'Tuần 0 (Baseline)',
-        actionPoints: 240,
-        reachAndMessages: 35,
+        weekLabel: 'Tuần 0 (Mốc xuất phát)',
+        actionPoints: 260,
+        reachAndMessages: 25,
         engagedLeads: 3,
         greenYellowQualified: 2,
         testsCompleted: 2,
@@ -354,7 +391,7 @@ function createDefaultState() {
         cashCollected30dVnd: 2400000,
         earnedRevenueWeekVnd: 5000000,
         lmsGreenPct: 86,
-        mainSource: 'WARM' as const,
+        mainSource: 'REF' as const,
       },
     ] as WeeklyFunnelRow[],
 
@@ -378,12 +415,12 @@ function createDefaultState() {
       {
         id: 'ab_1',
         week: 'Tuần 1',
-        channel: 'Lead Magnet / Group Zalo 389',
-        control: 'Tặng PDF từ vựng miễn phí đại trà',
-        variant: 'Suất Chẩn Đoán 4 Kỹ Năng & Đo Số Buổi (5 suất/tuần)',
-        metric: 'Số lượt điền Form 8 câu Đèn Xanh',
+        channel: 'Zalo Phụ Huynh & parent-report.html',
+        control: 'Gửi nhận xét dạng chữ thuần trên Zalo',
+        variant: 'Gửi link Báo cáo Lộ trình kiểu Grab + 2 dòng tóm tắt tiến độ',
+        metric: 'Tỷ lệ phụ huynh phản hồi tích cực & giới thiệu bạn bè',
         result: 'running' as const,
-        learning: 'Đang kiểm chứng khả năng lọc tệp phụ huynh có ngân sách 300k/ca.',
+        learning: 'Đo xem trải nghiệm báo cáo trực quan có tăng độ tin tưởng và truyền miệng không.',
       },
     ] as AbTestEntry[],
 
@@ -404,15 +441,15 @@ function createDefaultState() {
         platform: 'Facebook' as const,
         weeklyPosts: 7,
         followers: '200k+',
-        edgeNote: 'Học cách đặt tên cơ chế độc quyền & bức tường bằng chứng; thắng họ ở độ bám sát 1-1/nhóm nhỏ & giá 150k/h.',
+        edgeNote: 'Học cách làm truyền thông rõ phương pháp & bảng điểm thật; lợi thế của Trạm IELTS là bám sát 1-1/nhóm nhỏ + Web LMS & báo cáo phụ huynh trực quan.',
       },
       {
         id: 'comp_2',
-        name: 'Solo IELTS Coach (Phân khúc 6.5–7.5)',
+        name: 'Kênh Giáo Viên IELTS Độc Lập (6.5–8.0)',
         platform: 'TikTok' as const,
         weeklyPosts: 4,
         followers: '25k',
-        edgeNote: 'Đua tốc độ ra video ngắn 60–75s giải bẫy Reading & Case Study học sinh thật.',
+        edgeNote: 'Học cách viết Hook 3 giây đầu; lợi thế của mình là TramIELTS_AutoEdit giúp ra clip đều mà tốn ít sức dựng.',
       },
     ] as CompetitorChannel[],
 
@@ -432,7 +469,7 @@ export const STATIC_PRESET = presetRaw;
 
 export const useGameStore = create<GameState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       ...createDefaultState(),
 
       setActiveTab: (tab) => set({ activeTab: tab }),
@@ -460,7 +497,6 @@ export const useGameStore = create<GameState>()(
             groupStudentsTotal: 0,
             seclusionActive: next,
           };
-          // When exiting seclusion, refresh timestamps so no unfair sudden decay hit
           const updatedModules = next
             ? state.modules
             : state.modules.map((m) => ({ ...m, lastFedAt: Date.now() }));
@@ -508,26 +544,14 @@ export const useGameStore = create<GameState>()(
           let nextDice = state.diceCompletedDays;
 
           if (!exists) {
-            // Completing block: add XP (with +25% Day Theme boost), feed module
             const gainedXp = Math.round(block.points * 3.5);
-            nextXp += gainedXp;
+            const prog = applyTierXpGain(state, gainedXp);
+            nextXp = prog.nextXp;
+            nextSub = prog.nextSub;
+            nextUnspent = prog.nextUnspent;
             nextDiscXp += Math.round(block.points * 4);
             nextSeasonXp += Math.round(block.points * 1.5);
 
-            // Check sub-stage level up (up to Peak=4; tier breakthrough is explicit!)
-            const tierCfg = state.tiers.find((t) => t.tier === state.currentTier);
-            if (tierCfg) {
-              while (nextSub < 4 && nextXp >= tierCfg.xp_steps[nextSub - 1]) {
-                nextXp -= tierCfg.xp_steps[nextSub - 1];
-                nextSub += 1;
-                nextUnspent += 2;
-              }
-              if (nextSub === 4) {
-                nextXp = Math.min(nextXp, tierCfg.xp_steps[3]);
-              }
-            }
-
-            // Feed corresponding module
             nextModules = state.modules.map((m) =>
               m.id === block.feeds_module
                 ? {
@@ -539,7 +563,6 @@ export const useGameStore = create<GameState>()(
                 : m
             );
 
-            // Mark dice day if >= 80 pts (or 100 pts)
             if (nextPts >= 100 && !nextDice.includes(today)) {
               nextDice = [...nextDice, today];
             }
@@ -586,8 +609,19 @@ export const useGameStore = create<GameState>()(
               ? Math.max(0, curLog.groupStudentsTotal + delta * groupSize)
               : curLog.groupStudentsTotal;
 
+          const totalAfter = next1on1 + nextGroup;
+          const withinCap = totalAfter <= state.optimalDailyTeachingCap;
+
           return {
             disciplineXp: delta > 0 ? state.disciplineXp + 45 : state.disciplineXp,
+            modules:
+              delta > 0 && withinCap
+                ? state.modules.map((m) =>
+                    m.id === 'mod_calendar_shield'
+                      ? { ...m, satiety: Math.min(100, m.satiety + 15), lastFedAt: Date.now() }
+                      : m
+                  )
+                : state.modules,
             dailyLogs: {
               ...state.dailyLogs,
               [today]: {
@@ -612,21 +646,34 @@ export const useGameStore = create<GameState>()(
         }),
 
       toggleBreakthroughMaterial: (tierNum, matId) =>
-        set((state) => ({
-          tiers: state.tiers.map((t) =>
+        set((state) => {
+          let markedDone = false;
+          const nextTiers = state.tiers.map((t) =>
             t.tier === tierNum
               ? {
                   ...t,
                   breakthrough_to_next: {
                     ...t.breakthrough_to_next,
-                    required_materials: t.breakthrough_to_next.required_materials.map((m) =>
-                      m.id === matId ? { ...m, done: !m.done } : m
-                    ),
+                    required_materials: t.breakthrough_to_next.required_materials.map((m) => {
+                      if (m.id !== matId) return m;
+                      markedDone = !m.done;
+                      return { ...m, done: !m.done };
+                    }),
                   },
                 }
               : t
-          ),
-        })),
+          );
+          if (!markedDone) return { tiers: nextTiers };
+          const prog = applyTierXpGain(state, 90);
+          return {
+            tiers: nextTiers,
+            currentXp: prog.nextXp,
+            currentSubStage: prog.nextSub,
+            seasonXp: state.seasonXp + 60,
+            disciplineXp: state.disciplineXp + 90,
+            attributes: { ...state.attributes, unspentPoints: prog.nextUnspent },
+          };
+        }),
 
       addBreakthroughMaterial: (tierNum, label) =>
         set((state) => {
@@ -700,6 +747,7 @@ export const useGameStore = create<GameState>()(
             currentSubStage: 1,
             currentXp: 0,
             seasonXp: state.seasonXp + 500,
+            activeTitle: `Xây Hệ Thống Trạm IELTS · Cấp ${nextTier}`,
             attributes: {
               ...state.attributes,
               unspentPoints: state.attributes.unspentPoints + 5,
@@ -724,26 +772,13 @@ export const useGameStore = create<GameState>()(
 
       grantBonusXp: (amount) =>
         set((state) => {
-          const tierCfg = state.tiers.find((t) => t.tier === state.currentTier);
-          let nextXp = state.currentXp + amount;
-          let nextSub = state.currentSubStage;
-          let nextUnspent = state.attributes.unspentPoints;
-          if (tierCfg) {
-            while (nextSub < 4 && nextXp >= tierCfg.xp_steps[nextSub - 1]) {
-              nextXp -= tierCfg.xp_steps[nextSub - 1];
-              nextSub += 1;
-              nextUnspent += 2;
-            }
-            if (nextSub === 4) {
-              nextXp = Math.min(nextXp, tierCfg.xp_steps[3]);
-            }
-          }
+          const prog = applyTierXpGain(state, amount);
           return {
-            currentXp: nextXp,
-            currentSubStage: nextSub,
+            currentXp: prog.nextXp,
+            currentSubStage: prog.nextSub,
             disciplineXp: state.disciplineXp + amount,
             seasonXp: state.seasonXp + Math.round(amount * 0.5),
-            attributes: { ...state.attributes, unspentPoints: nextUnspent },
+            attributes: { ...state.attributes, unspentPoints: prog.nextUnspent },
           };
         }),
 
@@ -795,10 +830,10 @@ export const useGameStore = create<GameState>()(
               role: payload.role,
               slot_type: payload.slot_type,
               unlock_tier: state.currentTier,
-              description: payload.description.trim() || 'Custom module do người chơi tự thêm.',
+              description: payload.description.trim() || 'Động cơ tùy chỉnh bạn tự thêm.',
               feed_cadence_hours: Math.max(12, payload.feed_cadence_hours),
               feed_action: payload.feed_action.trim() || 'Hoàn thành chu kỳ duy trì định kỳ',
-              rescue_protocol: 'Thực hiện lại 1 phiên duy trì đầy đủ để kích hoạt lại.',
+              rescue_protocol: 'Thực hiện lại 1 phiên làm việc thật để khôi phục nhịp.',
               mastery_xp_per_use: 40,
               mastery_xp: 0,
               stars: 1,
@@ -815,34 +850,48 @@ export const useGameStore = create<GameState>()(
         })),
 
       repairGear: (slot) =>
-        set((state) => ({
-          gear: state.gear.map((g) => (g.slot === slot ? { ...g, durability_pct: 100 } : g)),
-        })),
+        set((state) => {
+          const linkedModId = GEAR_TO_MODULE[slot];
+          return {
+            gear: state.gear.map((g) => (g.slot === slot ? { ...g, durability_pct: 100 } : g)),
+            modules: linkedModId
+              ? state.modules.map((m) =>
+                  m.id === linkedModId ? { ...m, satiety: 100, lastFedAt: Date.now() } : m
+                )
+              : state.modules,
+          };
+        }),
 
       enhanceGear: (slot) =>
-        set((state) => ({
-          gear: state.gear.map((g) => {
-            if (g.slot !== slot || g.enhance_level >= 10) return g;
-            const nextLv = g.enhance_level + 1;
-            const rarities: GearItem['rarity'][] = [
-              'Common',
-              'Uncommon',
-              'Rare',
-              'Epic',
-              'Legendary',
-              'Mythic',
-            ];
-            const rarityIdx = Math.min(rarities.length - 1, Math.floor(nextLv / 2));
-            return {
-              ...g,
-              enhance_level: nextLv,
-              rarity: rarities[rarityIdx],
-              pity_progress: 0,
-              durability_pct: Math.min(100, g.durability_pct + 20),
-            };
-          }),
-          seasonXp: state.seasonXp + 80,
-        })),
+        set((state) => {
+          const prog = applyTierXpGain(state, 80);
+          return {
+            currentXp: prog.nextXp,
+            currentSubStage: prog.nextSub,
+            attributes: { ...state.attributes, unspentPoints: prog.nextUnspent },
+            gear: state.gear.map((g) => {
+              if (g.slot !== slot || g.enhance_level >= 10) return g;
+              const nextLv = g.enhance_level + 1;
+              const rarities: GearItem['rarity'][] = [
+                'Common',
+                'Uncommon',
+                'Rare',
+                'Epic',
+                'Legendary',
+                'Mythic',
+              ];
+              const rarityIdx = Math.min(rarities.length - 1, Math.floor(nextLv / 2));
+              return {
+                ...g,
+                enhance_level: nextLv,
+                rarity: rarities[rarityIdx],
+                pity_progress: 0,
+                durability_pct: Math.min(100, g.durability_pct + 20),
+              };
+            }),
+            seasonXp: state.seasonXp + 80,
+          };
+        }),
 
       upgradeGearSocket: (slot) =>
         set((state) => ({
@@ -852,18 +901,52 @@ export const useGameStore = create<GameState>()(
         })),
 
       toggleGearMilestone: (slot, index) =>
-        set((state) => ({
-          gear: state.gear.map((g) => {
+        set((state) => {
+          let completedNow = false;
+          const nextGear = state.gear.map((g) => {
             if (g.slot !== slot) return g;
             const exists = g.completed_milestones.includes(index);
+            completedNow = !exists;
+            const nextCompleted = exists
+              ? g.completed_milestones.filter((i) => i !== index)
+              : [...g.completed_milestones, index];
+            const nextDur = completedNow
+              ? Math.min(100, g.durability_pct + 15)
+              : g.durability_pct;
+            const nextLv = Math.max(g.enhance_level, Math.min(10, nextCompleted.length * 2));
             return {
               ...g,
-              completed_milestones: exists
-                ? g.completed_milestones.filter((i) => i !== index)
-                : [...g.completed_milestones, index],
+              completed_milestones: nextCompleted,
+              durability_pct: nextDur,
+              enhance_level: nextLv,
             };
-          }),
-        })),
+          });
+
+          if (!completedNow) return { gear: nextGear };
+
+          const linkedModId = GEAR_TO_MODULE[slot];
+          const prog = applyTierXpGain(state, 120);
+          return {
+            gear: nextGear,
+            currentXp: prog.nextXp,
+            currentSubStage: prog.nextSub,
+            seasonXp: state.seasonXp + 80,
+            disciplineXp: state.disciplineXp + 120,
+            attributes: { ...state.attributes, unspentPoints: prog.nextUnspent },
+            modules: linkedModId
+              ? state.modules.map((m) =>
+                  m.id === linkedModId
+                    ? {
+                        ...m,
+                        satiety: 100,
+                        lastFedAt: Date.now(),
+                        mastery_xp: m.mastery_xp + m.mastery_xp_per_use,
+                      }
+                    : m
+                )
+              : state.modules,
+          };
+        }),
 
       addWeeklyFunnel: (row) =>
         set((state) => ({
@@ -912,6 +995,14 @@ export const useGameStore = create<GameState>()(
       updateStudent: (id, patch) =>
         set((state) => ({
           students: state.students.map((s) => (s.id === id ? { ...s, ...patch } : s)),
+          modules:
+            patch.flag === 'green'
+              ? state.modules.map((m) =>
+                  m.id === 'mod_core_steplock'
+                    ? { ...m, satiety: Math.min(100, m.satiety + 10), lastFedAt: Date.now() }
+                    : m
+                )
+              : state.modules,
         })),
 
       deleteStudent: (id) =>
@@ -930,12 +1021,18 @@ export const useGameStore = create<GameState>()(
           const cur = state.contentStatuses[contentId] || 'todo';
           const next = order[(order.indexOf(cur) + 1) % order.length];
           const deltaPub = next === 'published' ? 1 : cur === 'published' ? -1 : 0;
+          const prog = next === 'published' ? applyTierXpGain(state, 100) : null;
           return {
             contentStatuses: { ...state.contentStatuses, [contentId]: next },
             assetGarden: {
               ...state.assetGarden,
               publishedVideos: Math.max(0, state.assetGarden.publishedVideos + deltaPub),
             },
+            currentXp: prog ? prog.nextXp : state.currentXp,
+            currentSubStage: prog ? prog.nextSub : state.currentSubStage,
+            attributes: prog
+              ? { ...state.attributes, unspentPoints: prog.nextUnspent }
+              : state.attributes,
             seasonXp: next === 'published' ? state.seasonXp + 60 : state.seasonXp,
             modules:
               next === 'published'
@@ -1007,7 +1104,7 @@ export const useGameStore = create<GameState>()(
       resetToPreset: () => set(() => createDefaultState()),
     }),
     {
-      name: 'ascend-os-tram-ielts-v1',
+      name: 'ascend-os-tram-ielts-v2',
     }
   )
 );

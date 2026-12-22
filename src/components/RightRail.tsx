@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flame, PauseCircle, PlayCircle, Trophy, AlertTriangle, Utensils } from 'lucide-react';
+import { Flame, PauseCircle, PlayCircle, Trophy, AlertTriangle, RefreshCw } from 'lucide-react';
 import { STATIC_PRESET, useGameStore } from '../store/useGameStore';
 import {
   computeLiveSatiety,
@@ -10,7 +10,9 @@ import {
 } from '../lib/engine';
 import { HelpTerm } from './HelpTerm';
 
-export const RightRail: React.FC = () => {
+export const RightRail: React.FC<{
+  onOpenSystemSection?: (section: 'tiers' | 'loadout' | 'gear' | 'students') => void;
+}> = ({ onOpenSystemSection }) => {
   const {
     currentTier,
     currentSubStage,
@@ -45,7 +47,10 @@ export const RightRail: React.FC = () => {
   const earnedMonthly = latestMonth?.earnedRevenueVnd || 20_000_000;
   const weeklyHours = Math.max(
     8,
-    students.reduce((s, st) => s + (st.packageType === 'hybrid_1190k' ? 0.5 : st.sessionsPerWeek * 1.5), 0)
+    students.reduce(
+      (s, st) => s + (st.packageType === 'hybrid_1190k' ? 0.5 : st.sessionsPerWeek * 1.5),
+      0
+    )
   );
   const hourly = Math.round(earnedMonthly / (weeklyHours * 4));
   const userScore = computeSeasonScore({
@@ -56,7 +61,6 @@ export const RightRail: React.FC = () => {
     streakDays: diceCompletedDays.length,
   });
 
-  // Next rival above user
   const sortedGhosts = STATIC_PRESET.competitive_benchmarks.vietnam_market_ghosts
     .map((g) => ({
       name: g.name,
@@ -72,7 +76,6 @@ export const RightRail: React.FC = () => {
     .sort((a, b) => a.score - b.score);
   const nextRival = sortedGhosts[0];
 
-  // Most hungry module
   const hungriest = modules
     .filter((m) => m.unlock_tier <= currentTier)
     .map((m) => ({ mod: m, sat: computeLiveSatiety(m, seclusionActive) }))
@@ -84,20 +87,20 @@ export const RightRail: React.FC = () => {
 
   return (
     <aside className="duo-right-rail">
-      {/* TOP STAT CHIPS (Y HỆT IELTS-TEST12) */}
+      {/* TOP STAT CHIPS */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--duo-amber-bg)] px-3 py-1.5 text-[14px] font-extrabold text-[#B45309]">
           <Flame className="h-4 w-4 text-[#FF9600]" /> {diceCompletedDays.length} ngày
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--duo-blue-bg)] px-3 py-1.5 text-[14px] font-extrabold text-[var(--duo-blue-dark)]">
-          💎 T{currentTier}
+          💎 Cấp {currentTier}
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--duo-green-bg)] px-3 py-1.5 font-mono text-[14px] font-extrabold text-[#2F6F00]">
           {formatVnd(earnedMonthly)}
         </span>
       </div>
 
-      {/* CARD 1: MỤC TIÊU HÔM NAY & BẾ QUAN */}
+      {/* CARD 1: NHỊP HÔM NAY & TẠM NGHỈ */}
       <div className="duo-rail-card space-y-3">
         <div className="flex items-center justify-between">
           <h3 className="m-0 text-[16px] font-black text-[var(--text-strong)]">Mục tiêu hôm nay</h3>
@@ -112,11 +115,11 @@ export const RightRail: React.FC = () => {
           />
         </div>
         <div className="flex items-center justify-between text-[13.5px] font-bold text-[var(--text-muted)]">
-          <span>XP Trạm {currentTier} ({currentSubStage}/4)</span>
+          <span>Tiến độ Cấp {currentTier} (Bước {currentSubStage}/4)</span>
           <span className="font-mono text-[var(--duo-blue-dark)]">{xpPct}%</span>
         </div>
         <div className="flex items-center justify-between text-[13.5px] font-bold text-[var(--text-muted)]">
-          <HelpTerm id="tai_khieu">Tải khiếu hôm nay</HelpTerm>
+          <HelpTerm id="tai_khieu">Giới hạn ca dạy</HelpTerm>
           <span className="font-mono text-[var(--text-strong)]">
             {totalSessions}/{optimalDailyTeachingCap} ca
           </span>
@@ -129,11 +132,11 @@ export const RightRail: React.FC = () => {
           >
             {seclusionActive ? (
               <>
-                <PlayCircle className="h-4 w-4" /> Đang Bế Quan (Tắt)
+                <PlayCircle className="h-4 w-4" /> Đang Tạm Nghỉ (Tắt)
               </>
             ) : (
               <>
-                <PauseCircle className="h-4 w-4" /> Bật Bế Quan
+                <PauseCircle className="h-4 w-4" /> Bật Chế Độ Tạm Nghỉ
               </>
             )}
           </button>
@@ -141,7 +144,7 @@ export const RightRail: React.FC = () => {
         </div>
       </div>
 
-      {/* CARD 2: VỊ TRÍ ĐẤU HẠNG */}
+      {/* CARD 2: VỊ THẾ THỊ TRƯỜNG */}
       <div className="duo-rail-card space-y-2.5">
         <div className="flex items-center justify-between">
           <h3 className="m-0 flex items-center gap-1.5 text-[16px] font-black text-[var(--text-strong)]">
@@ -155,39 +158,52 @@ export const RightRail: React.FC = () => {
         {nextRival ? (
           <p className="text-[13.5px] font-semibold text-[var(--text-muted)]">
             Còn <strong className="text-[var(--text-strong)]">{nextRival.score - userScore.totalScore}đ</strong>{' '}
-            nữa để vượt <strong className="text-[var(--text-strong)]">{nextRival.name}</strong>.
+            nữa để vượt mốc <strong className="text-[var(--text-strong)]">{nextRival.name}</strong>.
           </p>
         ) : (
           <p className="text-[13.5px] font-bold text-[var(--duo-green-dark)]">
-            Bạn đang đứng Top 1 bảng thị trường!
+            Bạn đang dẫn đầu toàn bộ bảng mốc thị trường!
           </p>
         )}
         <button
           onClick={() => setActiveTab('progress')}
           className="duo-btn duo-btn-blue w-full text-[13px]"
         >
-          Xem Bảng Xếp Hạng
+          Xem Bảng Đối Chiếu & Tiền
         </button>
       </div>
 
-      {/* CARD 3: 1 CẢNH BÁO DUY NHẤT (CHỐNG RỐI) */}
+      {/* CARD 3: 1 CẢNH BÁO ƯU TIÊN NHẤT */}
       {hungriest ? (
         <div className="duo-rail-card space-y-2.5 border-[var(--duo-amber)] bg-[var(--duo-amber-bg)]">
           <div className="flex items-center justify-between text-[15px] font-black text-[#92400E]">
             <span className="flex items-center gap-2">
-              <Utensils className="h-4 w-4" /> Module đang đói ({hungriest.sat}%)
+              <RefreshCw className="h-4 w-4" /> Động cơ đang nguội ({hungriest.sat}%)
             </span>
             <HelpTerm id="module_decay" iconOnly />
           </div>
           <div className="text-[14.5px] font-extrabold text-[var(--text-strong)]">
             {hungriest.mod.name}
           </div>
-          <button
-            onClick={() => feedModule(hungriest.mod.id)}
-            className="duo-btn duo-btn-amber w-full text-[13px]"
-          >
-            Cho ăn ngay (+100%)
-          </button>
+          <div className="text-[12.5px] font-semibold text-[var(--text-main)]">
+            {hungriest.mod.feed_action}
+          </div>
+          <div className="flex gap-2">
+            <button
+              onClick={() => feedModule(hungriest.mod.id)}
+              className="duo-btn duo-btn-amber flex-1 text-[13px]"
+            >
+              Đã làm (+100%)
+            </button>
+            {onOpenSystemSection && (
+              <button
+                onClick={() => onOpenSystemSection('loadout')}
+                className="duo-btn px-3 text-[12.5px]"
+              >
+                Xem
+              </button>
+            )}
+          </div>
         </div>
       ) : primaryBottleneck && primaryBottleneck.status === 'red' ? (
         <div className="duo-rail-card space-y-2.5 border-[var(--duo-red)] bg-[var(--duo-red-bg)]">
@@ -204,7 +220,7 @@ export const RightRail: React.FC = () => {
             onClick={() => setActiveTab('progress')}
             className="duo-btn duo-btn-red w-full text-[13px]"
           >
-            Xem đơn thuốc sửa →
+            Xem cách xử lý →
           </button>
         </div>
       ) : null}

@@ -3,15 +3,16 @@ import { BookOpen, ExternalLink, HelpCircle, Moon, Sun, X } from 'lucide-react';
 import { useGameStore } from './store/useGameStore';
 import { TodayView } from './components/TodayView';
 import { SystemHubView } from './components/SystemHubView';
-import { LibraryHubView } from './components/LibraryHubView';
+import { LibraryHubView, type LibSection } from './components/LibraryHubView';
 import { ProgressArenaView } from './components/ProgressArenaView';
 import { RightRail } from './components/RightRail';
 import type { ActiveTab } from './types';
+import type { PowerLoopPillar } from './lib/engine';
 
 const NAV_ITEMS: { id: ActiveTab; label: string; emoji: string; iconBg: string }[] = [
   { id: 'today', label: 'Hôm nay', emoji: '🏠', iconBg: '#FFF3CD' },
-  { id: 'system', label: 'Hệ thống', emoji: '🎯', iconBg: '#DDF4FF' },
-  { id: 'library', label: 'Kho chiêu', emoji: '📚', iconBg: '#F3E8FF' },
+  { id: 'system', label: 'Hệ thống', emoji: '⚙️', iconBg: '#DDF4FF' },
+  { id: 'library', label: 'Kho quy trình', emoji: '📚', iconBg: '#F3E8FF' },
   { id: 'progress', label: 'Hạng & Tiền', emoji: '📊', iconBg: '#D7FFB8' },
 ];
 
@@ -27,13 +28,13 @@ export function App() {
   } = useGameStore();
 
   const [systemSection, setSystemSection] = useState<'hub' | 'tiers' | 'loadout' | 'gear' | 'students'>('hub');
+  const [librarySection, setLibrarySection] = useState<LibSection>('hub');
   const [showGuide, setShowGuide] = useState(false);
 
   const safeTab: ActiveTab = ['today', 'system', 'library', 'progress'].includes(activeTab)
     ? activeTab
     : 'today';
 
-  // Sync html dark-theme class with Zustand persisted themeMode
   useEffect(() => {
     document.documentElement.classList.toggle('dark-theme', themeMode === 'dark');
     try {
@@ -44,11 +45,24 @@ export function App() {
   const handleTabClick = (tab: ActiveTab) => {
     setActiveTab(tab);
     if (tab === 'system') setSystemSection('hub');
+    if (tab === 'library') setLibrarySection('hub');
   };
 
   const handleOpenSystemSection = (section: 'tiers' | 'loadout' | 'gear' | 'students') => {
     setSystemSection(section);
     setActiveTab('system');
+  };
+
+  const handlePowerLoopNavigate = (route: PowerLoopPillar['targetRoute']) => {
+    if (route.tab === 'system') {
+      setSystemSection(route.section);
+      setActiveTab('system');
+    } else if (route.tab === 'library') {
+      setLibrarySection(route.section || 'hub');
+      setActiveTab('library');
+    } else {
+      setActiveTab('progress');
+    }
   };
 
   return (
@@ -67,16 +81,16 @@ export function App() {
             🔥 {diceCompletedDays.length}
           </span>
           <span className="rounded-xl bg-[var(--duo-blue-bg)] px-2.5 py-1 text-[13px] font-extrabold text-[var(--duo-blue-dark)]">
-            T{currentTier}
+            Cấp {currentTier}
           </span>
           <a
             href="./wiki.html"
             target="_blank"
             rel="noopener noreferrer"
             className="duo-btn px-2.5 py-1.5 text-[12px] no-underline"
-            title="Mở Wiki Cẩm Nang"
+            title="Mở Cẩm Nang Chi Tiết"
           >
-            📖 Wiki
+            📖 Cẩm nang
           </a>
           <button
             onClick={() => setShowGuide(true)}
@@ -88,9 +102,9 @@ export function App() {
         </div>
       </header>
 
-      {/* MAIN 3-COLUMN DUOLINGO SHELL */}
+      {/* MAIN 3-COLUMN SHELL */}
       <div className="duo-shell">
-        {/* LEFT SIDEBAR (240px) */}
+        {/* LEFT SIDEBAR */}
         <aside className="duo-left-nav">
           <div>
             <button
@@ -103,7 +117,7 @@ export function App() {
                   Ascend OS
                 </div>
                 <div className="mt-1 text-[12px] font-bold text-[var(--text-muted)]">
-                  Trạm IELTS · Tier {currentTier}
+                  Trạm IELTS · Cấp {currentTier}
                 </div>
               </div>
             </button>
@@ -139,7 +153,7 @@ export function App() {
                 <BookOpen className="h-5 w-5" />
               </span>
               <span className="flex flex-1 items-center justify-between font-extrabold text-[var(--duo-blue-dark)]">
-                Wiki Cẩm Nang <ExternalLink className="h-3.5 w-3.5" />
+                Cẩm Nang Chi Tiết <ExternalLink className="h-3.5 w-3.5" />
               </span>
             </a>
 
@@ -151,7 +165,7 @@ export function App() {
               <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--bg-subtle)] text-[var(--duo-blue-dark)]">
                 <HelpCircle className="h-5 w-5" />
               </span>
-              <span>Hướng dẫn nhanh</span>
+              <span>Cách dùng trong 30s</span>
             </button>
 
             <button
@@ -169,11 +183,14 @@ export function App() {
           </div>
         </aside>
 
-        {/* CENTER COLUMN (MAX 820px — 1 FOCUS PER SCREEN) */}
+        {/* CENTER COLUMN */}
         <main className="duo-center-col">
           <div className="duo-center-inner">
             {safeTab === 'today' && (
-              <TodayView onOpenSystemSection={handleOpenSystemSection} />
+              <TodayView
+                onOpenSystemSection={handleOpenSystemSection}
+                onPowerLoopNavigate={handlePowerLoopNavigate}
+              />
             )}
             {safeTab === 'system' && (
               <SystemHubView
@@ -181,16 +198,21 @@ export function App() {
                 onSelectSection={setSystemSection}
               />
             )}
-            {safeTab === 'library' && <LibraryHubView />}
+            {safeTab === 'library' && (
+              <LibraryHubView
+                section={librarySection}
+                onSelectSection={setLibrarySection}
+              />
+            )}
             {safeTab === 'progress' && <ProgressArenaView />}
           </div>
         </main>
 
-        {/* RIGHT RAIL (316px) */}
-        <RightRail />
+        {/* RIGHT RAIL */}
+        <RightRail onOpenSystemSection={handleOpenSystemSection} />
       </div>
 
-      {/* MOBILE BOTTOM NAV (4 BIG BUTTONS) */}
+      {/* MOBILE BOTTOM NAV */}
       <nav className="duo-mobile-bottom-nav">
         {NAV_ITEMS.map((item) => {
           const active = safeTab === item.id;
@@ -211,7 +233,7 @@ export function App() {
         })}
       </nav>
 
-      {/* FLOATING 3D LIGHT/DARK TOGGLE (Y HỆT IELTS-TEST12) */}
+      {/* FLOATING LIGHT/DARK TOGGLE */}
       <button
         onClick={toggleTheme}
         className="duo-btn floating-theme-btn"
@@ -228,7 +250,7 @@ export function App() {
         )}
       </button>
 
-      {/* QUICK 3-STEP ONBOARDING GUIDE MODAL */}
+      {/* QUICK 30s GUIDE MODAL */}
       {showGuide && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
@@ -240,33 +262,38 @@ export function App() {
           >
             <div className="flex items-center justify-between">
               <h3 className="text-[20px] font-black text-[var(--text-strong)]">
-                🧭 Cách chơi Ascend OS trong 30 giây
+                🧭 Cách vận hành Ascend OS v2 (30 giây)
               </h3>
               <button onClick={() => setShowGuide(false)} className="duo-btn px-3 py-1.5">
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <div className="mt-4 space-y-3 text-[15px] text-[var(--text-main)]">
+            <div className="mt-4 space-y-3 text-[14.5px] text-[var(--text-main)]">
               <div className="rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-4">
-                <strong className="text-[var(--text-strong)]">1. Mở mắt ra chỉ nhìn tab 🏠 Hôm nay:</strong>{' '}
-                Làm đúng khung xanh <em>"Nhiệm vụ tiếp theo"</em> ở trên cùng (đã đính kèm sẵn mẫu
-                kịch bản). Xong là tự trượt sang bước kế tiếp!
+                <strong className="text-[var(--text-strong)]">
+                  1. Vòng lặp 4 bánh răng (Sản phẩm làm gốc):
+                </strong>{' '}
+                Nâng <strong>Web LMS & Báo cáo Phụ huynh</strong> → Học viên học đều, phụ huynh yên
+                tâm <strong>tự giới thiệu</strong> → Lấy kết quả thật quay Video qua{' '}
+                <strong>TramIELTS_AutoEdit</strong> → Khách tự tìm tới nhắn Zalo → Tăng doanh thu &
+                lên Cấp.
               </div>
               <div className="rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-4">
-                <strong className="text-[var(--text-strong)]">2. Muốn chỉnh 5 Tier, Nuôi Cổ hay xem Học viên:</strong>{' '}
-                Vào tab <strong>🎯 Hệ thống</strong> → chọn đúng 1 trong 4 ô lớn.
+                <strong className="text-[var(--text-strong)]">2. Mở mắt ra nhìn tab 🏠 Hôm nay:</strong>{' '}
+                Xem <strong>Bảng Mạnh Lên</strong> biết bánh răng nào đang yếu nhất, rồi hoàn thành 4
+                bước 100 điểm sáng (Web · Video · Chăm PH/Zalo · Hỗ trợ cộng đồng không spam).
               </div>
               <div className="rounded-2xl border-2 border-[var(--border)] bg-[var(--bg-subtle)] p-4">
-                <strong className="text-[var(--text-strong)]">3. Đang ngồi Meet hay muốn đua hạng VN:</strong>{' '}
-                Mở <strong>📚 Kho chiêu</strong> để copy kịch bản / 40 Content; mở{' '}
-                <strong>📊 Hạng & Tiền</strong> mỗi sáng Thứ Hai để soi điểm nghẽn & xem thứ hạng!
+                <strong className="text-[var(--text-strong)]">3. Mọi phần đều có giải thích chi tiết:</strong>{' '}
+                Ở đầu mỗi màn hình đều có hộp xanh <em>"Hướng dẫn phần này"</em> ghi rõ nó là gì, nối
+                với đâu và từng bước bấm ra sao.
               </div>
             </div>
             <button
               onClick={() => setShowGuide(false)}
               className="duo-btn duo-btn-green mt-5 w-full text-[15px]"
             >
-              Đã hiểu — Bắt đầu chơi!
+              Đã rõ — Bắt đầu vận hành!
             </button>
           </div>
         </div>

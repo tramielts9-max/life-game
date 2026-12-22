@@ -74,10 +74,10 @@ export const WikiApp: React.FC = () => {
     WIKI_ARTICLES.find((a) => a.slug === activeSlug) || WIKI_ARTICLES[0];
 
   const categories: WikiArticle['category'][] = [
-    'Cơ bản',
-    'Cốt lõi Game',
-    'Kinh doanh & Tiền',
-    'Đấu hạng & Kỹ thuật',
+    'Tổng quan & Chiến lược VN',
+    'Vòng Lặp Game',
+    'Sản phẩm & Nội dung',
+    'Tài chính & Đo lường',
   ];
 
   return (
